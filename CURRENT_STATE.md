@@ -1,6 +1,6 @@
 # CURRENT_STATE.md
 
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 ## Current Phase（当前阶段）
 
@@ -79,7 +79,7 @@ Last updated: 2026-11-28
 
 ## Next Immediate Focus（下一步）
 
-2026-11-29：进入 Application Architecture Foundation（应用架构基础），解释一项真实 AI 产品怎样把固定 Model Call 与 System Prompt、Retrieval、Rules、Tools、Application State 与 Evaluation 组合成可验收工作流，并严格区分 Model Capability、Application Capability 与 Agent；不提前把 Agent 循环作为平行主课。
+2026-11-30：进入 Agent Foundation（智能体基础），解释应用何时从一次受控 Model Call 或预定 Workflow 变成 Observation → State → Action → Tool Result → Stop 的有限循环，并把模型生成、工具执行、权限、状态、预算、错误恢复与终止条件分开；不把 Multi-agent 或长期自主性提前作为平行主课。
 
 ## Operating Model（运行模型）
 
@@ -90,6 +90,8 @@ Last updated: 2026-11-28
 Gmail test passed（Gmail 测试通过）：2026-09-08，发送到 `me` 可进入用户 Gmail 收件箱。
 
 ## Latest Daily Brief（最新每日简报）
+
+2026-11-29：从 11 月 28 日 Inference Foundation 的真实进度直接进入 Application Architecture Foundation；最近 7 个实际日志为 11 月 22、23、24、25、26、27 与 28 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先定义 AI Application 为协调模型调用与非模型组件、在明确 Policy、State 与 Evaluation 边界内交付外部可用结果的软件系统，再把 Application Architecture 定义为职责、接口、数据流、状态与验收点的安排；Model Capability、Application Capability 与尚未正式教授的 Agent 被严格分开。主课跟随一条员工政策问题经过 Identity / Intake、System Prompt、Authorized Retrieval、Context Assembly、固定 Model Call、Rules / Tools、Citation Validation 与 Accept / Reject / Escalate；System Prompt 不是硬权限，RAG 不是事实保证，使用 Tool 也不自动构成 Agent。Meta / UCL 2020 RAG 案例按七段叙事展开：约 4 亿参数的 BART-large 生成器与约 2,100 万个 Wikipedia 100-word 段落属于不同状态边界；仅替换 2016 / 2018 索引、未重训生成器，匹配年份世界领导人问题正确率为 70% / 68%，错配时为 12% / 4%。452 对 Jeopardy 输出的人评中，RAG 更事实正确占 42.7%、BART 为 7.1%，这些是特定成对评价而非通用准确率。Industry Apprenticeship 只回答支付 Model API 为什么没有买到完整应用：追踪 Model、Retrieval、Application / Orchestration、Tool、Evaluation 与 Human Operations 的钱、控制权和剩余风险；透明假设用 200 单位总成本 / 40 个 Accepted Workflow = 5.00，与 220 / 70 ≈ 3.14 对照，数字不是供应商价格。`FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION` 与 `BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS` 为 L1 candidate；Inference、Foundation Model、Source Evaluation、Selection Bias 与 Cloud Shared Responsibility 只记录 review / transfer。下一课进入 Agent Foundation。
 
 2026-11-28：从 11 月 27 日 Foundation Model 的真实进度直接进入 Inference Foundation；最近 7 个实际日志为 11 月 21、22、23、24、25、26 与 27 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先定义 Inference 为固定已训练参数、在输入与运行配置下计算输出的过程，再跟随一条 Prompt 经过 Tokenization、Prefill、KV Cache、Logits、Autoregressive Decoding、Stop 与 Detokenization；Model State 与每个 Live Request 的 Tokens、Sampling Configuration、KV Cache 和 Timing State 被严格分开。透明时延模型用 128 个输出 Token、0.90 秒 TTFT 与 35 ms ITL 得到约 5.35 秒端到端时间，说明 TTFT、ITL、Request Throughput 与 Token Throughput 不能互换。Berkeley vLLM / PagedAttention 案例按七段叙事展开：论文在 A100 40 GB 上以 OPT-13B 为例，参数约占 26 GB，余下约 12 GB 可放 KV Cache，最多约 15,700 个 Token 槽；单条 2,048 Token 请求的 KV Cache 可达约 1.6 GB，而论文测得先前系统中实际 Token State 只占已分配 KV Cache 的 20.4%–38.2%。PagedAttention 用固定大小 Block 与 Block Table 按需映射 KV 状态；局部 Kernel 有 20%–26% 延迟开销，但更低碎片与更灵活调度使论文工作负载中的服务请求率相对基线提升。该数据来自作者系统、重实现基线与合成到达过程，不是所有模型、硬件或流量的普遍定律。Industry Apprenticeship 只回答一次 Model API 付款购买什么：用 120 单位每小时固定服务成本、30 或 60 个合格响应的透明假设说明每个 Accepted Response 成本可从 4 降到 2；数字不是公司账单，也不代表质量或尾延迟自动改善。`FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING` 与 `BUS.AI.INFERENCE_SERVING_ECONOMICS` 为 L1 candidate；Foundation Model、Training、GPU 与 Roofline 只记录 review / transfer。下一课进入 Application Architecture Foundation。
 

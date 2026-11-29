@@ -1,0 +1,42 @@
+id: "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+name_en: "Application Architecture Foundation — Context, Retrieval and Acceptance"
+name_zh: "应用架构基础——上下文、检索与验收"
+domain: "FRONTIER"
+module: "Artificial Intelligence（人工智能）"
+importance: "Core"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "An AI application is a software system that accepts a user or business request, coordinates model calls with non-model components, and delivers an externally usable result inside explicit policy, state and evaluation boundaries; application architecture assigns the responsibilities, interfaces, data flow, state and acceptance gates that make this possible."
+why: "Without separating model capability from application capability, a system-prompt change, retrieval update, deterministic tool result or evaluation gate can be misattributed to model learning, while failures in identity, permissions, evidence, state and integration remain invisible."
+mechanism: "Validate request and identity, load authorized application state, construct controlled instructions, retrieve and permission-filter candidate evidence, assemble model context, execute a fixed model call, invoke deterministic rules or tools where needed, validate structure and citations, then accept, reject, retry or escalate while recording component-level evidence."
+example: "The 2020 RAG research architecture combined a fixed BART-large generator with a DPR-based index of roughly 21 million Wikipedia passages; swapping 2016 and 2018 indexes changed world-leader answers without retraining the generator, exposing application state as a separate capability source."
+my_take: "I should trace one accepted workflow across model and non-model boundaries, assign every state and failure to an owner, and reserve the word agent for a later bounded observation-state-action-result-stop loop."
+
+prerequisites:
+  - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
+  - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
+  - "META.SOURCE_EVALUATION.FOUNDATION"
+connections:
+  - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
+  - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
+  - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+  - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "META.SOURCE_EVALUATION.FOUNDATION"
+  - "META.CAUSAL.SELECTION_BIAS"
+  - "CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020"
+questions:
+  - "Starting from one user request, what does intake, system prompt, retrieval, permission filtering, context assembly, fixed model call, rules or tools and acceptance each contribute, and which failures belong to the model versus the application?"
+cases:
+  - "Meta / UCL Retrieval-Augmented Generation over Wikipedia, 2020"
+
+first_seen: "2026-11-29"
+last_reviewed: "2026-11-29"
+next_review: "2026-12-06"
+sources:
+  - "https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html"
+  - "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf"
+  - "https://aclanthology.org/2020.emnlp-main.550/"
+  - "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+notes: "L1 candidate pending a Teach-back that reconstructs a complete application request, distinguishes model, request and persistent application state, assigns prompt, retrieval, tool and evaluation failures to their actual component, and explains why one predetermined tool-using workflow is not automatically an agent."

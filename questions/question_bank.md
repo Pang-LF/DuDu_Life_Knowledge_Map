@@ -2,6 +2,8 @@
 
 ## Active Questions（活跃问题）
 
+- 2026-11-29 — 从一条用户请求出发，Intake、System Prompt、Retrieval、Permission Filter、Context Assembly、固定 Model Call、Rules / Tools 与 Acceptance 各自贡献什么，哪些失败属于模型、哪些属于应用？
+- 2026-11-29 — 为什么支付 Model API 费没有买到一个完成的 AI 应用，Model、Retrieval、Orchestration、Tool、Evaluation 与 Human Operations 成本为什么要除以 Accepted Workflow 而不是原始 Token？
 - 2026-11-28 — 从一条实时 Prompt 出发，Tokenization、Prefill、KV Cache、Logit、Decoding、停止与 Detokenization 各自做什么，哪些状态由模型共享、哪些只属于请求？
 - 2026-11-28 — 在固定模型、硬件、长度、质量与 SLO 后，Cache 管理或 Batching 改变时，TTFT、ITL、Request / Token Throughput 与 Cost per Accepted Response 怎样分别变化？
 - 2026-11-27 — 从同一 Checkpoint 出发，分类、答案抽取与 Token 标注分别复用了什么、新增或改变了什么，什么证据才证明 Transfer 而不是文件复用？

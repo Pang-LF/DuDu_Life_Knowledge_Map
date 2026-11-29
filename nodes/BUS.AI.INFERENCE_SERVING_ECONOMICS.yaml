@@ -20,6 +20,8 @@ prerequisites:
 connections:
   - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
   - "BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS"
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
   - "BUS.AI.MODEL_TRAINING_ECONOMICS"
   - "BUS.SEMICONDUCTOR.AI_WORKLOAD_VALUE_CHAIN_APPLICATION"
   - "BUS.SEMICONDUCTOR.CLOUD_CAPACITY_ECONOMICS"
@@ -35,10 +37,10 @@ cases:
   - "Berkeley vLLM and PagedAttention, 2023"
 
 first_seen: "2026-11-28"
-last_reviewed: "2026-11-28"
-next_review: "2026-12-05"
+last_reviewed: "2026-11-29"
+next_review: "2026-12-06"
 sources:
   - "https://arxiv.org/abs/2309.06180"
   - "https://github.com/vllm-project/vllm"
   - "https://docs.vllm.ai/en/stable/benchmarking/cli/"
-notes: "Industry-application L1 candidate pending a Teach-back that distinguishes input and output tokens, TTFT and ITL, request and token throughput, provider capacity cost and customer price, and explains how batching or cache changes affect accepted responses rather than raw activity alone."
+notes: "Industry-application L1 candidate pending a Teach-back that distinguishes input and output tokens, TTFT and ITL, request and token throughput, provider capacity cost and customer price, and explains how batching or cache changes affect accepted responses rather than raw activity alone. Reviewed on 2026-11-29 by placing inference cost inside complete accepted-workflow economics; no automatic mastery upgrade."

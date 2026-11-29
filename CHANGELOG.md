@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 2026-11-29
+
+- 已将易读 HTML 课程发送至当前账户 Gmail；会话标识为 `1a2298bfa792bdbf`，并确认邮件同时位于 `UNREAD`、`SENT` 与 `INBOX`
+- 从 2026-11-28 Inference Foundation 的真实进度直接进入 Application Architecture Foundation；最近 7 个实际日志为 11 月 22、23、24、25、26、27 与 28 日，没有新断点，保留 11 月 20 日历史空缺
+- 新增 `FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION`，把 AI Application 定义为模型与非模型组件在 Policy、State 与 Evaluation 边界内共同交付结果的软件系统
+- 跟随一条员工政策请求经过 Intake、System Prompt、Authorized Retrieval、Context Assembly、固定 Model Call、Rules / Tools、Citation Validation 与 Accept / Reject / Escalate
+- 严格区分 Model Capability、Application Capability 与 Agent；System Prompt 不是硬权限，使用 Retrieval 或 Tool 也不自动构成 Agent
+- 新增 `CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020`；按七段叙事记录约 4 亿参数 BART-large、约 2,100 万个 Wikipedia 段落与可替换 Non-parametric Memory
+- 记录 2016 / 2018 索引匹配时世界领导人问题 70% / 68%、错配时 12% / 4%，并限定为生成器未重训时外部状态改变系统能力的特定对照
+- 解释 452 对 Jeopardy 输出中 42.7% RAG 更事实正确、7.1% BART 更事实正确为成对人评，不误写为通用准确率
+- 新增 `BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS`，追踪 Model、Retrieval、Application、Tool、Evaluation 与 Human Operations 的钱、控制权和剩余风险
+- 用 200 / 40 = 5.00 与 220 / 70 ≈ 3.14 的透明假设说明总成本增加仍可能降低 Cost per Accepted Workflow；数字不是公司账单
+- 更新 Inference、Foundation Model、Artificial Intelligence Industry Apprenticeship、Question Bank、CURRENT_STATE 与网站数据；旧节点只记录 review / transfer
+- 下一课锁定 Agent Foundation
+
 ## 2026-11-28
 
 - 已将易读 HTML 课程发送至当前账户 Gmail；会话标识为 `1a2297e3e218e445`，并确认邮件同时位于 `SENT` 与 `INBOX`

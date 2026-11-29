@@ -22,6 +22,8 @@ connections:
   - "META.CAUSAL.COUNTERFACTUAL"
   - "META.CAUSAL.INTEGRATION"
   - "BUS.SUBSCRIPTION.CHURN_RETENTION"
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020"
   - "CASE.WALD.AIRCRAFT.SURVIVORSHIP.1943"
 questions:
   - "What is the target population, what gate determines S=1, and how do the variables under study change the probability of passing that gate?"
@@ -29,10 +31,10 @@ cases:
   - "Abraham Wald's aircraft survivability memoranda, 1943"
 
 first_seen: "2026-09-18"
-last_reviewed: "2026-11-25"
-next_review: "2026-09-22"
+last_reviewed: "2026-11-29"
+next_review: "2026-12-06"
 sources:
   - "https://www.cna.org/reports/1980/0204320000.pdf"
   - "https://doi.org/10.1080/01621459.1984.10478038"
   - "https://www.ams.org/publicoutreach/feature-column/fc-2016-06"
-notes: "Causal Reasoning Day 4. Reviewed on 2026-09-19 through the parental-consent gate and on 2026-11-25 through web-corpus capture, language, blocklist and deduplication gates that reshape the observed training population. No automatic mastery upgrade; Teach-back remains pending."
+notes: "Causal Reasoning Day 4. Reviewed on 2026-09-19 through the parental-consent gate, on 2026-11-25 through web-corpus qualification gates, and on 2026-11-29 through retrieval, ranking, permission and context-selection gates that reshape which evidence reaches a generator. No automatic mastery upgrade; Teach-back remains pending."

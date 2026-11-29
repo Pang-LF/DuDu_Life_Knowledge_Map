@@ -1,0 +1,42 @@
+id: "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+name_en: "AI Application Value-chain Economics"
+name_zh: "AI 应用价值链经济学"
+domain: "BUSINESS"
+module: "Industry Atlas — Artificial Intelligence"
+importance: "Applied"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "AI application economics combines model inference, retrieval and data operations, application orchestration, tools or systems of record, evaluation, safety and human operations into accepted business workflows, then assigns cost, control and residual risk across those layers."
+why: "A model API price covers neither the complete product nor the complete business risk; raw tokens, model outputs and retrieval hits can all increase while accepted workflow output and customer value remain unchanged."
+mechanism: "Map every provider and internal owner, identify the asset and interface each controls, measure model, retrieval, orchestration, tool, evaluation, human-review and failure costs, count workflows that pass task, permission, quality and service gates, and divide total cost by accepted workflows under a fixed user and use-case boundary."
+example: "A transparent 100-request teaching model spends 200 units across model, retrieval, application and review for 40 accepted workflows, or 5 units each; spending 20 more units on document freshness and validation lowers unit cost to about 3.14 only if accepted workflows rise to 70."
+my_take: "I should judge AI application value with cost and risk per accepted workflow, not API price or token count, then ask whether durable control lies in model performance, authorized data, customer workflow, tools, evaluation feedback or distribution."
+
+prerequisites:
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
+  - "BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS"
+connections:
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
+  - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
+  - "BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS"
+  - "BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "META.PROBABILITY.EXPECTED_VALUE"
+  - "META.SOURCE_EVALUATION.FOUNDATION"
+  - "CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020"
+questions:
+  - "Why does paying for a model API not purchase a completed AI application, and how should model, retrieval, orchestration, tool, evaluation and human costs be divided by accepted workflows rather than raw tokens?"
+cases:
+  - "Meta / UCL Retrieval-Augmented Generation over Wikipedia, 2020"
+
+first_seen: "2026-11-29"
+last_reviewed: "2026-11-29"
+next_review: "2026-12-06"
+sources:
+  - "https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html"
+  - "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  - "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+notes: "Industry-application L1 candidate pending a Teach-back that maps model, retrieval, orchestration, tool, evaluation and human-operations money flows, uses accepted workflow as the denominator, and identifies which private price, retention, switching-cost and margin evidence remains unavailable."

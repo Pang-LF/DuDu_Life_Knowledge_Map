@@ -1140,7 +1140,7 @@ export const nodes: GraphNode[] = [
     domain: 'FRONTIER',
     mastery: 'L1 candidate',
     summary: 'A foundation model is a broadly pretrained shared parameter starting point, not a finished universal product; transfer is the measured reuse advantage and adaptation converts the common state into a task-specific candidate.',
-    connections: ['FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE', 'FRONTIER.AI.QUALIFIED_TRAINING_DATA_FOUNDATION', 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'SYSTEM.COMPUTE.NOVEMBER_INTEGRATION_AI_INFRASTRUCTURE_BRIDGE', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.GOOGLE.BERT.PRETRAINING_TRANSFER.2018_2019'],
+    connections: ['FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE', 'FRONTIER.AI.QUALIFIED_TRAINING_DATA_FOUNDATION', 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'SYSTEM.COMPUTE.NOVEMBER_INTEGRATION_AI_INFRASTRUCTURE_BRIDGE', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.GOOGLE.BERT.PRETRAINING_TRANSFER.2018_2019'],
   },
   {
     id: 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS',
@@ -1148,7 +1148,7 @@ export const nodes: GraphNode[] = [
     domain: 'BUSINESS',
     mastery: 'L1 candidate',
     summary: 'Shared pretraining cost is amortized across downstream tasks that pass evaluation, while each task still bears data, adaptation, evaluation, inference, integration, maintenance and common-mode risk.',
-    connections: ['FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE', 'BUS.SEMICONDUCTOR.AI_WORKLOAD_VALUE_CHAIN_APPLICATION', 'BUS.SEMICONDUCTOR.CLOUD_TCO_BUILD_BUY_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'CASE.GOOGLE.BERT.PRETRAINING_TRANSFER.2018_2019'],
+    connections: ['FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE', 'BUS.SEMICONDUCTOR.AI_WORKLOAD_VALUE_CHAIN_APPLICATION', 'BUS.SEMICONDUCTOR.CLOUD_TCO_BUILD_BUY_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'CASE.GOOGLE.BERT.PRETRAINING_TRANSFER.2018_2019'],
   },
   {
     id: 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING',
@@ -1156,7 +1156,7 @@ export const nodes: GraphNode[] = [
     domain: 'FRONTIER',
     mastery: 'L1 candidate',
     summary: 'Inference holds learned parameters fixed and transforms request tokens into outputs; prefill builds request-local state and autoregressive decoding repeatedly selects one next token, so latency, throughput and cost depend on both model computation and live-state management.',
-    connections: ['FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'SYSTEM.COMPUTE.ACCELERATOR_GPU_PARALLELISM', 'SYSTEM.COMPUTE.ROOFLINE_ARITHMETIC_INTENSITY', 'META.SYSTEMS.BOTTLENECK', 'META.SYSTEMS.DELAY', 'CASE.BERKELEY.VLLM.PAGEDATTENTION.2023'],
+    connections: ['FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'SYSTEM.COMPUTE.ACCELERATOR_GPU_PARALLELISM', 'SYSTEM.COMPUTE.ROOFLINE_ARITHMETIC_INTENSITY', 'META.SYSTEMS.BOTTLENECK', 'META.SYSTEMS.DELAY', 'CASE.BERKELEY.VLLM.PAGEDATTENTION.2023'],
   },
   {
     id: 'BUS.AI.INFERENCE_SERVING_ECONOMICS',
@@ -1164,7 +1164,23 @@ export const nodes: GraphNode[] = [
     domain: 'BUSINESS',
     mastery: 'L1 candidate',
     summary: 'A model API sells a metered service outcome produced by shared model state and request-local compute, memory and scheduling; cost per accepted response depends on utilization, sequence length, service objectives and acceptance rather than token price alone.',
-    connections: ['FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_CAPACITY_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'CASE.BERKELEY.VLLM.PAGEDATTENTION.2023'],
+    connections: ['FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_CAPACITY_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'CASE.BERKELEY.VLLM.PAGEDATTENTION.2023'],
+  },
+  {
+    id: 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION',
+    label: 'Application Architecture（应用架构）',
+    domain: 'FRONTIER',
+    mastery: 'L1 candidate',
+    summary: 'An AI application coordinates a fixed model call with controlled instructions, authorized retrieval, rules or tools, persistent state and acceptance gates; each layer can add capability or create a separately testable failure.',
+    connections: ['FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS', 'CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020'],
+  },
+  {
+    id: 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS',
+    label: 'AI Application Economics（AI 应用经济学）',
+    domain: 'BUSINESS',
+    mastery: 'L1 candidate',
+    summary: 'Application value combines model, retrieval, orchestration, tool, evaluation and human-operation costs; the useful denominator is an accepted workflow under task, permission, quality and service gates rather than tokens or raw model outputs.',
+    connections: ['FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.PROBABILITY.EXPECTED_VALUE', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020'],
   },
   {
     id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER',
@@ -1527,6 +1543,14 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'SYSTEM.COMPUTE.ACCELERATOR_GPU_PARALLELISM', 'SYSTEM.COMPUTE.ROOFLINE_ARITHMETIC_INTENSITY', 'META.SYSTEMS.BOTTLENECK', 'META.SYSTEMS.DELAY'],
   },
   {
+    id: 'CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020',
+    label: 'Meta / UCL RAG 2020（检索增强生成）',
+    domain: 'FRONTIER',
+    mastery: 'Case studied',
+    summary: 'A roughly 400M-parameter BART generator was combined with about 21M replaceable Wikipedia passages; index swaps changed world-leader answers without generator retraining, proving that application state can alter system capability while adding retrieval and source failure paths.',
+    connections: ['FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS'],
+  },
+  {
     id: 'CASE.AWS.S3.STRONG_CONSISTENCY_TRANSITION.2006_2020',
     label: 'Amazon S3 Strong-consistency Transition 2006–20（S3 强一致性转变）',
     domain: 'SYSTEM',
@@ -1801,12 +1825,12 @@ export const nodes: GraphNode[] = [
 ]
 
 export const todayBrief = {
-  date: '2026-11-28',
-  title: 'Inference Foundation（推理基础）',
-  question: '固定模型怎样经 Tokenization、Prefill 与 Decoding 把一次请求变成输出，而 Cache 与调度又怎样改变 Latency、Throughput 和 Cost？',
-  reading: '45-60 min：跟随一条 Prompt 从 Tokenization 到 Autoregressive Decoding，分清共享 Model State 与请求级 KV Cache。',
-  discussion: '20-30 min：用 TTFT、ITL、Throughput 和 Accepted Response 重建一次模型服务的技术与经济边界。',
-  next: '2026-11-29：Application Architecture Foundation（应用架构基础）— Model Call 怎样成为可验收产品工作流的一部分。',
+  date: '2026-11-29',
+  title: 'Application Architecture Foundation（应用架构基础）',
+  question: '同一个固定模型怎样被 System Prompt、Retrieval、Rules / Tools、Application State 与 Evaluation 组合成可验收产品能力？',
+  reading: '45-60 min：跟随一条员工政策请求，从身份、检索和上下文走到固定 Model Call 与 Acceptance Gate。',
+  discussion: '20-30 min：区分 Model、Application 与 Agent，并用 Accepted Workflow 重建完整应用价值链。',
+  next: '2026-11-30：Agent Foundation（智能体基础）— 预定 Workflow 何时变成有权限、预算与停止条件的有限行动循环。',
 }
 
 export const monthlyTrack = [

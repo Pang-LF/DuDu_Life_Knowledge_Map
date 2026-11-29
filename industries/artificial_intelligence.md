@@ -6,6 +6,22 @@ This apprenticeship follows how data, training, foundation models, inference, ap
 
 ## Progress
 
+### 2026-11-29 — Application Capability Is Assembled, Not Stored in One Model
+
+- Continuity: continued directly from the completed 2026-11-28 Inference lesson; the latest seven actual logs are 11/22 through 11/28, with no new gap and the historical 2026-11-20 gap retained.
+- Question: why does paying a model API not purchase a finished AI application, and which model, retrieval, orchestration, tool, evaluation and human costs belong in each accepted workflow?
+- Parent concept: an AI application coordinates model calls and non-model components to deliver an externally usable result under explicit policy, state and evaluation boundaries; application architecture assigns responsibilities, interfaces, data flow and acceptance gates.
+- Core object: `FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION` separates Model Capability, Application Capability and the not-yet-taught Agent Loop.
+- Minimum unit: one employee-policy question passes identity and state, system instructions, authorized retrieval, context assembly, one fixed model call, deterministic rules, citation validation and Accept / Reject / Escalate.
+- Vocabulary: System Prompt, Retrieval / RAG, Application State, Tool, Orchestration, Evaluation and Acceptance Gate are explained through the problem each solves, payer, beneficiary, example and common misunderstanding.
+- RAG evidence: the 2020 research architecture combined a roughly 400M-parameter BART-large generator with about 21M Wikipedia passages; these are different state and cost objects.
+- Controlled contrast: swapping 2016 / 2018 indexes without retraining the generator yielded 70% / 68% accuracy for matched world-leader questions and 12% / 4% for mismatched indexes, showing that application state can change system capability while model parameters remain fixed.
+- Human-evaluation boundary: among 452 paired Jeopardy-generation outputs, RAG was judged more factual in 42.7% and BART in 7.1%; these are pairwise preferences in one task, not universal accuracy rates.
+- Money and power: model providers control weights, service and pricing; retrieval layers control indexed evidence and update paths; application teams can control customer workflow, state, acceptance feedback and distribution; tool and human operators retain execution and escalation responsibilities.
+- Transparent economics: a hypothetical complete cost of 200 units divided by 40 accepted workflows is 5.00 each; spending 20 more units and raising accepted workflows to 70 lowers it to about 3.14, only if task, permission, quality and service gates remain comparable.
+- Status: `FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION` and `BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS` at L1 candidate; Inference, Foundation Model, Source Evaluation, Selection Bias and Cloud Shared Responsibility are review / transfer only.
+- Next: Agent Foundation — when a predetermined application workflow becomes a bounded Observation → State → Action → Tool Result → Stop loop.
+
 ### 2026-11-28 — Model State Is Shared; Live Request State Is Not
 
 - Continuity: continued directly from the completed 2026-11-27 Foundation Model lesson; no new completion gap was present, and the historical 2026-11-20 gap remains unfilled.

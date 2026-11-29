@@ -85,6 +85,9 @@ const nodePoints: NodePoint[] = [
   { id: 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', x: 640, y: 780, labelSide: 'left', mapLabel: 'Inference Foundation（推理基础）', mapId: 'FRONTIER.AI.INFERENCE' },
   { id: 'BUS.AI.INFERENCE_SERVING_ECONOMICS', x: 365, y: 620, labelSide: 'right', mapLabel: 'Inference Economics（推理经济学）', mapId: 'BUS.AI.INFERENCE.ECON' },
   { id: 'CASE.BERKELEY.VLLM.PAGEDATTENTION.2023', x: 725, y: 775, labelSide: 'right', mapLabel: 'vLLM PagedAttention', mapId: 'CASE.VLLM.PAGING' },
+  { id: 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', x: 705, y: 710, labelSide: 'left', mapLabel: 'Application Architecture（应用架构）', mapId: 'FRONTIER.AI.APPLICATION' },
+  { id: 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', x: 330, y: 670, labelSide: 'right', mapLabel: 'Application Economics（应用经济学）', mapId: 'BUS.AI.APPLICATION.ECON' },
+  { id: 'CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020', x: 790, y: 715, labelSide: 'right', mapLabel: 'RAG 2020（检索增强生成）', mapId: 'CASE.META.RAG' },
   { id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER', x: 1000, y: 535, labelSide: 'left', mapLabel: 'Silicon & Wafer（硅与晶圆）', mapId: 'SYSTEM.SEMICONDUCTOR.WAFER' },
   { id: 'BUS.SEMICONDUCTOR.WAFER_SUPPLY_ECONOMICS', x: 250, y: 650, labelSide: 'right', mapLabel: 'Wafer Economics（晶圆经济学）', mapId: 'BUS.SEMICONDUCTOR.WAFER_ECON' },
   { id: 'SYSTEM.SEMICONDUCTOR.CHIP_FABRICATION_FOUNDATION', x: 955, y: 485, labelSide: 'left', mapLabel: 'Fabrication（芯片制造）', mapId: 'SYSTEM.SEMICONDUCTOR.FABRICATION' },
@@ -160,7 +163,7 @@ const makeIslandPolygon = (point: DomainPoint, scale = 1) =>
     .join(' ')
 
 function App() {
-  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING')
+  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION')
   const [selectedDomainId, setSelectedDomainId] = useState('FRONTIER')
 
   const selectedNode = useMemo(
@@ -213,7 +216,7 @@ function App() {
           </div>
           <ol className="route-list">
             {monthlyTrack.map((item, index) => (
-              <li className={index === 1 ? 'current' : ''} key={item}>
+              <li className={index === 3 ? 'current' : ''} key={item}>
                 <span>{index + 1}</span>
                 {item}
               </li>
