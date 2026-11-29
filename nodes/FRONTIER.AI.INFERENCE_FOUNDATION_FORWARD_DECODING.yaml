@@ -1,0 +1,47 @@
+id: "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
+name_en: "Inference Foundation — Tokenization, Prefill and Autoregressive Decoding"
+name_zh: "推理基础——分词、预填充与自回归解码"
+domain: "FRONTIER"
+module: "Artificial Intelligence（人工智能）"
+importance: "Core"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "Inference applies a fixed trained model state to a new live input without backpropagation or parameter updates; for an autoregressive language model, tokenization creates model-readable IDs, prefill processes the prompt and builds request-local KV state, and decoding repeatedly selects and appends one token until stopping."
+why: "Without separating model state from live-request state and prefill from decoding, first-token latency, inter-token latency, cache growth, concurrency, throughput and cost collapse into the misleading phrase the model answered."
+mechanism: "Load a versioned model, tokenizer and configuration; tokenize a live prompt; run prompt prefill to produce logits and KV cache; choose a token under an explicit decoding rule; append it, compute the next token using cached keys and values, repeat until a stop condition, detokenize, stream the result and free request-local state."
+example: "Berkeley's 2023 vLLM system used PagedAttention to map dynamically growing request KV caches into non-contiguous fixed blocks; under the paper's models and workloads, better cache allocation enabled higher request throughput at similar latency even though the paged attention kernel itself carried local overhead."
+my_take: "I should treat inference as a measurable state transformation by fixed parameters, then audit tokenizer, prompt and output lengths, decoding, KV cache, TTFT, ITL, throughput and accepted-output cost before judging a service."
+
+prerequisites:
+  - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
+  - "FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE"
+  - "SYSTEM.COMPUTE.ACCELERATOR_GPU_PARALLELISM"
+connections:
+  - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
+  - "FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE"
+  - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
+  - "SYSTEM.COMPUTE.ACCELERATOR_GPU_PARALLELISM"
+  - "SYSTEM.COMPUTE.ROOFLINE_ARITHMETIC_INTENSITY"
+  - "SYSTEM.COMPUTE.CLOUD_RESOURCE_ABSTRACTION_VIRTUALIZATION_SCHEDULING"
+  - "SYSTEM.COMPUTE.CLUSTER_NETWORK_COLLECTIVE_COMMUNICATION"
+  - "META.SYSTEMS.BOTTLENECK"
+  - "META.SYSTEMS.NONLINEARITY"
+  - "META.SOURCE_EVALUATION.FOUNDATION"
+  - "CASE.BERKELEY.VLLM.PAGEDATTENTION.2023"
+  - "CASE.GOOGLE.TPU_V1.ROOFLINE_INFERENCE.2013_2017"
+questions:
+  - "Starting from one live prompt, what does tokenization, prefill, KV caching, logit generation, decoding, stopping and detokenization each do, and which state is shared versus request-local?"
+cases:
+  - "Berkeley vLLM and PagedAttention, 2023"
+
+first_seen: "2026-11-28"
+last_reviewed: "2026-11-28"
+next_review: "2026-12-05"
+sources:
+  - "https://arxiv.org/abs/2309.06180"
+  - "https://doi.org/10.1145/3600006.3613165"
+  - "https://github.com/vllm-project/vllm"
+  - "https://docs.vllm.ai/en/stable/benchmarking/cli/"
+  - "https://aclanthology.org/D18-2012/"
+notes: "L1 candidate pending a Teach-back that reconstructs a live autoregressive request without saying merely the model thinks, separates fixed model state from ephemeral token and KV-cache state, and uses distinct latency, throughput, quality and cost denominators."

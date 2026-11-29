@@ -82,6 +82,9 @@ const nodePoints: NodePoint[] = [
   { id: 'FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', x: 610, y: 740, labelSide: 'left', mapLabel: 'Foundation Model（基础模型）', mapId: 'FRONTIER.AI.FOUNDATION' },
   { id: 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', x: 410, y: 570, labelSide: 'right', mapLabel: 'Foundation Economics（基础模型经济学）', mapId: 'BUS.AI.FOUNDATION.ECON' },
   { id: 'CASE.GOOGLE.BERT.PRETRAINING_TRANSFER.2018_2019', x: 690, y: 735, labelSide: 'right', mapLabel: 'BERT Transfer（BERT 迁移）', mapId: 'CASE.BERT.TRANSFER' },
+  { id: 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', x: 640, y: 780, labelSide: 'left', mapLabel: 'Inference Foundation（推理基础）', mapId: 'FRONTIER.AI.INFERENCE' },
+  { id: 'BUS.AI.INFERENCE_SERVING_ECONOMICS', x: 365, y: 620, labelSide: 'right', mapLabel: 'Inference Economics（推理经济学）', mapId: 'BUS.AI.INFERENCE.ECON' },
+  { id: 'CASE.BERKELEY.VLLM.PAGEDATTENTION.2023', x: 725, y: 775, labelSide: 'right', mapLabel: 'vLLM PagedAttention', mapId: 'CASE.VLLM.PAGING' },
   { id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER', x: 1000, y: 535, labelSide: 'left', mapLabel: 'Silicon & Wafer（硅与晶圆）', mapId: 'SYSTEM.SEMICONDUCTOR.WAFER' },
   { id: 'BUS.SEMICONDUCTOR.WAFER_SUPPLY_ECONOMICS', x: 250, y: 650, labelSide: 'right', mapLabel: 'Wafer Economics（晶圆经济学）', mapId: 'BUS.SEMICONDUCTOR.WAFER_ECON' },
   { id: 'SYSTEM.SEMICONDUCTOR.CHIP_FABRICATION_FOUNDATION', x: 955, y: 485, labelSide: 'left', mapLabel: 'Fabrication（芯片制造）', mapId: 'SYSTEM.SEMICONDUCTOR.FABRICATION' },
@@ -157,7 +160,7 @@ const makeIslandPolygon = (point: DomainPoint, scale = 1) =>
     .join(' ')
 
 function App() {
-  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION')
+  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING')
   const [selectedDomainId, setSelectedDomainId] = useState('FRONTIER')
 
   const selectedNode = useMemo(

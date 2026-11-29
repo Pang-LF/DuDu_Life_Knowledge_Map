@@ -1,0 +1,44 @@
+id: "BUS.AI.INFERENCE_SERVING_ECONOMICS"
+name_en: "Inference Serving Economics"
+name_zh: "推理服务经济学"
+domain: "BUSINESS"
+module: "Industry Atlas — Artificial Intelligence"
+importance: "Applied"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "Inference-serving economics converts a fixed model state plus accelerators, memory, scheduling, networking and operations into accepted live responses, then compares capacity cost, token or request usage, latency SLOs, throughput, utilization and residual quality risk under one workload boundary."
+why: "Token price is not provider cost, token throughput is not request throughput, and more batching can raise total throughput while worsening one user's queue or inter-token latency; business value requires an accepted-output denominator."
+mechanism: "Fix the model, tokenizer, precision, hardware, decoding, length distribution, concurrency, quality gate and SLO; trace customer payment to model and infrastructure providers; measure queue, TTFT, ITL, request and token throughput, cache occupancy, retries and rejected outputs; divide complete capacity cost by accepted responses rather than raw tokens alone."
+example: "The 2023 vLLM paper showed that PagedAttention reduced KV-cache fragmentation and enabled more concurrent requests, yielding roughly 2–4 times throughput at similar latency across its reported comparisons, while a transparent teaching model shows that doubled token throughput lowers cost only if accepted response output also increases under the same quality and SLO."
+my_take: "I should evaluate inference with cost per accepted response under explicit latency and quality boundaries, then ask who controls weights, runtime, pricing, customer workflow and the risk of failed or rejected outputs."
+
+prerequisites:
+  - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
+  - "BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS"
+  - "BUS.SEMICONDUCTOR.AI_WORKLOAD_VALUE_CHAIN_APPLICATION"
+connections:
+  - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
+  - "BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS"
+  - "BUS.AI.MODEL_TRAINING_ECONOMICS"
+  - "BUS.SEMICONDUCTOR.AI_WORKLOAD_VALUE_CHAIN_APPLICATION"
+  - "BUS.SEMICONDUCTOR.CLOUD_CAPACITY_ECONOMICS"
+  - "BUS.SEMICONDUCTOR.ACCELERATOR_PERFORMANCE_ECONOMICS"
+  - "SYSTEM.COMPUTE.CLOUD_RESOURCE_ABSTRACTION_VIRTUALIZATION_SCHEDULING"
+  - "SYSTEM.COMPUTE.DATA_CENTER_POWER_COOLING_RACK_CAPACITY"
+  - "META.SYSTEMS.BOTTLENECK"
+  - "META.PROBABILITY.EXPECTED_VALUE"
+  - "CASE.BERKELEY.VLLM.PAGEDATTENTION.2023"
+questions:
+  - "Under fixed model, hardware, length, quality and SLO boundaries, how do TTFT, ITL, request throughput, token throughput and cost per accepted response change when cache management or batching changes?"
+cases:
+  - "Berkeley vLLM and PagedAttention, 2023"
+
+first_seen: "2026-11-28"
+last_reviewed: "2026-11-28"
+next_review: "2026-12-05"
+sources:
+  - "https://arxiv.org/abs/2309.06180"
+  - "https://github.com/vllm-project/vllm"
+  - "https://docs.vllm.ai/en/stable/benchmarking/cli/"
+notes: "Industry-application L1 candidate pending a Teach-back that distinguishes input and output tokens, TTFT and ITL, request and token throughput, provider capacity cost and customer price, and explains how batching or cache changes affect accepted responses rather than raw activity alone."

@@ -1,5 +1,18 @@
 # CHANGELOG
 
+## 2026-11-28
+
+- 已将易读 HTML 课程发送至当前账户 Gmail；会话标识为 `1a2297e3e218e445`，并确认邮件同时位于 `SENT` 与 `INBOX`
+- 从 2026-11-27 Foundation Model 的真实进度直接进入 Inference Foundation；最近 7 个实际日志为 11 月 21、22、23、24、25、26 与 27 日，没有新断点，保留 11 月 20 日历史空缺
+- 新增 `FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING`，把固定 Model State 与请求级 Tokens、Sampling Configuration、KV Cache 和 Timing State 分开
+- 跟随一条 Prompt 经过 Tokenization、Prefill、KV Cache、Logits、Autoregressive Decoding、Stop 与 Detokenization，并用非生成式分类作为反例界定边界
+- 用 128 个输出 Token、0.90 秒 TTFT 与 35 ms ITL 的透明模型得到约 5.35 秒端到端时间；TTFT、ITL、Request Throughput 与 Token Throughput 不互换
+- 新增 `CASE.BERKELEY.VLLM.PAGEDATTENTION.2023`；按七段叙事记录 OPT-13B / A100 40 GB 的参数与 KV Cache 压力、20.4%–38.2% 有效槽位占比及 PagedAttention 的按需 Block 映射
+- 保留 vLLM 证据边界：作者系统、作者重实现基线、合成到达过程与特定模型硬件不能被写成所有推理服务的普遍定律
+- 新增 `BUS.AI.INFERENCE_SERVING_ECONOMICS`，只回答一次 Model API 付款购买什么，并以每小时 120 单位服务成本、30 / 60 个合格响应说明每个 Accepted Response 成本从 4 降到 2 的摊薄机制
+- 更新 Foundation Model、Training、GPU、Roofline、Artificial Intelligence Industry Apprenticeship、Question Bank、CURRENT_STATE 与网站数据；旧节点只记录 review / transfer
+- 下一课锁定 Application Architecture Foundation
+
 ## 2026-11-27
 
 - 已将易读 HTML 课程发送至当前账户 Gmail；会话标识为 `KtbxLxgNLzWldGMTKdnKKqsSGnVhjpZcRL`，并确认邮件同时位于 `SENT` 与 `INBOX`

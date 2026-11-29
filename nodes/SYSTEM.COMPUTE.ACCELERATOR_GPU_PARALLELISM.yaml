@@ -28,6 +28,8 @@ connections:
   - "META.SYSTEMS.INTERDEPENDENCE"
   - "META.SYSTEMS.BOTTLENECK"
   - "FRONTIER.AI.INFRASTRUCTURE"
+  - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
+  - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
   - "CASE.ALEXNET.GPU_PARALLEL_TRAINING.2012"
   - "CASE.GOOGLE.TPU_V1.ROOFLINE_INFERENCE.2013_2017"
   - "CASE.OLCF.SUMMIT.NODE_ARCHITECTURE_DEPLOYMENT.2012_2019"
@@ -37,7 +39,7 @@ cases:
   - "AlexNet GPU parallel training and ImageNet result, 2012"
 
 first_seen: "2026-11-11"
-last_reviewed: "2026-11-24"
+last_reviewed: "2026-11-28"
 next_review: "2026-11-18"
 sources:
   - "https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf"

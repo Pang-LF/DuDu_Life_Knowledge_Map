@@ -6,6 +6,23 @@ This apprenticeship follows how data, training, foundation models, inference, ap
 
 ## Progress
 
+### 2026-11-28 — Model State Is Shared; Live Request State Is Not
+
+- Continuity: continued directly from the completed 2026-11-27 Foundation Model lesson; no new completion gap was present, and the historical 2026-11-20 gap remains unfilled.
+- Question: what does one model-API payment buy, and why can input tokens, output tokens, latency, throughput and accepted-response cost not be substituted for one another?
+- Parent concept: inference applies a fixed trained model state to a new input without backpropagation or parameter updates; generative autoregressive inference is one form of this parent concept.
+- Core object: `FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING` separates shared model state from request-local tokens, sampling configuration, KV cache and timing state.
+- Minimum unit: one live prompt is tokenized, processed in prefill to create prompt KV state and first-token logits, then decoded one token at a time until a stop condition, detokenized and released.
+- Service metrics: TTFT, ITL, end-to-end latency, request throughput and token throughput use different clocks and denominators; a transparent 128-output-token model with 0.90-second TTFT and 35-ms ITL yields about 5.35 seconds end to end.
+- vLLM evidence: for OPT-13B on a 40-GB A100, the paper listed about 26 GB of parameters and 12 GB for KV cache; one maximum-length request could require about 1.6 GB, while compared contiguous-allocation systems stored actual token state in only 20.4%–38.2% of allocated cache.
+- System decision: PagedAttention maps logical KV blocks to non-contiguous physical blocks and allocates them as sequences grow, allowing more real requests to batch despite a 20%–26% local attention-kernel latency overhead in the paper's microbenchmark.
+- Outcome boundary: the paper summarized roughly 2–4 times throughput at similar latency across its reported comparisons, but gains depended on model, sequence distribution, baseline, arrival process and whether memory rather than compute was binding.
+- Vocabulary: Model Serving, Input / Output Token, TTFT, ITL, KV Cache and Throughput are explained through their historical problem, payer, beneficiary, example and common misunderstanding.
+- Money and power: customers or applications pay for a service boundary; providers pay for model development or licensing, accelerators, HBM, servers, networking, energy, redundancy and operations; application teams retain task quality, workflow and business-interruption risk.
+- Transparent economics: a hypothetical 120-unit-per-hour deployment costs 4 units per accepted response at 30 accepted responses per hour and 2 units at 60, only if quality and SLO remain fixed; these are not vendor prices.
+- Status: `FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING` and `BUS.AI.INFERENCE_SERVING_ECONOMICS` at L1 candidate; Foundation Model, Training and prior Compute nodes are review / transfer only.
+- Next: Application Architecture Foundation — how prompts, retrieval, rules, tools, state and evaluation surround one model call without prematurely treating the system as an agent.
+
 ### 2026-11-27 — One Shared Checkpoint Is Not One Finished Product
 
 - Continuity: continued directly from the completed 2026-11-26 Training Step lesson; no new completion gap was present, and the historical 2026-11-20 gap remains unfilled.

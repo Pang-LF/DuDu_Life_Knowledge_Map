@@ -28,6 +28,7 @@ connections:
   - "META.SYSTEMS.BOTTLENECK"
   - "META.SYSTEMS.INTERDEPENDENCE"
   - "FRONTIER.AI.INFRASTRUCTURE"
+  - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
   - "CASE.GOOGLE.TPU_V1.ROOFLINE_INFERENCE.2013_2017"
   - "CASE.OLCF.SUMMIT.NODE_ARCHITECTURE_DEPLOYMENT.2012_2019"
 questions:
@@ -36,7 +37,7 @@ cases:
   - "Google TPU v1 production inference Roofline analysis, 2013-2017"
 
 first_seen: "2026-11-12"
-last_reviewed: "2026-11-24"
+last_reviewed: "2026-11-28"
 next_review: "2026-11-19"
 sources:
   - "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/Archive/EECS-2008-134.pdf"

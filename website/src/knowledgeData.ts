@@ -1140,7 +1140,7 @@ export const nodes: GraphNode[] = [
     domain: 'FRONTIER',
     mastery: 'L1 candidate',
     summary: 'A foundation model is a broadly pretrained shared parameter starting point, not a finished universal product; transfer is the measured reuse advantage and adaptation converts the common state into a task-specific candidate.',
-    connections: ['FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE', 'FRONTIER.AI.QUALIFIED_TRAINING_DATA_FOUNDATION', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'SYSTEM.COMPUTE.NOVEMBER_INTEGRATION_AI_INFRASTRUCTURE_BRIDGE', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.GOOGLE.BERT.PRETRAINING_TRANSFER.2018_2019'],
+    connections: ['FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE', 'FRONTIER.AI.QUALIFIED_TRAINING_DATA_FOUNDATION', 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'SYSTEM.COMPUTE.NOVEMBER_INTEGRATION_AI_INFRASTRUCTURE_BRIDGE', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.GOOGLE.BERT.PRETRAINING_TRANSFER.2018_2019'],
   },
   {
     id: 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS',
@@ -1148,7 +1148,23 @@ export const nodes: GraphNode[] = [
     domain: 'BUSINESS',
     mastery: 'L1 candidate',
     summary: 'Shared pretraining cost is amortized across downstream tasks that pass evaluation, while each task still bears data, adaptation, evaluation, inference, integration, maintenance and common-mode risk.',
-    connections: ['FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE', 'BUS.SEMICONDUCTOR.AI_WORKLOAD_VALUE_CHAIN_APPLICATION', 'BUS.SEMICONDUCTOR.CLOUD_TCO_BUILD_BUY_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'CASE.GOOGLE.BERT.PRETRAINING_TRANSFER.2018_2019'],
+    connections: ['FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE', 'BUS.SEMICONDUCTOR.AI_WORKLOAD_VALUE_CHAIN_APPLICATION', 'BUS.SEMICONDUCTOR.CLOUD_TCO_BUILD_BUY_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'CASE.GOOGLE.BERT.PRETRAINING_TRANSFER.2018_2019'],
+  },
+  {
+    id: 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING',
+    label: 'Inference Foundation（推理基础）',
+    domain: 'FRONTIER',
+    mastery: 'L1 candidate',
+    summary: 'Inference holds learned parameters fixed and transforms request tokens into outputs; prefill builds request-local state and autoregressive decoding repeatedly selects one next token, so latency, throughput and cost depend on both model computation and live-state management.',
+    connections: ['FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'SYSTEM.COMPUTE.ACCELERATOR_GPU_PARALLELISM', 'SYSTEM.COMPUTE.ROOFLINE_ARITHMETIC_INTENSITY', 'META.SYSTEMS.BOTTLENECK', 'META.SYSTEMS.DELAY', 'CASE.BERKELEY.VLLM.PAGEDATTENTION.2023'],
+  },
+  {
+    id: 'BUS.AI.INFERENCE_SERVING_ECONOMICS',
+    label: 'Inference Serving Economics（推理服务经济学）',
+    domain: 'BUSINESS',
+    mastery: 'L1 candidate',
+    summary: 'A model API sells a metered service outcome produced by shared model state and request-local compute, memory and scheduling; cost per accepted response depends on utilization, sequence length, service objectives and acceptance rather than token price alone.',
+    connections: ['FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.MODEL_TRAINING_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_CAPACITY_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'CASE.BERKELEY.VLLM.PAGEDATTENTION.2023'],
   },
   {
     id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER',
@@ -1503,6 +1519,14 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE', 'FRONTIER.AI.QUALIFIED_TRAINING_DATA_FOUNDATION', 'META.SOURCE_EVALUATION.FOUNDATION'],
   },
   {
+    id: 'CASE.BERKELEY.VLLM.PAGEDATTENTION.2023',
+    label: 'Berkeley vLLM PagedAttention 2023（vLLM 分页注意力）',
+    domain: 'FRONTIER',
+    mastery: 'Case studied',
+    summary: 'vLLM treated each request\'s KV cache as block-mapped live state; PagedAttention reduced fragmentation and enabled flexible scheduling, improving serving throughput on the authors\' workloads despite extra local kernel overhead.',
+    connections: ['FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'SYSTEM.COMPUTE.ACCELERATOR_GPU_PARALLELISM', 'SYSTEM.COMPUTE.ROOFLINE_ARITHMETIC_INTENSITY', 'META.SYSTEMS.BOTTLENECK', 'META.SYSTEMS.DELAY'],
+  },
+  {
     id: 'CASE.AWS.S3.STRONG_CONSISTENCY_TRANSITION.2006_2020',
     label: 'Amazon S3 Strong-consistency Transition 2006–20（S3 强一致性转变）',
     domain: 'SYSTEM',
@@ -1777,12 +1801,12 @@ export const nodes: GraphNode[] = [
 ]
 
 export const todayBrief = {
-  date: '2026-11-27',
-  title: 'Foundation Model Foundation（基础模型基础）',
-  question: '同一份预训练参数为什么能成为多个任务的共同起点，而每个任务仍需自己的适配与评价？',
-  reading: '45-60 min：跟随同一 BERT Checkpoint 进入分类、答案抽取与 Token 标注，拆开 Pretraining、Transfer、Adaptation 与 Task Model。',
-  discussion: '20-30 min：重建共同参数中什么被复用、什么为任务改变，并用合格任务而非下载次数审计 Pretraining 成本摊销。',
-  next: '2026-11-28：Inference Foundation（推理基础）— 固定参数怎样把一次输入变成输出。',
+  date: '2026-11-28',
+  title: 'Inference Foundation（推理基础）',
+  question: '固定模型怎样经 Tokenization、Prefill 与 Decoding 把一次请求变成输出，而 Cache 与调度又怎样改变 Latency、Throughput 和 Cost？',
+  reading: '45-60 min：跟随一条 Prompt 从 Tokenization 到 Autoregressive Decoding，分清共享 Model State 与请求级 KV Cache。',
+  discussion: '20-30 min：用 TTFT、ITL、Throughput 和 Accepted Response 重建一次模型服务的技术与经济边界。',
+  next: '2026-11-29：Application Architecture Foundation（应用架构基础）— Model Call 怎样成为可验收产品工作流的一部分。',
 }
 
 export const monthlyTrack = [

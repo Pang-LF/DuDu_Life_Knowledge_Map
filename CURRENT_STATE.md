@@ -1,6 +1,6 @@
 # CURRENT_STATE.md
 
-Last updated: 2026-11-27
+Last updated: 2026-11-28
 
 ## Current Phase（当前阶段）
 
@@ -79,7 +79,7 @@ Last updated: 2026-11-27
 
 ## Next Immediate Focus（下一步）
 
-2026-11-28：进入 Inference Foundation（推理基础），解释一个固定的已适配模型怎样把一次输入经 Tokenization、Forward Computation 与 Decoding 变成输出，并把 Model State、Live Request、Latency、Throughput 与 Cost 分开；不提前把 Application 或 Agent 作为平行主课。
+2026-11-29：进入 Application Architecture Foundation（应用架构基础），解释一项真实 AI 产品怎样把固定 Model Call 与 System Prompt、Retrieval、Rules、Tools、Application State 与 Evaluation 组合成可验收工作流，并严格区分 Model Capability、Application Capability 与 Agent；不提前把 Agent 循环作为平行主课。
 
 ## Operating Model（运行模型）
 
@@ -90,6 +90,8 @@ Last updated: 2026-11-27
 Gmail test passed（Gmail 测试通过）：2026-09-08，发送到 `me` 可进入用户 Gmail 收件箱。
 
 ## Latest Daily Brief（最新每日简报）
+
+2026-11-28：从 11 月 27 日 Foundation Model 的真实进度直接进入 Inference Foundation；最近 7 个实际日志为 11 月 21、22、23、24、25、26 与 27 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先定义 Inference 为固定已训练参数、在输入与运行配置下计算输出的过程，再跟随一条 Prompt 经过 Tokenization、Prefill、KV Cache、Logits、Autoregressive Decoding、Stop 与 Detokenization；Model State 与每个 Live Request 的 Tokens、Sampling Configuration、KV Cache 和 Timing State 被严格分开。透明时延模型用 128 个输出 Token、0.90 秒 TTFT 与 35 ms ITL 得到约 5.35 秒端到端时间，说明 TTFT、ITL、Request Throughput 与 Token Throughput 不能互换。Berkeley vLLM / PagedAttention 案例按七段叙事展开：论文在 A100 40 GB 上以 OPT-13B 为例，参数约占 26 GB，余下约 12 GB 可放 KV Cache，最多约 15,700 个 Token 槽；单条 2,048 Token 请求的 KV Cache 可达约 1.6 GB，而论文测得先前系统中实际 Token State 只占已分配 KV Cache 的 20.4%–38.2%。PagedAttention 用固定大小 Block 与 Block Table 按需映射 KV 状态；局部 Kernel 有 20%–26% 延迟开销，但更低碎片与更灵活调度使论文工作负载中的服务请求率相对基线提升。该数据来自作者系统、重实现基线与合成到达过程，不是所有模型、硬件或流量的普遍定律。Industry Apprenticeship 只回答一次 Model API 付款购买什么：用 120 单位每小时固定服务成本、30 或 60 个合格响应的透明假设说明每个 Accepted Response 成本可从 4 降到 2；数字不是公司账单，也不代表质量或尾延迟自动改善。`FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING` 与 `BUS.AI.INFERENCE_SERVING_ECONOMICS` 为 L1 candidate；Foundation Model、Training、GPU 与 Roofline 只记录 review / transfer。下一课进入 Application Architecture Foundation。
 
 2026-11-27：从 11 月 26 日 Training Step 的真实进度直接进入 Foundation Model Foundation；最近 7 个实际日志为 11 月 19、21、22、23、24、25 与 26 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先定义 Trained Model 为架构、输入表示、学得参数与配置共同构成的函数状态，再把 Foundation Model 定义为在广泛数据上预训练、可适配到多项下游任务的共同参数起点；Pretraining、Transfer、Adaptation、Task Model、Evaluation 与尚未正式教授的 Inference 被严格分开。主课跟随同一 BERT Checkpoint 进入情感分类、答案抽取与 Token 标注，说明共同参数提供可复用上下文表示，而任务接口、标签、损失、适配和评价仍各自存在。Google BERT 案例按七段叙事展开：BooksCorpus 约 8 亿词、英语 Wikipedia 约 25 亿词；Base / Large 约 1.10 亿 / 3.40 亿参数，用 Masked LM 与 NSP 训练 100 万步。作者报告 Base / Large 分别使用 16 / 64 个 TPU 芯片、各约四天；论文任务的下游 Fine-tuning 在单 TPU 上最多约一小时，但硬件数量、数据、搜索与工程边界不同，不能作为统一成本比。GLUE 82.1 被标明为排除 WNLI 的混合指标汇总；SQuAD 1.1 93.2 是七模型 Ensemble 加 TriviaQA，单模型为 91.8；Benchmark 不被误写成通用能力百分比。Industry Apprenticeship 把 Model Checkpoint、Fine-tuning、Model API 与 Downstream Task 分开，用 1,000 万元假设预训练成本、100 个尝试任务和 20 个合格任务说明摊销分母应为 Accepted Task；数字不是公司账单。`FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION` 与 `BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS` 为 L1 candidate；Data、Training、Training Economics 与 AI Infrastructure 只记录 review / transfer。下一课进入 Inference Foundation。
 

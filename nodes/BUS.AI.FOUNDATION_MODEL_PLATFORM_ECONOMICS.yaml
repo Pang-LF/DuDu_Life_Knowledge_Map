@@ -17,6 +17,7 @@ prerequisites:
   - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
   - "BUS.AI.MODEL_TRAINING_ECONOMICS"
   - "BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE"
+  - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
 connections:
   - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
   - "BUS.AI.MODEL_TRAINING_ECONOMICS"
@@ -32,10 +33,10 @@ cases:
   - "Google BERT pretraining and downstream fine-tuning, 2018-2019"
 
 first_seen: "2026-11-27"
-last_reviewed: "2026-11-27"
+last_reviewed: "2026-11-28"
 next_review: "2026-12-04"
 sources:
   - "https://aclanthology.org/N19-1423/"
   - "https://github.com/google-research/bert"
   - "https://arxiv.org/abs/2108.07258"
-notes: "Industry-application L1 candidate pending a Teach-back that uses accepted downstream tasks as the amortization denominator, separates checkpoint ownership from API access, and assigns adaptation, evaluation, inference, maintenance and common-mode risk without inventing private prices."
+notes: "Industry-application L1 candidate pending a Teach-back that uses accepted downstream tasks as the amortization denominator, separates checkpoint ownership from API access, and assigns adaptation, evaluation, inference, maintenance and common-mode risk without inventing private prices. Reviewed on 2026-11-28 by carrying shared-model economics into request-level inference service; no automatic mastery upgrade."
