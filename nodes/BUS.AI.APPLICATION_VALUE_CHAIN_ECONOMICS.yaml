@@ -19,6 +19,8 @@ prerequisites:
   - "BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS"
 connections:
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
+  - "BUS.AI.AGENT_WORKFLOW_ECONOMICS"
   - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
   - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
   - "BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS"
@@ -33,10 +35,10 @@ cases:
   - "Meta / UCL Retrieval-Augmented Generation over Wikipedia, 2020"
 
 first_seen: "2026-11-29"
-last_reviewed: "2026-11-29"
-next_review: "2026-12-06"
+last_reviewed: "2026-11-30"
+next_review: "2026-12-07"
 sources:
   - "https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html"
   - "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
   - "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
-notes: "Industry-application L1 candidate pending a Teach-back that maps model, retrieval, orchestration, tool, evaluation and human-operations money flows, uses accepted workflow as the denominator, and identifies which private price, retention, switching-cost and margin evidence remains unavailable."
+notes: "Reviewed through transfer on 2026-11-30 without mastery upgrade. Industry-application L1 candidate remains pending a Teach-back that maps model, retrieval, orchestration, tool, evaluation and human-operations money flows, uses accepted workflow as the denominator, and identifies which private price, retention, switching-cost and margin evidence remains unavailable."

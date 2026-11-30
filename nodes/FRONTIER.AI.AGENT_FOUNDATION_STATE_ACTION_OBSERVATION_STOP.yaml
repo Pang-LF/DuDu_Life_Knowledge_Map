@@ -1,0 +1,44 @@
+id: "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
+name_en: "Agent Foundation — Observation, State, Action and Stop"
+name_zh: "智能体基础——观察、状态、行动与停止"
+domain: "FRONTIER"
+module: "Artificial Intelligence（人工智能）"
+importance: "Core"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "A bounded agent is an application system that pursues a defined goal by repeatedly receiving an environment observation, updating explicit task state, proposing an action from an allowed action space, executing only through an authorized runtime, incorporating the tool result, and stopping on success, budget, permission, risk, failure or human-escalation conditions."
+why: "Without separating model proposals from runtime execution and explicit stopping, any multi-call workflow can be mislabeled autonomous while permission, repeated side effects, state corruption, cost accumulation and infinite-loop risks remain hidden."
+mechanism: "Represent goals, evidence, progress, permissions, budgets and errors in versioned state; let a model or policy propose a schema-valid action; enforce identity, authorization and risk gates outside the model; execute through bounded tools with logging and idempotency where needed; convert results into sourced observations; update state; then independently decide Continue, Success, Fail or Escalate."
+example: "The 2022–2023 ReAct study interleaved model-generated reasoning, task-specific actions and environment observations; a failed Front Row search caused the next query to change, while explicit Finish actions and task step limits bounded the loop."
+my_take: "I should treat the model as an action proposer inside an application-hosted loop, keep state and permissions explicit, and measure whether the whole task ends correctly rather than rewarding more steps or tool calls."
+
+prerequisites:
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
+  - "META.SYSTEMS.FEEDBACK_LOOP"
+connections:
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
+  - "BUS.AI.AGENT_WORKFLOW_ECONOMICS"
+  - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+  - "META.SYSTEMS.FEEDBACK_LOOP"
+  - "META.PROBABILITY.EXPECTED_VALUE"
+  - "META.SOURCE_EVALUATION.FOUNDATION"
+  - "META.CAUSAL.SELECTION_BIAS"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "CASE.PRINCETON_GOOGLE.REACT.REASONING_ACTING.2022_2023"
+questions:
+  - "For one agent task, how do observation, explicit state, action proposal, authorization, runtime execution, tool result, recovery and stopping remain separately testable, and which failures belong to the model versus the application?"
+cases:
+  - "Princeton / Google ReAct Reasoning and Acting, 2022–2023"
+
+first_seen: "2026-11-30"
+last_reviewed: "2026-11-30"
+next_review: "2026-12-07"
+sources:
+  - "https://openreview.net/pdf?id=WE_vluYUL-X"
+  - "https://react-lm.github.io/"
+  - "https://www.nist.gov/news-events/news/2025/08/lessons-learned-consortium-tool-use-agent-systems"
+  - "https://www.nccoe.nist.gov/sites/default/files/2026-02/accelerating-the-adoption-of-software-and-ai-agent-identity-and-authorization-concept-paper.pdf"
+notes: "L1 candidate pending a Teach-back that reconstructs a bounded loop for an unfamiliar task, distinguishes observation, explicit task state, model proposal, permission and execution, defines recovery and all stop conditions, and explains when a fixed workflow is safer or cheaper."

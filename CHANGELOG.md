@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## 2026-11-30
+
+- 已将易读 HTML 课程发送至当前账户 Gmail；会话标识为 `1a22c62c3158f850`，并确认邮件同时位于 `UNREAD`、`SENT` 与 `INBOX`
+- 从 2026-11-29 Application Architecture 的真实进度直接进入 Agent Foundation；最近 7 个实际日志为 11 月 23、24、25、26、27、28 与 29 日，没有新断点，保留 11 月 20 日历史空缺
+- 新增 `FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP`，把 Agent 定义为由应用托管、受权限、预算、评价和停止条件约束的 Observation → State → Action → Tool Result 闭环
+- 严格区分 Model Action Proposal、Policy / Permission Gate 与 Runtime Execution；Prompt 不能创造硬权限，模型提出 Finish 也不等于任务已经通过验收
+- 跟随 ReAct 的 Apple Remote / Front Row 搜索改道，说明真实 Observation 必须进入下一轮并改变 Action，机械 Retry 或多 Tool Workflow 不自动构成 Agent
+- 新增 `CASE.PRINCETON_GOOGLE.REACT.REASONING_ACTING.2022_2023`；按七段叙事记录 HotpotQA、FEVER、ALFWorld 与 WebShop 的同源消融、交互结果和生产边界
+- 保留不利对照：HotpotQA 中 ReAct 27.4 高于 Act 25.7、低于 CoT 29.4；FEVER 中 ReAct 60.9 高于 Act 58.9 与 CoT 56.3
+- 解释 ALFWorld 134 个未见游戏中 ReAct Best-of-six 71% 与六组平均 57% 回答不同问题；WebShop 500 条指令中 ReAct 40.0%、Act 30.1%、Human Expert 59.6%
+- 用论文伦理声明限定证据：Benchmark Tool 不能真实购买或编辑 Wikipedia；NIST 2025 / 2026 材料用于区分权限、环境、身份、委托、日志与 HITL，后者并非强制标准
+- 用八个独立 95% 步骤约 66.3% 全对的透明模型解释多步误差累积，同时明确真实错误相关性和 Recovery 会改变结果
+- 新增 `BUS.AI.AGENT_WORKFLOW_ECONOMICS`，以 Accepted Agent Task 而非 Model Call / Tool Call 为分母，追踪 Model、Runtime、Identity、Tool、Evaluation 与 Human Operations 的钱、控制权和剩余风险
+- 用 600 / 60 = 10.00 与 660 / 80 = 8.25 的透明假设说明新增控制成本可能降低合格单位成本；数字不是公司账单
+- 更新 Application Architecture、Application Economics、Artificial Intelligence Industry Apprenticeship、Question Bank、CURRENT_STATE 与网站数据；旧节点只记录 review / transfer
+- 下一课锁定 AI Workflow & Evaluation Integration
+
 ## 2026-11-29
 
 - 已将易读 HTML 课程发送至当前账户 Gmail；会话标识为 `1a2298bfa792bdbf`，并确认邮件同时位于 `UNREAD`、`SENT` 与 `INBOX`

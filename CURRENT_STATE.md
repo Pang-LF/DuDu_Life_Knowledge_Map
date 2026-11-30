@@ -1,6 +1,6 @@
 # CURRENT_STATE.md
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 ## Current Phase（当前阶段）
 
@@ -79,7 +79,7 @@ Last updated: 2026-11-29
 
 ## Next Immediate Focus（下一步）
 
-2026-11-30：进入 Agent Foundation（智能体基础），解释应用何时从一次受控 Model Call 或预定 Workflow 变成 Observation → State → Action → Tool Result → Stop 的有限循环，并把模型生成、工具执行、权限、状态、预算、错误恢复与终止条件分开；不把 Multi-agent 或长期自主性提前作为平行主课。
+2026-12-01：进入 AI Workflow & Evaluation Integration（AI 工作流与评价整合），把 Data、Model、Inference、Application、Agent、Human Oversight、Monitoring 与 Feedback 接成一个可观测、可回滚、可持续评价的生产系统；只完成第一轮整合，不把 Multi-agent 或长期自主性提前作为平行主课。
 
 ## Operating Model（运行模型）
 
@@ -90,6 +90,8 @@ Last updated: 2026-11-29
 Gmail test passed（Gmail 测试通过）：2026-09-08，发送到 `me` 可进入用户 Gmail 收件箱。
 
 ## Latest Daily Brief（最新每日简报）
+
+2026-11-30：从 11 月 29 日 Application Architecture 的真实进度直接进入 Agent Foundation；最近 7 个实际日志为 11 月 23、24、25、26、27、28 与 29 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先定义 Agent 为在有限行动空间与权限、预算、评价和终止边界内，为明确目标反复观察环境、更新显式状态、选择并执行行动的应用系统，再把最小循环拆成 Observation、Agent State、Action Proposal、Policy / Permission Gate、Runtime Execution、Tool Result、Recovery 与 Stop；模型生成只是 Proposal，不能自行创造权限或宣告任务通过。主课跟随 ReAct 的 Apple Remote / Front Row 问题，展示歧义搜索结果怎样把下一 Action 改为 Front Row (software)，并用同源消融保留不利证据：HotpotQA 中 ReAct 27.4 高于 Act 25.7、低于 CoT 29.4；FEVER 中 ReAct 60.9 高于 Act 58.9 与 CoT 56.3。ALFWorld 134 个未见游戏中 ReAct Best-of-six 为 71%、六组平均 57%；WebShop 500 条指令中 ReAct 40.0%、Act 30.1%、Human Expert 59.6%。论文明确限制安全 Action，不能真实购买或编辑 Wikipedia；NIST 2025 / 2026 材料用于区分 Tool Permission、环境可信度、Identity、Delegation、Least Privilege、Logging 与 HITL，后者为研讨总结和 Draft Concept Paper 而非强制标准。透明教学模型用八个独立 95% 步骤得到约 66.3% 全部正确概率，说明多步误差累积但不作为实测；行业只回答 Agent 为什么不能按 Model Call 验收，用 600 / 60 = 10.00 与 660 / 80 = 8.25 说明控制成本上升仍可能降低 Cost per Accepted Agent Task，数字不是公司账单。`FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP` 与 `BUS.AI.AGENT_WORKFLOW_ECONOMICS` 为 L1 candidate；Application、Inference、Source Evaluation、Selection Bias、Expected Value、Feedback Loop 与 Cloud Shared Responsibility 只记录 review / transfer。下一课进入 AI Workflow & Evaluation Integration。
 
 2026-11-29：从 11 月 28 日 Inference Foundation 的真实进度直接进入 Application Architecture Foundation；最近 7 个实际日志为 11 月 22、23、24、25、26、27 与 28 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先定义 AI Application 为协调模型调用与非模型组件、在明确 Policy、State 与 Evaluation 边界内交付外部可用结果的软件系统，再把 Application Architecture 定义为职责、接口、数据流、状态与验收点的安排；Model Capability、Application Capability 与尚未正式教授的 Agent 被严格分开。主课跟随一条员工政策问题经过 Identity / Intake、System Prompt、Authorized Retrieval、Context Assembly、固定 Model Call、Rules / Tools、Citation Validation 与 Accept / Reject / Escalate；System Prompt 不是硬权限，RAG 不是事实保证，使用 Tool 也不自动构成 Agent。Meta / UCL 2020 RAG 案例按七段叙事展开：约 4 亿参数的 BART-large 生成器与约 2,100 万个 Wikipedia 100-word 段落属于不同状态边界；仅替换 2016 / 2018 索引、未重训生成器，匹配年份世界领导人问题正确率为 70% / 68%，错配时为 12% / 4%。452 对 Jeopardy 输出的人评中，RAG 更事实正确占 42.7%、BART 为 7.1%，这些是特定成对评价而非通用准确率。Industry Apprenticeship 只回答支付 Model API 为什么没有买到完整应用：追踪 Model、Retrieval、Application / Orchestration、Tool、Evaluation 与 Human Operations 的钱、控制权和剩余风险；透明假设用 200 单位总成本 / 40 个 Accepted Workflow = 5.00，与 220 / 70 ≈ 3.14 对照，数字不是供应商价格。`FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION` 与 `BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS` 为 L1 candidate；Inference、Foundation Model、Source Evaluation、Selection Bias 与 Cloud Shared Responsibility 只记录 review / transfer。下一课进入 Agent Foundation。
 

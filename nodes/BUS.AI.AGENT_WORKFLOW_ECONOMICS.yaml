@@ -1,0 +1,40 @@
+id: "BUS.AI.AGENT_WORKFLOW_ECONOMICS"
+name_en: "AI Agent Workflow Economics"
+name_zh: "AI 智能体工作流经济学"
+domain: "BUSINESS"
+module: "Industry Atlas — Artificial Intelligence"
+importance: "Applied"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "Agent workflow economics assigns model-step, runtime, identity, tool, evaluation, recovery and human-operation costs and risks to tasks that satisfy goal, permission, side-effect integrity, quality and stopping gates, rather than treating model calls or tool calls as delivered value."
+why: "An agent can consume more tokens and tools while failing the task, repeating a transaction or stopping incorrectly; pricing and evaluation at the step level can therefore reward waste and transfer unpriced authorization or business-loss risk to the customer."
+mechanism: "Map each provider and internal owner, count all loop steps, retries, tool transactions, runtime and monitoring, identity controls, human escalation and failure costs, define an Accepted Agent Task with comparable goal and risk gates, then divide total cost by accepted tasks while testing whether a fixed workflow would perform better."
+example: "A transparent teaching model spends 600 units across model, tools, runtime and people for 60 accepted tasks, or 10 each; adding 60 units of state, idempotency and stop controls lowers unit cost to 8.25 only if accepted tasks rise to 80 under the same boundary."
+my_take: "I should buy and evaluate an agent by correctly accepted tasks and controlled side effects, not by autonomy claims, model-call volume or tool-call success, and I should always compare the bounded agent with a deterministic workflow."
+
+prerequisites:
+  - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
+  - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+connections:
+  - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+  - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
+  - "META.PROBABILITY.EXPECTED_VALUE"
+  - "META.CAUSAL.SELECTION_BIAS"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "CASE.PRINCETON_GOOGLE.REACT.REASONING_ACTING.2022_2023"
+questions:
+  - "Why should agent economics use accepted agent tasks rather than model calls or tool calls, and who pays for loop steps, recovery, authorization, human escalation and residual side-effect risk?"
+cases:
+  - "Princeton / Google ReAct Reasoning and Acting, 2022–2023"
+
+first_seen: "2026-11-30"
+last_reviewed: "2026-11-30"
+next_review: "2026-12-07"
+sources:
+  - "https://openreview.net/pdf?id=WE_vluYUL-X"
+  - "https://www.nist.gov/news-events/news/2025/08/lessons-learned-consortium-tool-use-agent-systems"
+  - "https://www.nccoe.nist.gov/sites/default/files/2026-02/accelerating-the-adoption-of-software-and-ai-agent-identity-and-authorization-concept-paper.pdf"
+notes: "Industry-application L1 candidate pending a Teach-back that maps model, runtime, identity, tool, evaluation and human money flows, uses Accepted Agent Task as the denominator, and identifies private price, incident, retention, switching-cost and margin evidence that remains unavailable."

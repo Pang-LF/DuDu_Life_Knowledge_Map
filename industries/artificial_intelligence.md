@@ -6,6 +6,23 @@ This apprenticeship follows how data, training, foundation models, inference, ap
 
 ## Progress
 
+### 2026-11-30 — The Model Proposes; the Bounded Runtime Acts and Stops
+
+- Continuity: continued directly from the completed 2026-11-29 Application Architecture lesson; the latest seven actual logs are 11/23 through 11/29, with no new gap and the historical 2026-11-20 gap retained.
+- Question: why can agent work not be priced or accepted by one model call, and who pays for loop steps, state, permissions, recovery, stopping and residual side-effect risk?
+- Parent concept: a bounded agent is an application system that pursues a defined goal by repeatedly observing an environment, updating explicit task state, selecting an allowed action, executing through an authorized runtime and stopping on explicit success, budget, permission, risk, failure or escalation conditions.
+- Core object: `FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP` separates Observation, Agent State, Action Proposal, Policy / Permission Gate, Runtime Execution, Tool Result, Recovery and Stop.
+- Minimum unit: one Apple Remote research question changes its search from Front Row to Front Row (software) only after the environment returns an ambiguous observation, then stops after evidence supports keyboard function keys.
+- Vocabulary: Agent Runtime / Harness, Agent State, Action Schema, Stop Condition, Idempotency and Human-in-the-loop are explained through the problem each solves, payer, beneficiary, example and common misunderstanding.
+- ReAct evidence: on HotpotQA, ReAct 27.4 exact match beat Act 25.7 but trailed CoT 29.4; on FEVER, ReAct 60.9 beat Act 58.9 and CoT 56.3, so external action did not create a universal advantage.
+- Interactive evidence: across 134 unseen ALFWorld games, best-of-six ReAct success was 71% and six-prompt average 57%; across 500 WebShop instructions, ReAct success was 40.0%, Act 30.1% and human expert 59.6%.
+- Production boundary: the paper restricted tools to safe benchmark actions and explicitly prevented real purchases or Wikipedia edits; NIST materials treat tool permissions, environment trust, identity, delegation, monitoring and reversibility as separate deployment dimensions.
+- Transparent reliability: eight independently successful 95% steps yield about 66.3% all-correct probability, a teaching mechanism rather than an empirical agent estimate; real errors can correlate and recovery can restore some failures.
+- Money and power: model providers sell proposal capability; runtimes control state, orchestration and stopping; identity owners control delegation; tool owners control systems of record and side effects; customers retain business, compliance and residual-loss risk.
+- Transparent economics: a hypothetical 600 units / 60 accepted tasks is 10.00 each; adding 60 units of control and raising accepted tasks to 80 lowers the unit cost to 8.25 only under unchanged task and risk gates.
+- Status: `FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP` and `BUS.AI.AGENT_WORKFLOW_ECONOMICS` at L1 candidate; Application Architecture, Inference, Source Evaluation, Selection Bias, Expected Value, Feedback Loop and Cloud Shared Responsibility are review / transfer only.
+- Next: AI Workflow & Evaluation Integration — connect data, model, inference, application, agent, human oversight, monitoring and feedback into one observable and recoverable production system.
+
 ### 2026-11-29 — Application Capability Is Assembled, Not Stored in One Model
 
 - Continuity: continued directly from the completed 2026-11-28 Inference lesson; the latest seven actual logs are 11/22 through 11/28, with no new gap and the historical 2026-11-20 gap retained.

@@ -1172,7 +1172,7 @@ export const nodes: GraphNode[] = [
     domain: 'FRONTIER',
     mastery: 'L1 candidate',
     summary: 'An AI application coordinates a fixed model call with controlled instructions, authorized retrieval, rules or tools, persistent state and acceptance gates; each layer can add capability or create a separately testable failure.',
-    connections: ['FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS', 'CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020'],
+    connections: ['FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS', 'CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020'],
   },
   {
     id: 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS',
@@ -1180,7 +1180,23 @@ export const nodes: GraphNode[] = [
     domain: 'BUSINESS',
     mastery: 'L1 candidate',
     summary: 'Application value combines model, retrieval, orchestration, tool, evaluation and human-operation costs; the useful denominator is an accepted workflow under task, permission, quality and service gates rather than tokens or raw model outputs.',
-    connections: ['FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.PROBABILITY.EXPECTED_VALUE', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020'],
+    connections: ['FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.PROBABILITY.EXPECTED_VALUE', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020'],
+  },
+  {
+    id: 'FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP',
+    label: 'Agent Foundation（智能体基础）',
+    domain: 'FRONTIER',
+    mastery: 'L1 candidate',
+    summary: 'A bounded agent repeatedly turns sourced observations into explicit task state, proposes an allowed action, executes only through an authorized runtime, incorporates the tool result and stops on success, budget, permission, risk, failure or escalation conditions.',
+    connections: ['FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.PROBABILITY.EXPECTED_VALUE', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'CASE.PRINCETON_GOOGLE.REACT.REASONING_ACTING.2022_2023'],
+  },
+  {
+    id: 'BUS.AI.AGENT_WORKFLOW_ECONOMICS',
+    label: 'Agent Workflow Economics（智能体工作流经济学）',
+    domain: 'BUSINESS',
+    mastery: 'L1 candidate',
+    summary: 'Agent economics assigns model, runtime, identity, tool, evaluation, recovery and human-operation costs to accepted tasks that satisfy goal, authorization, side-effect integrity, quality and correct-stop gates rather than to calls or steps.',
+    connections: ['FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'CASE.PRINCETON_GOOGLE.REACT.REASONING_ACTING.2022_2023'],
   },
   {
     id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER',
@@ -1551,6 +1567,14 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS'],
   },
   {
+    id: 'CASE.PRINCETON_GOOGLE.REACT.REASONING_ACTING.2022_2023',
+    label: 'Princeton / Google ReAct 2022–23（推理与行动）',
+    domain: 'FRONTIER',
+    mastery: 'Case studied',
+    summary: 'ReAct interleaved reasoning context, bounded actions and environment observations; it improved over acting-only baselines in the reported tasks but did not beat reasoning-only prompting everywhere and excluded real dangerous actions.',
+    connections: ['FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS'],
+  },
+  {
     id: 'CASE.AWS.S3.STRONG_CONSISTENCY_TRANSITION.2006_2020',
     label: 'Amazon S3 Strong-consistency Transition 2006–20（S3 强一致性转变）',
     domain: 'SYSTEM',
@@ -1825,12 +1849,12 @@ export const nodes: GraphNode[] = [
 ]
 
 export const todayBrief = {
-  date: '2026-11-29',
-  title: 'Application Architecture Foundation（应用架构基础）',
-  question: '同一个固定模型怎样被 System Prompt、Retrieval、Rules / Tools、Application State 与 Evaluation 组合成可验收产品能力？',
-  reading: '45-60 min：跟随一条员工政策请求，从身份、检索和上下文走到固定 Model Call 与 Acceptance Gate。',
-  discussion: '20-30 min：区分 Model、Application 与 Agent，并用 Accepted Workflow 重建完整应用价值链。',
-  next: '2026-11-30：Agent Foundation（智能体基础）— 预定 Workflow 何时变成有权限、预算与停止条件的有限行动循环。',
+  date: '2026-11-30',
+  title: 'Agent Foundation（智能体基础）',
+  question: '应用何时从预定 Workflow 变成 Observation → State → Action → Tool Result → Stop 的有权限有限循环？',
+  reading: '45-60 min：跟随 ReAct 的一次搜索改道，拆开模型提议、Runtime 执行、权限、恢复与停止。',
+  discussion: '20-30 min：设计一个陌生任务的 Agent Loop，并用 Accepted Agent Task 重建完整经济分母。',
+  next: '2026-12-01：AI Workflow & Evaluation Integration — 把数据、模型、应用、Agent、人工、监控与反馈接回一个生产系统。',
 }
 
 export const monthlyTrack = [
