@@ -91,6 +91,9 @@ const nodePoints: NodePoint[] = [
   { id: 'FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', x: 750, y: 760, labelSide: 'left', mapLabel: 'Agent Foundation（智能体基础）', mapId: 'FRONTIER.AI.AGENT' },
   { id: 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', x: 285, y: 720, labelSide: 'right', mapLabel: 'Agent Economics（智能体经济学）', mapId: 'BUS.AI.AGENT.ECON' },
   { id: 'CASE.PRINCETON_GOOGLE.REACT.REASONING_ACTING.2022_2023', x: 845, y: 760, labelSide: 'right', mapLabel: 'ReAct 2022–23（推理与行动）', mapId: 'CASE.REACT.AGENT' },
+  { id: 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', x: 805, y: 795, labelSide: 'left', mapLabel: 'Workflow Evaluation（工作流评价）', mapId: 'FRONTIER.AI.WORKFLOW.EVAL' },
+  { id: 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', x: 250, y: 765, labelSide: 'right', mapLabel: 'Production Workflow Value（生产工作流价值）', mapId: 'BUS.AI.PRODUCTION.VALUE' },
+  { id: 'CASE.AIR_CANADA.CHATBOT.BEREAVEMENT_FARE.2022_2024', x: 900, y: 790, labelSide: 'right', mapLabel: 'Air Canada Chatbot（加拿大航空）', mapId: 'CASE.AIR.CANADA.CHATBOT' },
   { id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER', x: 1000, y: 535, labelSide: 'left', mapLabel: 'Silicon & Wafer（硅与晶圆）', mapId: 'SYSTEM.SEMICONDUCTOR.WAFER' },
   { id: 'BUS.SEMICONDUCTOR.WAFER_SUPPLY_ECONOMICS', x: 250, y: 650, labelSide: 'right', mapLabel: 'Wafer Economics（晶圆经济学）', mapId: 'BUS.SEMICONDUCTOR.WAFER_ECON' },
   { id: 'SYSTEM.SEMICONDUCTOR.CHIP_FABRICATION_FOUNDATION', x: 955, y: 485, labelSide: 'left', mapLabel: 'Fabrication（芯片制造）', mapId: 'SYSTEM.SEMICONDUCTOR.FABRICATION' },
@@ -166,7 +169,7 @@ const makeIslandPolygon = (point: DomainPoint, scale = 1) =>
     .join(' ')
 
 function App() {
-  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP')
+  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION')
   const [selectedDomainId, setSelectedDomainId] = useState('FRONTIER')
 
   const selectedNode = useMemo(

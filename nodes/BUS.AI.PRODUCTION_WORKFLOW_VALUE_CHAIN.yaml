@@ -1,0 +1,45 @@
+id: "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+name_en: "AI Production Workflow Value Chain"
+name_zh: "AI 生产工作流价值链"
+domain: "BUSINESS"
+module: "Industry Atlas — Artificial Intelligence"
+importance: "Applied"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "The AI production workflow value chain assigns model, application, domain-policy, evaluation and observability, human-operation and deploying-firm costs, controls and residual risks to tasks that pass a common end-to-end acceptance boundary."
+why: "Model or tool usage can rise while accepted business outcomes fall, and the provider that produces a component score may not observe delayed customer outcomes, appeals, incident costs or legal responsibility; pricing by raw activity can therefore reward waste and hide risk transfer."
+mechanism: "Map each actor's asset and responsibility, trace who funds models, orchestration, domain expertise, testing, monitoring, human override and failures, join versioned workflow traces to final outcomes, divide complete cost by accepted production tasks under fixed task and risk gates, and compare whether additional evaluation reduces failure, tail loss or recovery time enough to justify its cost."
+example: "A transparent teaching model spends 5,000 units for 850 accepted tasks, or about 5.88 each; adding 600 units of integration tests, trace, canary and outcome feedback lowers unit cost to about 5.77 only if 970 tasks pass the same boundary, while incident-severity reduction must be evaluated separately."
+my_take: "I should follow money and power through the complete outcome loop, because durable control may sit with the application or domain owner that joins customer workflow, system-of-record data, human corrections and delayed outcome labels rather than with the layer generating the most calls."
+
+prerequisites:
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+  - "BUS.AI.AGENT_WORKFLOW_ECONOMICS"
+connections:
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
+  - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+  - "BUS.AI.AGENT_WORKFLOW_ECONOMICS"
+  - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
+  - "BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS"
+  - "BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE"
+  - "META.PROBABILITY.EXPECTED_VALUE"
+  - "META.CAUSAL.SELECTION_BIAS"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "CASE.AIR_CANADA.CHATBOT.BEREAVEMENT_FARE.2022_2024"
+questions:
+  - "Who pays for evaluation, observability, human override and incident loss, who controls the definition and data of an Accepted Production Task, and where can durable value-chain power accumulate?"
+cases:
+  - "Moffatt v. Air Canada chatbot bereavement-fare dispute, 2022–2024"
+
+first_seen: "2026-12-01"
+last_reviewed: "2026-12-01"
+next_review: "2026-12-08"
+sources:
+  - "https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html"
+  - "https://storage.googleapis.com/gweb-research2023-media/pubtools/4156.pdf"
+  - "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+notes: "Industry-application L1 candidate pending a Teach-back that maps model, application, domain, evaluation, human and deploying-firm money flows, uses Accepted Production Task as the denominator, distinguishes evaluation cost from incident-tail risk, and states which private contract, traffic, error, retention, margin and liability evidence remains unavailable."

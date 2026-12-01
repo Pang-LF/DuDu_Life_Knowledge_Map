@@ -1199,6 +1199,22 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'CASE.PRINCETON_GOOGLE.REACT.REASONING_ACTING.2022_2023'],
   },
   {
+    id: 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION',
+    label: 'Workflow Evaluation Integration（工作流评价整合）',
+    domain: 'FRONTIER',
+    mastery: 'L1 candidate',
+    summary: 'A production AI workflow succeeds only when the complete task crosses a predeclared acceptance boundary; component scores and versioned traces diagnose causes, while production feedback must connect to rejection, escalation, rollback or change.',
+    connections: ['FRONTIER.AI.QUALIFIED_TRAINING_DATA_FOUNDATION', 'FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE', 'FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION', 'FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.FEEDBACK_LOOP', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'CASE.AIR_CANADA.CHATBOT.BEREAVEMENT_FARE.2022_2024'],
+  },
+  {
+    id: 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN',
+    label: 'AI Production Workflow Value Chain（AI 生产工作流价值链）',
+    domain: 'BUSINESS',
+    mastery: 'L1 candidate',
+    summary: 'Production-workflow economics assigns model, application, domain, evaluation, human-operation and incident costs and risks to accepted tasks under a common boundary rather than to model calls, tools or fluent outputs.',
+    connections: ['FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'CASE.AIR_CANADA.CHATBOT.BEREAVEMENT_FARE.2022_2024'],
+  },
+  {
     id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER',
     label: 'Silicon, Crystal & Qualified Wafer（硅、晶体与合格晶圆）',
     domain: 'SYSTEM',
@@ -1575,6 +1591,14 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS'],
   },
   {
+    id: 'CASE.AIR_CANADA.CHATBOT.BEREAVEMENT_FARE.2022_2024',
+    label: 'Air Canada Chatbot 2022–24（加拿大航空聊天机器人）',
+    domain: 'FRONTIER',
+    mastery: 'Case studied',
+    summary: 'A website chatbot gave a retroactive bereavement-fare procedure that conflicted with the linked policy page; the interaction completed, but the customer task failed and produced CAD 650.88 in tribunal-awarded damages.',
+    connections: ['FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.FEEDBACK_LOOP'],
+  },
+  {
     id: 'CASE.AWS.S3.STRONG_CONSISTENCY_TRANSITION.2006_2020',
     label: 'Amazon S3 Strong-consistency Transition 2006–20（S3 强一致性转变）',
     domain: 'SYSTEM',
@@ -1849,12 +1873,12 @@ export const nodes: GraphNode[] = [
 ]
 
 export const todayBrief = {
-  date: '2026-11-30',
-  title: 'Agent Foundation（智能体基础）',
-  question: '应用何时从预定 Workflow 变成 Observation → State → Action → Tool Result → Stop 的有权限有限循环？',
-  reading: '45-60 min：跟随 ReAct 的一次搜索改道，拆开模型提议、Runtime 执行、权限、恢复与停止。',
-  discussion: '20-30 min：设计一个陌生任务的 Agent Loop，并用 Accepted Agent Task 重建完整经济分母。',
-  next: '2026-12-01：AI Workflow & Evaluation Integration — 把数据、模型、应用、Agent、人工、监控与反馈接回一个生产系统。',
+  date: '2026-12-01',
+  title: 'AI Workflow & Evaluation Integration（AI 工作流与评价整合）',
+  question: '为什么模型、检索、工具和延迟都看起来正常，完整 AI 任务仍可能失败？',
+  reading: '45-60 min：跟随 Air Canada 丧亲票价争议，把端到端验收、组件诊断、灰度、生产反馈与回滚接成闭环。',
+  discussion: '20-30 min：为陌生业务写 Acceptance Contract，并用 Accepted Production Task 重建钱流、控制权与风险。',
+  next: '2026-12-02：AI Reliability & Incident Response — Detect、Contain、Fallback、Rollback、Recover 与 Learn。',
 }
 
 export const monthlyTrack = [
@@ -1862,5 +1886,5 @@ export const monthlyTrack = [
   'Training（训练）',
   'Foundation Model（基础模型）',
   'Inference & Application（推理与应用）',
-  'Agent, Workflow & Economy（智能体、工作流与经济）',
+  'Agent & Workflow Evaluation（智能体与工作流评价）',
 ]

@@ -24,6 +24,7 @@ connections:
   - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
   - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
   - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
   - "BUS.AI.MODEL_TRAINING_ECONOMICS"
   - "SYSTEM.COMPUTE.NOVEMBER_INTEGRATION_AI_INFRASTRUCTURE_BRIDGE"
@@ -36,10 +37,10 @@ cases:
   - "Google BERT pretraining, transfer and fine-tuning, 2018-2019"
 
 first_seen: "2026-11-27"
-last_reviewed: "2026-11-29"
+last_reviewed: "2026-12-01"
 next_review: "2026-12-06"
 sources:
   - "https://aclanthology.org/N19-1423/"
   - "https://github.com/google-research/bert"
   - "https://arxiv.org/abs/2108.07258"
-notes: "L1 candidate pending a Teach-back that follows one checkpoint into at least three downstream tasks, separates pretraining, transfer, adaptation, task model and inference, and keeps benchmark, compute and deployment claims within their evidence boundaries. Reviewed on 2026-11-29 by separating a reusable model starting point from application context, retrieval, tools and acceptance; no automatic mastery upgrade."
+notes: "L1 candidate pending a Teach-back that follows one checkpoint into at least three downstream tasks, separates pretraining, transfer, adaptation, task model and inference, and keeps benchmark, compute and deployment claims within their evidence boundaries. Reviewed on 2026-11-29 against application capability and on 2026-12-01 by separating model benchmarks from complete production-workflow acceptance; no automatic mastery upgrade."

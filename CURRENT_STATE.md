@@ -1,6 +1,6 @@
 # CURRENT_STATE.md
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 ## Current Phase（当前阶段）
 
@@ -10,16 +10,16 @@ Last updated: 2026-11-30
 
 ## Current Month（当前月份）
 
-**November 2026 — ARTIFICIAL INTELLIGENCE TRANSITION（人工智能过渡）**
+**December 2026 — AI SYSTEMS INTEGRATION & EVALUATION（人工智能系统整合与评价）**
 
 主线：
 
-1. Data（数据）
-2. Training（训练）
-3. Foundation Model（基础模型）
-4. Inference, Application & Agent（推理、应用与智能体）
+1. Production Workflow Integration（生产工作流整合）
+2. End-to-end Evaluation & Monitoring（端到端评价与监控）
+3. Reliability, Incident Response & Change（可靠性、事故响应与变更）
+4. Human Oversight, Economics & AI × Future（人工监督、经济学与 AI × 未来）
 
-9 月 Thinking Toolkit、10 月 Energy 与 11 月 Semiconductor + Compute 第一轮骨架已经完成。11 月 25 日依照真实 Next Immediate Focus 提前打开后续 Artificial Intelligence 学习序列；先从 Data 进入，再依必要前置顺序进入 Training、Foundation Model、Inference、Application、Agent 与 Workflow。旧节点再次出现只记录 review / transfer，不自动升级 mastery。
+9 月 Thinking Toolkit、10 月 Energy、11 月 Semiconductor + Compute 与 11 月 25–30 日 Artificial Intelligence 的 Data → Training → Foundation Model → Inference → Application → Agent 第一轮骨架已经完成。12 月从 Workflow Evaluation 进入生产系统整合，把组件能力接到真实任务、人工、监控、反馈、事故响应和经济责任；旧节点再次出现只记录 review / transfer，不自动升级 mastery，也不把 Multi-agent 或长期自主性提前作为平行主课。
 
 ## Daily Lesson Model（每日课程模型）
 
@@ -36,7 +36,13 @@ Last updated: 2026-11-30
 - 每课采用 Mastery Core → Knowledge Expansion → Connection Preview 三圈结构，但只点亮当天 Anchor Concept
 - 普通核心概念原则上一天完成；现有深度不降低，9月第一轮 Thinking Toolkit 必须在 9 月 30 日完成
 
-## November Industry Window（11月行业窗口）
+## December Industry Window（12月行业窗口）
+
+**Artificial Intelligence Production Systems（人工智能生产系统）**
+
+从 Data / Model / Inference → Application / Agent → Evaluation / Monitoring → Human Operations / Incident Response → Accepted Business Outcome 建立生产价值链，追踪 Outcome、Money、Control、Evidence 与 Residual Risk；每天只回答一个行业问题，不以 Token、Model Call 或 Tool Call 代替合格业务结果。
+
+## November Industry Window（11月行业窗口，已完成第一轮骨架）
 
 **Semiconductor + Compute（半导体 + 计算）**
 
@@ -79,7 +85,7 @@ Last updated: 2026-11-30
 
 ## Next Immediate Focus（下一步）
 
-2026-12-01：进入 AI Workflow & Evaluation Integration（AI 工作流与评价整合），把 Data、Model、Inference、Application、Agent、Human Oversight、Monitoring 与 Feedback 接成一个可观测、可回滚、可持续评价的生产系统；只完成第一轮整合，不把 Multi-agent 或长期自主性提前作为平行主课。
+2026-12-02：进入 AI Reliability & Incident Response Foundation（AI 可靠性与事故响应基础），从端到端验收越界开始，拆开 Detect、Contain、Fallback、Rollback、Recover 与 Learn；只建立第一轮事故响应骨架，不把 Drift、Multi-agent 或长期自主性提前作为平行主课。
 
 ## Operating Model（运行模型）
 
@@ -90,6 +96,8 @@ Last updated: 2026-11-30
 Gmail test passed（Gmail 测试通过）：2026-09-08，发送到 `me` 可进入用户 Gmail 收件箱。
 
 ## Latest Daily Brief（最新每日简报）
+
+2026-12-01：从 11 月 30 日 Agent Foundation 的真实进度直接进入 AI Workflow & Evaluation Integration；最近 7 个实际日志为 11 月 24–30 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先定义 Production AI Workflow 为从真实输入，经版本化 Data、Model、Inference、Application / Agent、Tool、Human Operations 到可观察外部结果的责任链，再把 End-to-end Evaluation 定义为整项任务能否越过预先声明的 Task、Population、Required Outcome、Hard Gates、Evidence 与 Failure Response；Component Metrics 与 Trace 只负责诊断，不能替代最终验收。主课跟随 Moffatt v. Air Canada：聊天机器人称已出行旅客可在出票后 90 天追溯丧亲票价，而链接政策页称旅行完成后不适用；Moffatt 支付 1,630.36 加元，法庭计算反事实票价 979.48 加元，判 650.88 加元损害、36.14 加元利息和 125 加元费用。裁决没有披露模型、数据、检索、供应商或是否使用 LLM，因此不能把事故归为已证实的 Hallucination、RAG 或 Agent Failure。Google 2017 ML Test Score 提出 28 项 Data、Model、Infrastructure 与 Monitoring 测试，来自 36 个团队访谈；没有一项被超过 80% 团队实施，Full Pipeline Integration 与 Training / Serving Skew 暴露局部测试不等于完整生产链。NIST AI RMF 用生产监控、User Feedback、Appeal / Override、Recovery 与 Change Management 连接评价和响应，但它是自愿且正在修订的框架。透明教学漏斗用 100 项任务得到 82 项通过全部门槛；行业只回答谁为 Evaluation 付款并控制 Accepted Production Task，用 5,000 / 850 ≈ 5.88 与 5,600 / 970 ≈ 5.77 说明评价总成本上升不自动创造价值。`FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION` 与 `BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN` 为 L1 candidate；既有 AI、Source Evaluation、Selection Bias、Feedback Loop 与 Cloud Shared Responsibility 只记录 review / transfer。下一课进入 AI Reliability & Incident Response Foundation。
 
 2026-11-30：从 11 月 29 日 Application Architecture 的真实进度直接进入 Agent Foundation；最近 7 个实际日志为 11 月 23、24、25、26、27、28 与 29 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先定义 Agent 为在有限行动空间与权限、预算、评价和终止边界内，为明确目标反复观察环境、更新显式状态、选择并执行行动的应用系统，再把最小循环拆成 Observation、Agent State、Action Proposal、Policy / Permission Gate、Runtime Execution、Tool Result、Recovery 与 Stop；模型生成只是 Proposal，不能自行创造权限或宣告任务通过。主课跟随 ReAct 的 Apple Remote / Front Row 问题，展示歧义搜索结果怎样把下一 Action 改为 Front Row (software)，并用同源消融保留不利证据：HotpotQA 中 ReAct 27.4 高于 Act 25.7、低于 CoT 29.4；FEVER 中 ReAct 60.9 高于 Act 58.9 与 CoT 56.3。ALFWorld 134 个未见游戏中 ReAct Best-of-six 为 71%、六组平均 57%；WebShop 500 条指令中 ReAct 40.0%、Act 30.1%、Human Expert 59.6%。论文明确限制安全 Action，不能真实购买或编辑 Wikipedia；NIST 2025 / 2026 材料用于区分 Tool Permission、环境可信度、Identity、Delegation、Least Privilege、Logging 与 HITL，后者为研讨总结和 Draft Concept Paper 而非强制标准。透明教学模型用八个独立 95% 步骤得到约 66.3% 全部正确概率，说明多步误差累积但不作为实测；行业只回答 Agent 为什么不能按 Model Call 验收，用 600 / 60 = 10.00 与 660 / 80 = 8.25 说明控制成本上升仍可能降低 Cost per Accepted Agent Task，数字不是公司账单。`FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP` 与 `BUS.AI.AGENT_WORKFLOW_ECONOMICS` 为 L1 candidate；Application、Inference、Source Evaluation、Selection Bias、Expected Value、Feedback Loop 与 Cloud Shared Responsibility 只记录 review / transfer。下一课进入 AI Workflow & Evaluation Integration。
 

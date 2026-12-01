@@ -22,6 +22,7 @@ connections:
   - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
   - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
   - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
   - "BUS.AI.AGENT_WORKFLOW_ECONOMICS"
   - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
   - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
@@ -34,11 +35,11 @@ cases:
   - "Meta / UCL Retrieval-Augmented Generation over Wikipedia, 2020"
 
 first_seen: "2026-11-29"
-last_reviewed: "2026-11-30"
+last_reviewed: "2026-12-01"
 next_review: "2026-12-07"
 sources:
   - "https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html"
   - "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf"
   - "https://aclanthology.org/2020.emnlp-main.550/"
   - "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
-notes: "Reviewed through transfer on 2026-11-30 without mastery upgrade. L1 candidate remains pending a Teach-back that reconstructs a complete application request, distinguishes model, request and persistent application state, assigns prompt, retrieval, tool and evaluation failures to their actual component, and explains why one predetermined tool-using workflow is not automatically an agent."
+notes: "Reviewed through transfer on 2026-11-30 and 2026-12-01 without mastery upgrade. L1 candidate remains pending a Teach-back that reconstructs a complete application request, distinguishes model, request and persistent application state, assigns prompt, retrieval, tool and evaluation failures to their actual component, and explains why local component success cannot replace end-to-end acceptance."

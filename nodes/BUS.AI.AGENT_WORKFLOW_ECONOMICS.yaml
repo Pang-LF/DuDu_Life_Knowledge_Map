@@ -16,6 +16,7 @@ my_take: "I should buy and evaluate an agent by correctly accepted tasks and con
 prerequisites:
   - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
   - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
 connections:
   - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
@@ -31,10 +32,10 @@ cases:
   - "Princeton / Google ReAct Reasoning and Acting, 2022–2023"
 
 first_seen: "2026-11-30"
-last_reviewed: "2026-11-30"
+last_reviewed: "2026-12-01"
 next_review: "2026-12-07"
 sources:
   - "https://openreview.net/pdf?id=WE_vluYUL-X"
   - "https://www.nist.gov/news-events/news/2025/08/lessons-learned-consortium-tool-use-agent-systems"
   - "https://www.nccoe.nist.gov/sites/default/files/2026-02/accelerating-the-adoption-of-software-and-ai-agent-identity-and-authorization-concept-paper.pdf"
-notes: "Industry-application L1 candidate pending a Teach-back that maps model, runtime, identity, tool, evaluation and human money flows, uses Accepted Agent Task as the denominator, and identifies private price, incident, retention, switching-cost and margin evidence that remains unavailable."
+notes: "Industry-application L1 candidate pending a Teach-back that maps model, runtime, identity, tool, evaluation and human money flows, uses Accepted Agent Task as the denominator, and identifies private price, incident, retention, switching-cost and margin evidence that remains unavailable. Reviewed on 2026-12-01 by nesting accepted agent tasks inside a production outcome, monitoring, human-override and residual-liability boundary; no automatic mastery upgrade."

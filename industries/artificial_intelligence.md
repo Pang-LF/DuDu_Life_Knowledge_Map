@@ -6,6 +6,24 @@ This apprenticeship follows how data, training, foundation models, inference, ap
 
 ## Progress
 
+### 2026-12-01 — Evaluate the Complete Task; Diagnose the Components
+
+- Continuity: continued directly from the completed 2026-11-30 Agent Foundation lesson; the latest seven actual logs are 11/24 through 11/30, with no new gap and the historical 2026-11-20 gap retained.
+- Question: who pays for production evaluation, who controls what counts as success, and why can model, retrieval, tool or latency metrics not substitute for an Accepted Production Task?
+- Parent concept: a Production AI Workflow is the responsibility chain from real input through versioned data, model, inference, application or agent, tools and human operations to an observable external outcome.
+- Core object: `FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION` defines end-to-end acceptance at the task boundary and uses component metrics and versioned traces to diagnose why a task passed or failed.
+- Minimum unit: one bereavement-fare inquiry receives a fluent chatbot answer and working company link but fails because the stated retroactive procedure conflicts with the linked policy and changes the customer's purchase decision.
+- Vocabulary: End-to-end Evaluation, Component Evaluation, Acceptance Contract, Trace, Integration Test, Canary, Appeal, Override and Accepted Production Task are introduced through the operational problem each solves.
+- Air Canada evidence: Moffatt paid CAD 1,630.36; the tribunal calculated a CAD 979.48 bereavement-fare counterfactual and awarded CAD 650.88 in damages, plus CAD 36.14 interest and CAD 125 fees.
+- Architecture boundary: the decision disclosed no model, data, retrieval method, supplier or LLM use, so the incident is not classified as proven hallucination, RAG or agent failure.
+- Google evidence: the 2017 ML Test Score rubric proposed 28 tests across Data, Model, Infrastructure and Monitoring after interviews with 36 production teams; no test was implemented by more than 80% of teams, and full-pipeline integration was comparatively uncommon.
+- NIST boundary: AI RMF connects production system and component monitoring with end-user feedback, appeal, override, recovery and change management, but remains voluntary and is under revision.
+- Transparent acceptance funnel: 100 hypothetical attempts narrow to 82 tasks that pass all outcome, evidence, action and risk gates; the numbers are not company measurements.
+- Money and power: model providers control generic capability; application owners control workflow and release; domain owners control policy; evaluation platforms control trace tooling; human operations control override; deploying firms retain customer, legal and residual-loss responsibility.
+- Transparent economics: 5,000 units / 850 accepted tasks ≈ 5.88 each; 5,600 / 970 ≈ 5.77 only if the task and risk boundary remains fixed, so evaluation spend must justify itself through accepted outcomes, lower tail loss or faster recovery.
+- Status: `FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION` and `BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN` at L1 candidate; prior AI nodes, Source Evaluation, Selection Bias, Feedback Loop and Cloud Shared Responsibility are review / transfer only.
+- Next: AI Reliability & Incident Response Foundation — detect, contain, fall back, roll back, recover and learn after a production workflow crosses its acceptance boundary.
+
 ### 2026-11-30 — The Model Proposes; the Bounded Runtime Acts and Stops
 
 - Continuity: continued directly from the completed 2026-11-29 Application Architecture lesson; the latest seven actual logs are 11/23 through 11/29, with no new gap and the historical 2026-11-20 gap retained.

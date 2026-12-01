@@ -22,6 +22,7 @@ connections:
   - "FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE"
   - "BUS.AI.INFERENCE_SERVING_ECONOMICS"
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
   - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
   - "SYSTEM.COMPUTE.ACCELERATOR_GPU_PARALLELISM"
   - "SYSTEM.COMPUTE.ROOFLINE_ARITHMETIC_INTENSITY"
@@ -38,7 +39,7 @@ cases:
   - "Berkeley vLLM and PagedAttention, 2023"
 
 first_seen: "2026-11-28"
-last_reviewed: "2026-11-29"
+last_reviewed: "2026-12-01"
 next_review: "2026-12-06"
 sources:
   - "https://arxiv.org/abs/2309.06180"
@@ -46,4 +47,4 @@ sources:
   - "https://github.com/vllm-project/vllm"
   - "https://docs.vllm.ai/en/stable/benchmarking/cli/"
   - "https://aclanthology.org/D18-2012/"
-notes: "L1 candidate pending a Teach-back that reconstructs a live autoregressive request without saying merely the model thinks, separates fixed model state from ephemeral token and KV-cache state, and uses distinct latency, throughput, quality and cost denominators. Reviewed on 2026-11-29 by holding the model call fixed while application context, retrieval and acceptance changed; no automatic mastery upgrade."
+notes: "L1 candidate pending a Teach-back that reconstructs a live autoregressive request without saying merely the model thinks, separates fixed model state from ephemeral token and KV-cache state, and uses distinct latency, throughput, quality and cost denominators. Reviewed on 2026-11-29 against application context and on 2026-12-01 by treating latency and generation success as diagnostic signals rather than end-to-end task acceptance; no automatic mastery upgrade."

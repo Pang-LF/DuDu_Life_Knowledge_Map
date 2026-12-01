@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## 2026-12-01
+
+- Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a2314fcb6983e8d`.
+
+- 从 2026-11-30 Agent Foundation 的真实进度直接进入 AI Workflow & Evaluation Integration；最近 7 个实际日志为 11 月 24–30 日，没有新断点，保留 11 月 20 日历史空缺
+- 新增 `FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION`，把 End-to-end Evaluation 定义为完整任务能否越过预先声明的 Task、Population、Outcome、Hard Gate、Evidence 与 Failure-response 边界
+- 严格区分最终 Accepted Production Task 与 Model、Retrieval、Tool、Latency 等 Component Metrics；后者用于诊断，不能替代外部结果
+- 新增 `CASE.AIR_CANADA.CHATBOT.BEREAVEMENT_FARE.2022_2024`；按七段叙事记录聊天机器人与链接政策冲突、用户购票、客服迟到纠错与法庭裁决
+- 记录 1,630.36 加元实际支付、979.48 加元反事实票价、650.88 加元损害和 812.02 加元总命令金额，并说明单案金额不是系统错误率或完整事故成本
+- 明确裁决未披露模型、训练数据、检索、供应商或 LLM 使用，不能把案例误写成已证实的 Hallucination、RAG 或 Agent Failure
+- 用 Google 2017 ML Test Score 的 28 项测试、36 个团队与不超过 80% 的单项采用率解释 Full-pipeline Integration、Canary、Rollback 与 Production Monitoring 的缺口
+- 用 NIST AI RMF 连接系统与组件生产监控、用户 Feedback、Appeal / Override、Recovery 与 Change Management，同时标明其自愿且正在修订的边界
+- 新增 `BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN`，追踪 Model、Application、Domain、Evaluation、Human Operations 与 Deploying Firm 的钱、控制权和剩余风险
+- 用 100 → 82 的透明验收漏斗，以及 5,000 / 850 ≈ 5.88 与 5,600 / 970 ≈ 5.77 的假设说明局部通过与合格单位成本都必须固定共同边界
+- 更新既有 AI 节点、Artificial Intelligence Industry Apprenticeship、Question Bank、CURRENT_STATE 与网站数据；旧节点只记录 review / transfer
+- 下一课锁定 AI Reliability & Incident Response Foundation
+
 ## 2026-11-30
 
 - 已将易读 HTML 课程发送至当前账户 Gmail；会话标识为 `1a22c62c3158f850`，并确认邮件同时位于 `UNREAD`、`SENT` 与 `INBOX`

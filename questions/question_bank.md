@@ -2,6 +2,9 @@
 
 ## Active Questions（活跃问题）
 
+- 2026-12-01 — 对一项生产 AI 任务，预先声明的端到端 Acceptance Boundary 是什么，哪些 Component Trace 用于诊断，哪些生产反馈能够触发 Reject、Escalate、Rollback 或 Change？
+- 2026-12-01 — 谁为 Evaluation、Observability、Human Override 与 Incident Loss 付款，谁控制 Accepted Production Task 的定义和结果数据，价值链中的持久权力可能积累在哪里？
+
 - 2026-11-30 — 对一项 Agent Task，Observation、显式 State、Action Proposal、Authorization、Runtime Execution、Tool Result、Recovery 与 Stop 怎样分别测试，哪些失败属于模型、哪些属于应用？
 - 2026-11-30 — 为什么 Agent 经济学必须用 Accepted Agent Task 而不是 Model Call 或 Tool Call 作分母，谁为循环步骤、错误恢复、权限、人工升级与剩余副作用风险付款？
 - 2026-11-29 — 从一条用户请求出发，Intake、System Prompt、Retrieval、Permission Filter、Context Assembly、固定 Model Call、Rules / Tools 与 Acceptance 各自贡献什么，哪些失败属于模型、哪些属于应用？
