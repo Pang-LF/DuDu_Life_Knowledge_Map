@@ -19,6 +19,8 @@ prerequisites:
   - "BUS.AI.AGENT_WORKFLOW_ECONOMICS"
 connections:
   - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
   - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
   - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
@@ -36,10 +38,10 @@ cases:
   - "Moffatt v. Air Canada chatbot bereavement-fare dispute, 2022–2024"
 
 first_seen: "2026-12-01"
-last_reviewed: "2026-12-01"
+last_reviewed: "2026-12-02"
 next_review: "2026-12-08"
 sources:
   - "https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html"
   - "https://storage.googleapis.com/gweb-research2023-media/pubtools/4156.pdf"
   - "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
-notes: "Industry-application L1 candidate pending a Teach-back that maps model, application, domain, evaluation, human and deploying-firm money flows, uses Accepted Production Task as the denominator, distinguishes evaluation cost from incident-tail risk, and states which private contract, traffic, error, retention, margin and liability evidence remains unavailable."
+notes: "Industry-application L1 candidate pending a Teach-back that maps model, application, domain, evaluation, human and deploying-firm money flows, uses Accepted Production Task as the denominator, distinguishes evaluation cost from incident-tail risk, and states which private contract, traffic, error, retention, margin and liability evidence remains unavailable. Reviewed on 2026-12-02 through reliability-operations spending, emergency control rights and residual incident loss; no automatic mastery upgrade."

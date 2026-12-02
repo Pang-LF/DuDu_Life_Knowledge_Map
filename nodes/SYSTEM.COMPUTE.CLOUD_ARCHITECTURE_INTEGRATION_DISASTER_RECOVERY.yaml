@@ -38,6 +38,7 @@ connections:
   - "META.SYSTEMS.DELAY"
   - "META.PROBABILITY.EXPECTED_VALUE"
   - "FRONTIER.AI.INFRASTRUCTURE"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
   - "CASE.GITLAB.DATABASE.OUTAGE.RECOVERY.2017"
   - "CASE.AWS.S3.US_EAST_1.REGIONAL_DISRUPTION.2017"
   - "CASE.META.GLOBAL_OUTAGE.BGP_DNS.2021"
@@ -47,7 +48,7 @@ cases:
   - "GitLab.com database outage and recovery, 2017"
 
 first_seen: "2026-11-21"
-last_reviewed: "2026-11-22"
+last_reviewed: "2026-12-02"
 next_review: "2026-11-28"
 sources:
   - "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/"
@@ -55,4 +56,4 @@ sources:
   - "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13.html"
   - "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel_planning_for_recovery_disaster_recovery.html"
   - "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html"
-notes: "L1 candidate pending a Teach-back that defines one business function and disaster, reconstructs Detect / Scope / Decide / State / Service / Route / Validate, distinguishes RTO from RPO, identifies shared control and identity dependencies, and uses an exercised recovery result rather than replica or Region count as evidence. Reviewed on 2026-11-22 as recurring recovery cost and residual business-interruption risk inside full service TCO; no automatic mastery upgrade."
+notes: "L1 candidate pending a Teach-back that defines one business function and disaster, reconstructs Detect / Scope / Decide / State / Service / Route / Validate, distinguishes RTO from RPO, identifies shared control and identity dependencies, and uses an exercised recovery result rather than replica or Region count as evidence. Reviewed on 2026-11-22 through full service TCO and on 2026-12-02 by distinguishing component repair, staged service restoration, incomplete state recovery and user repair; no automatic mastery upgrade."

@@ -6,6 +6,22 @@ This apprenticeship follows how data, training, foundation models, inference, ap
 
 ## Progress
 
+### 2026-12-02 — Restore a Verified Safe Service, Not Merely a Running Component
+
+- Continuity: continued directly from the completed 2026-12-01 Workflow Evaluation lesson; the latest seven actual logs are 11/25 through 12/01, with no new gap and the historical 2026-11-20 gap retained.
+- Question: who pays for the standing ability to detect, stop, safely degrade, recover and learn when an AI workflow crosses its acceptance boundary?
+- Core object: `FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION` separates Detect, Declare / Scope, Contain, Fallback / Rollback / Fix Forward, Validate, Recover and Repair / Learn.
+- Case: OpenAI's March 2023 ChatGPT outage and privacy incident traced a `redis-py` Asyncio Redis Cluster cancellation bug that could leave unread data on a pooled connection and return it to an unrelated request.
+- Trigger: a 1:00 a.m. Pacific server change on March 20 increased Redis request cancellations and amplified the latent failure path.
+- Impact boundary: some users saw another active user's chat-history titles; payment-related fields might have been visible for 1.2% of active Plus subscribers in a specific nine-hour window, not 1.2% of all subscribers or a confirmed number actually viewed.
+- Response: ChatGPT was taken offline, the library bug was patched and tested, service and later history were restored except for several hours, ownership checks and logging were improved, data sources were correlated and potentially affected users were notified.
+- Architecture boundary: the reported failure was in cache, identity and application-state handling, not evidence of model hallucination, model-weight leakage, training-data extraction or an agent action failure.
+- Economic object: standing observability, on-call, safe fallback, rollback, validation, communication and user-repair capacity are recurring costs that buy shorter exposure and recovery windows rather than new feature output.
+- Transparent economics: two incidents per year × 2.5 hours avoided × 10,000 loss units = 50,000 annual avoided loss units; after 12,000 recurring control cost, 38,000 remains, but at one incident every five years the availability-only benefit is only 5,000. All figures are teaching assumptions.
+- Power: durable emergency control sits with actors that can disable features, divert traffic, access cross-layer evidence, restore a known-safe state and notify users; a model provider may control weights but not the customer's cache or external side effects.
+- Status: `FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION` and `BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS` at L1 candidate; prior AI and cloud nodes are review / transfer only.
+- Next: AI Observability & Production Detection — combine metrics, logs, traces, invariants, user reports and delayed outcomes to find visible errors and silent wrong successes.
+
 ### 2026-12-01 — Evaluate the Complete Task; Diagnose the Components
 
 - Continuity: continued directly from the completed 2026-11-30 Agent Foundation lesson; the latest seven actual logs are 11/24 through 11/30, with no new gap and the historical 2026-11-20 gap retained.

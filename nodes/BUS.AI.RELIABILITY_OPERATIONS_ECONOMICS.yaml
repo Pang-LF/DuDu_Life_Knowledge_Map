@@ -1,0 +1,43 @@
+id: "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+name_en: "AI Reliability Operations Economics"
+name_zh: "AI 可靠性运营经济学"
+domain: "BUSINESS"
+module: "Industry Atlas — Artificial Intelligence"
+importance: "Applied"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "AI reliability operations economics assigns the recurring costs, decision rights and residual losses of observability, on-call response, safe fallback, rollback, recovery validation, communication, notification and corrective work to the organizations that operate and depend on an accepted production task."
+why: "Model or cloud fees do not purchase the deploying firm's complete recovery capability, while minimizing visible reliability spend can lengthen detection, expose more users, overload human operations and transfer privacy, interruption, legal and trust losses to customers and business owners."
+mechanism: "For a named workflow, price standing observability and response capacity, tested fallback and rollback paths, incident labor and communications, user repair and expected interruption or unsafe-output loss; multiply incident frequency by severity and duration distributions rather than average uptime alone; then compare whether controls reduce detection time, exposure, recovery time or tail severity enough to justify their cost."
+example: "A transparent teaching model with two incidents per year, 10,000 loss units per interruption hour and recovery reduced from four hours to 1.5 hours avoids 50,000 expected annual loss units, so 12,000 units of annual response capacity may be justified; at one incident every five years, the same availability-only benefit is 5,000 and would not justify the spend without privacy, legal or tail-risk benefits."
+my_take: "I should follow both money and emergency authority: the party that can disable a feature, divert traffic, access cross-layer evidence, restore a known-safe state and notify users controls the recovery option, while contracts determine only part of who ultimately absorbs the loss."
+
+prerequisites:
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+connections:
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+  - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+  - "BUS.AI.AGENT_WORKFLOW_ECONOMICS"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "BUS.SEMICONDUCTOR.CLOUD_SERVICE_RELIABILITY_ECONOMICS"
+  - "BUS.SEMICONDUCTOR.CLOUD_RESILIENCE_TCO_ECONOMICS"
+  - "META.PROBABILITY.EXPECTED_VALUE"
+  - "META.SYSTEMS.DELAY"
+  - "CASE.OPENAI.CHATGPT.REDIS_PRIVACY_INCIDENT.2023"
+questions:
+  - "Who pays for standing AI incident capability, who can stop or restore the workflow, which losses remain with users and the deploying firm, and when does faster detection or recovery economically justify the recurring cost?"
+cases:
+  - "OpenAI ChatGPT redis-py privacy and availability incident, March 2023"
+
+first_seen: "2026-12-02"
+last_reviewed: "2026-12-02"
+next_review: "2026-12-09"
+sources:
+  - "https://openai.com/index/march-20-chatgpt-outage/"
+  - "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  - "https://sre.google/resources/practices-and-processes/incident-management-guide/"
+notes: "Industry-application L1 candidate pending a Teach-back that maps observability, on-call, fallback, rollback, validation, communication, user repair and expected incident loss; keeps public incident facts separate from hypothetical economics; and identifies which contracts, traffic, labor, notification, legal, retention and trust costs remain unavailable."

@@ -1,0 +1,46 @@
+id: "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+name_en: "AI Reliability and Incident Response Foundation"
+name_zh: "AI 可靠性与事故响应基础"
+domain: "FRONTIER"
+module: "Artificial Intelligence（人工智能）"
+importance: "Core"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "AI service reliability is the ability of a complete production workflow to stay inside its declared task, identity, privacy, permission, quality and availability boundaries under failures and change; incident response is the coordinated transition from a detected boundary breach to contained harm, a validated safe service state and evidence-backed learning."
+why: "A model can remain accurate and unchanged while caches, identity, retrieval, tools, deployment, policy or human operations expose the wrong data or deliver unsafe outcomes, and repairing one component does not by itself contain harm, restore users or prove the complete service is safe."
+mechanism: "Detect a user-visible or risk boundary breach; declare and scope the incident; preserve evidence while containing propagation; choose shutdown, safe fallback, rollback or forward fix according to the failure and state already changed; validate identity, data, task and availability gates before staged recovery; communicate and notify affected users; then convert the incident record into tested controls, owners and deadlines."
+example: "In March 2023, OpenAI took ChatGPT offline after discovering that a redis-py Asyncio connection-pool bug could return another active user's cached data; OpenAI patched the library, restored the service and later chat history, added ownership checks, correlated logs to identify and notify affected users, and strengthened logging and Redis robustness."
+my_take: "When an AI workflow crosses an acceptance boundary, I should optimize first for limiting user harm and restoring a verified safe service, not for proving a root cause quickly or keeping every feature online; recovery is complete only when the end-to-end boundary, affected users and prevention actions are addressed."
+
+prerequisites:
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "SYSTEM.COMPUTE.CLOUD_RELIABILITY_REGIONS_FAILURE_DOMAINS"
+connections:
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+  - "SYSTEM.COMPUTE.CLOUD_RELIABILITY_REGIONS_FAILURE_DOMAINS"
+  - "SYSTEM.COMPUTE.CLOUD_ARCHITECTURE_INTEGRATION_DISASTER_RECOVERY"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "META.SYSTEMS.FEEDBACK_LOOP"
+  - "META.SYSTEMS.DELAY"
+  - "META.SOURCE_EVALUATION.FOUNDATION"
+  - "CASE.OPENAI.CHATGPT.REDIS_PRIVACY_INCIDENT.2023"
+questions:
+  - "When an AI production workflow crosses an acceptance boundary, what evidence declares the incident, which action contains harm fastest, what safe fallback or rollback is actually available, and what proves end-to-end recovery?"
+cases:
+  - "OpenAI ChatGPT redis-py privacy and availability incident, March 2023"
+
+first_seen: "2026-12-02"
+last_reviewed: "2026-12-02"
+next_review: "2026-12-09"
+sources:
+  - "https://openai.com/index/march-20-chatgpt-outage/"
+  - "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  - "https://sre.google/sre-book/managing-incidents/"
+  - "https://sre.google/resources/practices-and-processes/incident-management-guide/"
+notes: "L1 candidate pending a Teach-back that declares and scopes an unfamiliar AI incident, distinguishes containment, fallback, rollback, forward fix, recovery and remediation, defines end-to-end recovery evidence, assigns communication and user-repair duties, and converts lessons into owned and tested controls."

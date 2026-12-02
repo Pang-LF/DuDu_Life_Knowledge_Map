@@ -94,6 +94,9 @@ const nodePoints: NodePoint[] = [
   { id: 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', x: 805, y: 795, labelSide: 'left', mapLabel: 'Workflow Evaluation（工作流评价）', mapId: 'FRONTIER.AI.WORKFLOW.EVAL' },
   { id: 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', x: 250, y: 765, labelSide: 'right', mapLabel: 'Production Workflow Value（生产工作流价值）', mapId: 'BUS.AI.PRODUCTION.VALUE' },
   { id: 'CASE.AIR_CANADA.CHATBOT.BEREAVEMENT_FARE.2022_2024', x: 900, y: 790, labelSide: 'right', mapLabel: 'Air Canada Chatbot（加拿大航空）', mapId: 'CASE.AIR.CANADA.CHATBOT' },
+  { id: 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', x: 860, y: 825, labelSide: 'left', mapLabel: 'Reliability & Incident Response（可靠性与事故响应）', mapId: 'FRONTIER.AI.INCIDENT' },
+  { id: 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', x: 190, y: 805, labelSide: 'right', mapLabel: 'Reliability Operations（可靠性运营）', mapId: 'BUS.AI.RELIABILITY.OPS' },
+  { id: 'CASE.OPENAI.CHATGPT.REDIS_PRIVACY_INCIDENT.2023', x: 980, y: 815, labelSide: 'right', mapLabel: 'ChatGPT Redis Incident（ChatGPT Redis 事故）', mapId: 'CASE.CHATGPT.REDIS' },
   { id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER', x: 1000, y: 535, labelSide: 'left', mapLabel: 'Silicon & Wafer（硅与晶圆）', mapId: 'SYSTEM.SEMICONDUCTOR.WAFER' },
   { id: 'BUS.SEMICONDUCTOR.WAFER_SUPPLY_ECONOMICS', x: 250, y: 650, labelSide: 'right', mapLabel: 'Wafer Economics（晶圆经济学）', mapId: 'BUS.SEMICONDUCTOR.WAFER_ECON' },
   { id: 'SYSTEM.SEMICONDUCTOR.CHIP_FABRICATION_FOUNDATION', x: 955, y: 485, labelSide: 'left', mapLabel: 'Fabrication（芯片制造）', mapId: 'SYSTEM.SEMICONDUCTOR.FABRICATION' },
@@ -169,7 +172,7 @@ const makeIslandPolygon = (point: DomainPoint, scale = 1) =>
     .join(' ')
 
 function App() {
-  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION')
+  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION')
   const [selectedDomainId, setSelectedDomainId] = useState('FRONTIER')
 
   const selectedNode = useMemo(
@@ -249,7 +252,7 @@ function App() {
           </div>
         </div>
 
-        <svg className="atlas-map" viewBox="0 0 1200 760" role="img" aria-label="Personal knowledge atlas">
+        <svg className="atlas-map" viewBox="0 0 1200 840" role="img" aria-label="Personal knowledge atlas">
           <defs>
             <filter id="soft-glow" x="-40%" y="-40%" width="180%" height="180%">
               <feGaussianBlur stdDeviation="5" result="blur" />

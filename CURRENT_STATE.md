@@ -1,6 +1,6 @@
 # CURRENT_STATE.md
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Current Phase（当前阶段）
 
@@ -85,7 +85,7 @@ Last updated: 2026-12-01
 
 ## Next Immediate Focus（下一步）
 
-2026-12-02：进入 AI Reliability & Incident Response Foundation（AI 可靠性与事故响应基础），从端到端验收越界开始，拆开 Detect、Contain、Fallback、Rollback、Recover 与 Learn；只建立第一轮事故响应骨架，不把 Drift、Multi-agent 或长期自主性提前作为平行主课。
+2026-12-03：进入 AI Observability & Production Detection Foundation（AI 可观测性与生产检测基础），从 Silent Wrong Success（静默错误成功）开始，拆开 Metrics、Logs、Traces、Invariants、User Reports 与 Delayed Outcomes 怎样共同发现越界；只建立第一轮信号与检测骨架，不把 Drift、Change Management、Multi-agent 或长期自主性提前作为平行主课。
 
 ## Operating Model（运行模型）
 
@@ -96,6 +96,8 @@ Last updated: 2026-12-01
 Gmail test passed（Gmail 测试通过）：2026-09-08，发送到 `me` 可进入用户 Gmail 收件箱。
 
 ## Latest Daily Brief（最新每日简报）
+
+2026-12-02：从 12 月 1 日 AI Workflow & Evaluation Integration 的真实进度直接进入 AI Reliability & Incident Response Foundation；最近 7 个实际日志为 11 月 25–12 月 1 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先把 AI Service Reliability 定义为完整生产服务在故障与变更下仍守住任务、身份、隐私、权限、质量和可用性边界的能力，再把 Incident Response 定义为从已检测越界，经 Declare / Scope、Contain、Fallback / Rollback / Fix Forward、Validate、Recover 到 Repair / Learn 的受控状态迁移；组件修复、服务恢复、用户损害修复和防止复发是四项不同义务。主课跟随 OpenAI 2023 年 3 月 ChatGPT `redis-py` 事故：3 月 20 日 1:00 Pacific Time 的服务器变更使 Redis 请求取消激增，Asyncio Cluster 客户端可能让带未读响应的连接进入共享池，并把旧数据交给无关请求；多数错配报错，类型相符的错误数据却可能静默显示。OpenAI 下线 ChatGPT、修补底层库、恢复服务并稍后恢复历史功能，但缺少数小时历史；加入缓存数据归属冗余检查、程序化日志审计、跨数据源识别与用户通知、改进日志和 Redis 稳健性。特定九小时窗口内活跃 Plus 订户中的 1.2% 可能出现部分支付信息可见，完整卡号未暴露；该比例不是全体订户比例或确认被查看人数，公开复盘也没有给出实际计数、精确检测 / 停服 / 恢复时间或完整事故成本。透明教学模型用 1,000 请求 / 分钟、0.2% 不安全率说明检测从 30 分钟降至 5 分钟可把潜在不安全结果从 60 降至 10；行业只回答谁为随时能安全停下和恢复付款，用每年两次事故、每小时 10,000 损失单位、恢复从 4 小时降至 1.5 小时得到 50,000 避免损失，并说明事故仅五年一次时同一控制可能不成立。`FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION` 与 `BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS` 为 L1 candidate；Workflow Evaluation、Application、Agent、Cloud Reliability / DR、Feedback Loop、Delay、Source Evaluation 与 Expected Value 只记录 review / transfer。下一课进入 AI Observability & Production Detection Foundation。
 
 2026-12-01：从 11 月 30 日 Agent Foundation 的真实进度直接进入 AI Workflow & Evaluation Integration；最近 7 个实际日志为 11 月 24–30 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先定义 Production AI Workflow 为从真实输入，经版本化 Data、Model、Inference、Application / Agent、Tool、Human Operations 到可观察外部结果的责任链，再把 End-to-end Evaluation 定义为整项任务能否越过预先声明的 Task、Population、Required Outcome、Hard Gates、Evidence 与 Failure Response；Component Metrics 与 Trace 只负责诊断，不能替代最终验收。主课跟随 Moffatt v. Air Canada：聊天机器人称已出行旅客可在出票后 90 天追溯丧亲票价，而链接政策页称旅行完成后不适用；Moffatt 支付 1,630.36 加元，法庭计算反事实票价 979.48 加元，判 650.88 加元损害、36.14 加元利息和 125 加元费用。裁决没有披露模型、数据、检索、供应商或是否使用 LLM，因此不能把事故归为已证实的 Hallucination、RAG 或 Agent Failure。Google 2017 ML Test Score 提出 28 项 Data、Model、Infrastructure 与 Monitoring 测试，来自 36 个团队访谈；没有一项被超过 80% 团队实施，Full Pipeline Integration 与 Training / Serving Skew 暴露局部测试不等于完整生产链。NIST AI RMF 用生产监控、User Feedback、Appeal / Override、Recovery 与 Change Management 连接评价和响应，但它是自愿且正在修订的框架。透明教学漏斗用 100 项任务得到 82 项通过全部门槛；行业只回答谁为 Evaluation 付款并控制 Accepted Production Task，用 5,000 / 850 ≈ 5.88 与 5,600 / 970 ≈ 5.77 说明评价总成本上升不自动创造价值。`FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION` 与 `BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN` 为 L1 candidate；既有 AI、Source Evaluation、Selection Bias、Feedback Loop 与 Cloud Shared Responsibility 只记录 review / transfer。下一课进入 AI Reliability & Incident Response Foundation。
 

@@ -26,17 +26,18 @@ connections:
   - "SYSTEM.ELECTRICITY.FLEXIBILITY_RAMPING_STORAGE"
   - "SYSTEM.ELECTRICITY.RESOURCE_ADEQUACY_CAPACITY"
   - "BUS.ENERGY.CAPACITY_ADEQUACY_ECONOMICS"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
 questions:
   - "Which leading and intermediate indicators can distinguish a delayed effect from an intervention that never touched the causal mechanism?"
 cases:
   - "Montreal Protocol and delayed ozone recovery"
 
 first_seen: "2026-09-13"
-last_reviewed: "2026-10-24"
+last_reviewed: "2026-12-02"
 next_review: "2026-10-19"
 sources:
   - "https://csl.noaa.gov/assessments/ozone/2022/executivesummary/"
   - "https://csl.noaa.gov/assessments/ozone/2022/twentyquestions/"
   - "https://ozone.unep.org/treaties/montreal-protocol"
   - "https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances"
-notes: "Primary One Idea for Systems Thinking Day 6. Transferred on 2026-10-24 through the years-long lag between adequacy signals, contracting, permitting, construction, and operational capability. Mastery remains candidate until user Teach-back."
+notes: "Primary One Idea for Systems Thinking Day 6. Transferred on 2026-10-24 through adequacy delays and on 2026-12-02 through detection, containment and safe-recovery delays that enlarge incident exposure. No automatic mastery upgrade; mastery remains candidate until user Teach-back."

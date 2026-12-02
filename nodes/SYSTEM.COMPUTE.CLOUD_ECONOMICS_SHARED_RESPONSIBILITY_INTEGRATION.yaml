@@ -42,6 +42,8 @@ connections:
   - "META.PROBABILITY.EXPECTED_VALUE"
   - "FRONTIER.AI.INFRASTRUCTURE"
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
   - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
   - "CASE.DROPBOX.MAGIC_POCKET.CLOUD_STORAGE_MIGRATION.2012_2018"
 questions:
@@ -50,7 +52,7 @@ cases:
   - "Dropbox Magic Pocket cloud-storage migration and infrastructure optimization, 2012-2018"
 
 first_seen: "2026-11-22"
-last_reviewed: "2026-11-29"
+last_reviewed: "2026-12-02"
 next_review: "2026-12-06"
 sources:
   - "https://csrc.nist.gov/pubs/sp/800/145/final"
@@ -58,4 +60,4 @@ sources:
   - "https://dropbox.tech/infrastructure/magic-pocket-infrastructure"
   - "https://dropbox.tech/infrastructure/inside-the-magic-pocket"
   - "https://www.sec.gov/Archives/edgar/data/1467623/000119312518078140/d451946ds1a.htm"
-notes: "L1 candidate pending a Teach-back that fixes one service's output, demand, performance, reliability, time and exit boundaries; reconstructs cloud and owned TCO; and assigns compute, storage, network, identity, operations, recovery, migration and interruption risk to provider or customer without treating list price as complete cost. Reviewed on 2026-11-29 by extending shared responsibility across model, retrieval, application, tool and human-operation providers; no automatic mastery upgrade."
+notes: "L1 candidate pending a Teach-back that fixes one service's output, demand, performance, reliability, time and exit boundaries; reconstructs cloud and owned TCO; and assigns compute, storage, network, identity, operations, recovery, migration and interruption risk to provider or customer without treating list price as complete cost. Reviewed on 2026-11-29 across AI providers and on 2026-12-02 by assigning library, application, incident-command, notification and residual user harms; no automatic mastery upgrade."

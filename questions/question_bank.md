@@ -2,6 +2,9 @@
 
 ## Active Questions（活跃问题）
 
+- 2026-12-02 — 当一项生产 AI 工作流越过验收边界时，什么证据足以宣布事故，哪项动作能最快遏制伤害，什么 Fallback 或 Rollback 真实可用，又用什么端到端证据证明恢复？
+- 2026-12-02 — 谁为常备 AI 事故能力付款，谁有权停止或恢复工作流，哪些损失仍留给用户和部署企业，缩短检测或恢复时间何时足以证明持续投入合理？
+
 - 2026-12-01 — 对一项生产 AI 任务，预先声明的端到端 Acceptance Boundary 是什么，哪些 Component Trace 用于诊断，哪些生产反馈能够触发 Reject、Escalate、Rollback 或 Change？
 - 2026-12-01 — 谁为 Evaluation、Observability、Human Override 与 Incident Loss 付款，谁控制 Accepted Production Task 的定义和结果数据，价值链中的持久权力可能积累在哪里？
 

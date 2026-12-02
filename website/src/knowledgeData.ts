@@ -1215,6 +1215,22 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', 'BUS.AI.INFERENCE_SERVING_ECONOMICS', 'BUS.AI.FOUNDATION_MODEL_PLATFORM_ECONOMICS', 'BUS.AI.TRAINING_DATA_SUPPLY_GOVERNANCE', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'CASE.AIR_CANADA.CHATBOT.BEREAVEMENT_FARE.2022_2024'],
   },
   {
+    id: 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION',
+    label: 'AI Reliability & Incident Response（AI 可靠性与事故响应）',
+    domain: 'FRONTIER',
+    mastery: 'L1 candidate',
+    summary: 'AI incident response is the controlled transition from an acceptance-boundary breach through detection, containment, safe fallback or rollback, validation, recovery and learning; component repair, service restoration, user repair and recurrence prevention remain separate obligations.',
+    connections: ['FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'SYSTEM.COMPUTE.CLOUD_RELIABILITY_REGIONS_FAILURE_DOMAINS', 'SYSTEM.COMPUTE.CLOUD_ARCHITECTURE_INTEGRATION_DISASTER_RECOVERY', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.OPENAI.CHATGPT.REDIS_PRIVACY_INCIDENT.2023'],
+  },
+  {
+    id: 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS',
+    label: 'AI Reliability Operations Economics（AI 可靠性运营经济学）',
+    domain: 'BUSINESS',
+    mastery: 'L1 candidate',
+    summary: 'Reliability-operations economics assigns observability, on-call, fallback, rollback, recovery validation, communication, user repair and residual incident loss to the actors that operate and depend on accepted AI tasks.',
+    connections: ['FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'BUS.SEMICONDUCTOR.CLOUD_SERVICE_RELIABILITY_ECONOMICS', 'BUS.SEMICONDUCTOR.CLOUD_RESILIENCE_TCO_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'META.SYSTEMS.DELAY', 'CASE.OPENAI.CHATGPT.REDIS_PRIVACY_INCIDENT.2023'],
+  },
+  {
     id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER',
     label: 'Silicon, Crystal & Qualified Wafer（硅、晶体与合格晶圆）',
     domain: 'SYSTEM',
@@ -1599,6 +1615,14 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.FEEDBACK_LOOP'],
   },
   {
+    id: 'CASE.OPENAI.CHATGPT.REDIS_PRIVACY_INCIDENT.2023',
+    label: 'ChatGPT Redis Incident 2023（ChatGPT Redis 事故）',
+    domain: 'FRONTIER',
+    mastery: 'Case studied',
+    summary: 'A redis-py Asyncio connection-pool bug could return another active user\'s cached data; OpenAI took ChatGPT offline, patched and tested the library, restored service and later history, added ownership checks, correlated logs, notified potentially affected users and strengthened detection and cluster robustness.',
+    connections: ['FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'SYSTEM.COMPUTE.CLOUD_RELIABILITY_REGIONS_FAILURE_DOMAINS', 'SYSTEM.COMPUTE.CLOUD_ARCHITECTURE_INTEGRATION_DISASTER_RECOVERY', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY'],
+  },
+  {
     id: 'CASE.AWS.S3.STRONG_CONSISTENCY_TRANSITION.2006_2020',
     label: 'Amazon S3 Strong-consistency Transition 2006–20（S3 强一致性转变）',
     domain: 'SYSTEM',
@@ -1873,12 +1897,12 @@ export const nodes: GraphNode[] = [
 ]
 
 export const todayBrief = {
-  date: '2026-12-01',
-  title: 'AI Workflow & Evaluation Integration（AI 工作流与评价整合）',
-  question: '为什么模型、检索、工具和延迟都看起来正常，完整 AI 任务仍可能失败？',
-  reading: '45-60 min：跟随 Air Canada 丧亲票价争议，把端到端验收、组件诊断、灰度、生产反馈与回滚接成闭环。',
-  discussion: '20-30 min：为陌生业务写 Acceptance Contract，并用 Accepted Production Task 重建钱流、控制权与风险。',
-  next: '2026-12-02：AI Reliability & Incident Response — Detect、Contain、Fallback、Rollback、Recover 与 Learn。',
+  date: '2026-12-02',
+  title: 'AI Reliability & Incident Response Foundation（AI 可靠性与事故响应基础）',
+  question: '模型没有改变、服务器仍能回答时，为什么一项 AI 服务仍可能必须立即下线？',
+  reading: '45-60 min：跟随 ChatGPT 2023 Redis 事故，把检测、止损、回退、回滚、验证、恢复、用户修复与复盘拆成不同责任。',
+  discussion: '20-30 min：设计一宗跨用户数据错配事故的响应，并判断可靠性常备投入在什么事故频率与严重度下成立。',
+  next: '2026-12-03：AI Observability & Production Detection — 发现显式错误与 Silent Wrong Success。',
 }
 
 export const monthlyTrack = [
@@ -1886,5 +1910,5 @@ export const monthlyTrack = [
   'Training（训练）',
   'Foundation Model（基础模型）',
   'Inference & Application（推理与应用）',
-  'Agent & Workflow Evaluation（智能体与工作流评价）',
+  'Evaluation & Reliability Operations（评价与可靠性运营）',
 ]

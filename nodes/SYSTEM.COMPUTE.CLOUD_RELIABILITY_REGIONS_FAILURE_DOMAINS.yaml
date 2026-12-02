@@ -40,6 +40,7 @@ connections:
   - "META.SYSTEMS.DELAY"
   - "META.PROBABILITY.FOUNDATION"
   - "FRONTIER.AI.INFRASTRUCTURE"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
   - "CASE.AWS.S3.US_EAST_1.REGIONAL_DISRUPTION.2017"
   - "CASE.AWS.S3.STRONG_CONSISTENCY_TRANSITION.2006_2020"
 questions:
@@ -48,7 +49,7 @@ cases:
   - "Amazon S3 US-EAST-1 regional service disruption, 2017"
 
 first_seen: "2026-11-17"
-last_reviewed: "2026-11-22"
+last_reviewed: "2026-12-02"
 next_review: "2026-11-24"
 sources:
   - "https://aws.amazon.com/message/41926/"
@@ -57,4 +58,4 @@ sources:
   - "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel-availability-and-recovery-objectives.html"
   - "https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/static-stability.html"
   - "https://sre.google/sre-book/availability-table/"
-notes: "L1 candidate pending a Teach-back that reconstructs a complete request path, distinguishes availability from durability, identifies physical and logical common-mode failures, challenges replica-independence assumptions, and verifies Detect / Decide / Route / State-Capacity failover against RTO and RPO. Reviewed on 2026-11-21 through GitLab recovery and on 2026-11-22 as reliability headroom and residual interruption risk inside a comparable cloud TCO boundary; no automatic mastery upgrade."
+notes: "L1 candidate pending a Teach-back that reconstructs a complete request path, distinguishes availability from durability, identifies physical and logical common-mode failures, challenges replica-independence assumptions, and verifies Detect / Decide / Route / State-Capacity failover against RTO and RPO. Reviewed on 2026-11-21 through GitLab recovery, 2026-11-22 through TCO and 2026-12-02 through an application-cache identity incident; no automatic mastery upgrade."

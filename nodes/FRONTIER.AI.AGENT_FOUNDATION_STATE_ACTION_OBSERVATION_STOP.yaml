@@ -23,6 +23,7 @@ connections:
   - "BUS.AI.AGENT_WORKFLOW_ECONOMICS"
   - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
   - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
   - "META.SYSTEMS.FEEDBACK_LOOP"
   - "META.PROBABILITY.EXPECTED_VALUE"
   - "META.SOURCE_EVALUATION.FOUNDATION"
@@ -35,11 +36,11 @@ cases:
   - "Princeton / Google ReAct Reasoning and Acting, 2022–2023"
 
 first_seen: "2026-11-30"
-last_reviewed: "2026-12-01"
+last_reviewed: "2026-12-02"
 next_review: "2026-12-07"
 sources:
   - "https://openreview.net/pdf?id=WE_vluYUL-X"
   - "https://react-lm.github.io/"
   - "https://www.nist.gov/news-events/news/2025/08/lessons-learned-consortium-tool-use-agent-systems"
   - "https://www.nccoe.nist.gov/sites/default/files/2026-02/accelerating-the-adoption-of-software-and-ai-agent-identity-and-authorization-concept-paper.pdf"
-notes: "L1 candidate pending a Teach-back that reconstructs a bounded loop for an unfamiliar task, distinguishes observation, explicit task state, model proposal, permission and execution, defines recovery and all stop conditions, and explains when a fixed workflow is safer or cheaper. Reviewed on 2026-12-01 by placing the loop inside an end-to-end task acceptance, production feedback and rollback boundary; no automatic mastery upgrade."
+notes: "L1 candidate pending a Teach-back that reconstructs a bounded loop for an unfamiliar task, distinguishes observation, explicit task state, model proposal, permission and execution, defines recovery and all stop conditions, and explains when a fixed workflow is safer or cheaper. Reviewed on 2026-12-01 by placing the loop inside an end-to-end task acceptance and on 2026-12-02 by separating agent recovery from application-wide incident response; no automatic mastery upgrade."

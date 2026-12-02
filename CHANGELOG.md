@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## 2026-12-02
+
+- Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a2383a9468a730d`.
+
+- 从 2026-12-01 Workflow Evaluation 的真实进度进入 AI Reliability & Incident Response Foundation；最近 7 个实际日志为 11 月 25–12 月 1 日，没有新断点，保留 11 月 20 日历史空缺
+- 新增 `FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION`，把事故响应定义为从边界越界到遏制伤害、验证安全恢复与可执行学习的受控状态迁移
+- 严格区分 Containment、Fallback、Rollback、Fix Forward、Recovery、User Repair 与 Recurrence Prevention，不把组件修复误写成完整恢复
+- 新增 `CASE.OPENAI.CHATGPT.REDIS_PRIVACY_INCIDENT.2023`，按七段叙事记录 `redis-py` Asyncio 连接池错配、ChatGPT 下线、补丁、分阶段恢复、用户识别通知与后续控制
+- 保留关键数字边界：3 月 20 日 1:00 Pacific Time 的变更使取消激增；1.2% 只指九小时窗口内活跃 Plus 订户中的可能可见比例；完整卡号未暴露，实际查看人数未披露
+- 明确主案例属于 Cache、Identity 与 Application State 路径，不是模型幻觉、模型权重泄漏、训练数据提取或 Agent 行动失控证据
+- 用 1,000 请求 / 分钟、0.2% 不安全率的透明假设说明检测延迟从 30 分钟降到 5 分钟可把潜在不安全结果从 60 降到 10
+- 新增 `BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS`，追踪 Observability、On-call、Fallback、Recovery Validation、Communication、User Repair 与 Incident Loss 的钱、权力和剩余风险
+- 用每年两次事故、每小时 10,000 损失单位、恢复从 4 小时降至 1.5 小时的透明模型得到 50,000 避免损失；同时保留低事故频率下投资可能不成立的反例
+- 更新既有 AI / Cloud 节点、Artificial Intelligence Industry Apprenticeship、Question Bank、CURRENT_STATE 与网站数据；旧节点只记录 review / transfer
+- 下一课锁定 AI Observability & Production Detection Foundation
+
 ## 2026-12-01
 
 - Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a2314fcb6983e8d`.
