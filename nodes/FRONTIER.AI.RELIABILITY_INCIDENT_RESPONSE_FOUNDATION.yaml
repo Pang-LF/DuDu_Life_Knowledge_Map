@@ -19,6 +19,7 @@ prerequisites:
   - "SYSTEM.COMPUTE.CLOUD_RELIABILITY_REGIONS_FAILURE_DOMAINS"
 connections:
   - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
   - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
   - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
@@ -36,11 +37,11 @@ cases:
   - "OpenAI ChatGPT redis-py privacy and availability incident, March 2023"
 
 first_seen: "2026-12-02"
-last_reviewed: "2026-12-02"
-next_review: "2026-12-09"
+last_reviewed: "2026-12-03"
+next_review: "2026-12-10"
 sources:
   - "https://openai.com/index/march-20-chatgpt-outage/"
   - "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
   - "https://sre.google/sre-book/managing-incidents/"
   - "https://sre.google/resources/practices-and-processes/incident-management-guide/"
-notes: "L1 candidate pending a Teach-back that declares and scopes an unfamiliar AI incident, distinguishes containment, fallback, rollback, forward fix, recovery and remediation, defines end-to-end recovery evidence, assigns communication and user-repair duties, and converts lessons into owned and tested controls."
+notes: "L1 candidate pending a Teach-back that declares and scopes an unfamiliar AI incident, distinguishes containment, fallback, rollback, forward fix, recovery and remediation, defines end-to-end recovery evidence, assigns communication and user-repair duties, and converts lessons into owned and tested controls. Reviewed on 2026-12-03 by separating evidence generation and production detection from the response that starts after a credible boundary breach; no automatic mastery upgrade."

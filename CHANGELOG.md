@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 2026-12-03
+
+- Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a23df4b14e15260`.
+
+- 从 2026-12-02 Incident Response 的真实进度进入 AI Observability & Production Detection Foundation；最近 7 个实际日志为 11 月 26–12 月 2 日，没有新断点，保留 11 月 20 日历史空缺
+- 新增 `FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION`，把可观测性定义为从验收边界倒推并关联 Metrics、Logs、Traces、Invariants、Human Reports 与 Delayed Outcomes 的证据能力
+- 区分显式 Error 与 Silent Wrong Success、Monitoring 与 Observability、Telemetry 与真实任务结果，不把更多日志误写成更可靠的 AI
+- 新增 `CASE.OBERMEYER.HEALTH_COST_PROXY_BIAS.2019`，按七段叙事记录医疗费用代理怎样在成本预测校准的同时错配健康需要
+- 保留关键数字边界：主样本 6,079 名黑人与 43,539 名白人患者；97 百分位为 4.8 对 3.8 个慢性病；17.7%→46.5% 是反事实模拟而非部署结果
+- 记录替代标签的 14.1% 对 26.7% 与厂商复现的 48,772→7,758，同时明确不同样本和度量不能拼成一条实际生产漏斗
+- 新增 `BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS`，追踪插桩、存储、标签、领域审核、用户反馈、结果关联、误报与响应的钱、证据权和剩余风险
+- 用 100,000 项决定、0.2% 静默伤害率、50 损失单位、60% 捕获率与 4,000 监控成本的透明模型得到 2,000 净收益，并保留 0.02% 基线下投资不成立的反例
+- 更新既有 AI / Thinking Toolkit 节点、Artificial Intelligence Industry Apprenticeship、Question Bank、CURRENT_STATE 与网站数据；旧节点只记录 review / transfer
+- 下一课锁定 AI Change Management & Safe Release Foundation
+
 ## 2026-12-02
 
 - Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a2383a9468a730d`.

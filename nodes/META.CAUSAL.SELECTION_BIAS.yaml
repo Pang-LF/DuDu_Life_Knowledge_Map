@@ -23,6 +23,8 @@ connections:
   - "META.CAUSAL.INTEGRATION"
   - "BUS.SUBSCRIPTION.CHURN_RETENTION"
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
+  - "CASE.OBERMEYER.HEALTH_COST_PROXY_BIAS.2019"
   - "CASE.META.RAG.WIKIPEDIA.RETRIEVAL.2020"
   - "CASE.WALD.AIRCRAFT.SURVIVORSHIP.1943"
 questions:
@@ -31,10 +33,10 @@ cases:
   - "Abraham Wald's aircraft survivability memoranda, 1943"
 
 first_seen: "2026-09-18"
-last_reviewed: "2026-11-29"
-next_review: "2026-12-06"
+last_reviewed: "2026-12-03"
+next_review: "2026-12-10"
 sources:
   - "https://www.cna.org/reports/1980/0204320000.pdf"
   - "https://doi.org/10.1080/01621459.1984.10478038"
   - "https://www.ams.org/publicoutreach/feature-column/fc-2016-06"
-notes: "Causal Reasoning Day 4. Reviewed on 2026-09-19 through the parental-consent gate, on 2026-11-25 through web-corpus qualification gates, and on 2026-11-29 through retrieval, ranking, permission and context-selection gates that reshape which evidence reaches a generator. No automatic mastery upgrade; Teach-back remains pending."
+notes: "Causal Reasoning Day 4. Reviewed on 2026-09-19 through the parental-consent gate, on 2026-11-25 through web-corpus qualification gates, on 2026-11-29 through retrieval and permission gates, and on 2026-12-03 through the patients, complaints and outcomes that become visible to production monitoring. No automatic mastery upgrade; Teach-back remains pending."

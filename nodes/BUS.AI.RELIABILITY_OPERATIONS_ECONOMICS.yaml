@@ -18,6 +18,8 @@ prerequisites:
   - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
 connections:
   - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
+  - "BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS"
   - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
   - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
   - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
@@ -34,10 +36,10 @@ cases:
   - "OpenAI ChatGPT redis-py privacy and availability incident, March 2023"
 
 first_seen: "2026-12-02"
-last_reviewed: "2026-12-02"
-next_review: "2026-12-09"
+last_reviewed: "2026-12-03"
+next_review: "2026-12-10"
 sources:
   - "https://openai.com/index/march-20-chatgpt-outage/"
   - "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
   - "https://sre.google/resources/practices-and-processes/incident-management-guide/"
-notes: "Industry-application L1 candidate pending a Teach-back that maps observability, on-call, fallback, rollback, validation, communication, user repair and expected incident loss; keeps public incident facts separate from hypothetical economics; and identifies which contracts, traffic, labor, notification, legal, retention and trust costs remain unavailable."
+notes: "Industry-application L1 candidate pending a Teach-back that maps observability, on-call, fallback, rollback, validation, communication, user repair and expected incident loss; keeps public incident facts separate from hypothetical economics; and identifies which contracts, traffic, labor, notification, legal, retention and trust costs remain unavailable. Reviewed on 2026-12-03 through telemetry, labeling, domain review, false-positive and delayed-outcome costs; no automatic mastery upgrade."

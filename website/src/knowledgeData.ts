@@ -1231,6 +1231,22 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'BUS.AI.AGENT_WORKFLOW_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'BUS.SEMICONDUCTOR.CLOUD_SERVICE_RELIABILITY_ECONOMICS', 'BUS.SEMICONDUCTOR.CLOUD_RESILIENCE_TCO_ECONOMICS', 'META.PROBABILITY.EXPECTED_VALUE', 'META.SYSTEMS.DELAY', 'CASE.OPENAI.CHATGPT.REDIS_PRIVACY_INCIDENT.2023'],
   },
   {
+    id: 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION',
+    label: 'AI Observability & Production Detection（AI 可观测性与生产检测）',
+    domain: 'FRONTIER',
+    mastery: 'L1 candidate',
+    summary: 'AI observability starts from the acceptance boundary and correlates task metrics, structured events, traces, invariants, human reports and delayed outcomes so deployers can detect silent wrong success that no single signal reveals.',
+    connections: ['FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.DELAY', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.OBERMEYER.HEALTH_COST_PROXY_BIAS.2019'],
+  },
+  {
+    id: 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS',
+    label: 'AI Observability Economics（AI 可观测性经济学）',
+    domain: 'BUSINESS',
+    mastery: 'L1 candidate',
+    summary: 'Observability economics assigns instrumentation, telemetry, labels, domain review, user reports, outcome linkage, audits, response and false-positive costs to the actors that own partial evidence and residual task loss.',
+    connections: ['FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.DELAY', 'CASE.OBERMEYER.HEALTH_COST_PROXY_BIAS.2019'],
+  },
+  {
     id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER',
     label: 'Silicon, Crystal & Qualified Wafer（硅、晶体与合格晶圆）',
     domain: 'SYSTEM',
@@ -1623,6 +1639,14 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'SYSTEM.COMPUTE.CLOUD_RELIABILITY_REGIONS_FAILURE_DOMAINS', 'SYSTEM.COMPUTE.CLOUD_ARCHITECTURE_INTEGRATION_DISASTER_RECOVERY', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY'],
   },
   {
+    id: 'CASE.OBERMEYER.HEALTH_COST_PROXY_BIAS.2019',
+    label: 'Obermeyer Health-cost Proxy Audit 2019（医疗费用代理审计）',
+    domain: 'FRONTIER',
+    mastery: 'Case studied',
+    summary: 'A cost-prediction algorithm could remain calibrated across Black and White patients while misrepresenting health need; linking scores to clinical outcomes and population slices revealed the silent proxy failure and alternative labels materially changed high-risk selection.',
+    connections: ['FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.DELAY', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.PROBABILITY.EXPECTED_VALUE'],
+  },
+  {
     id: 'CASE.AWS.S3.STRONG_CONSISTENCY_TRANSITION.2006_2020',
     label: 'Amazon S3 Strong-consistency Transition 2006–20（S3 强一致性转变）',
     domain: 'SYSTEM',
@@ -1897,12 +1921,12 @@ export const nodes: GraphNode[] = [
 ]
 
 export const todayBrief = {
-  date: '2026-12-02',
-  title: 'AI Reliability & Incident Response Foundation（AI 可靠性与事故响应基础）',
-  question: '模型没有改变、服务器仍能回答时，为什么一项 AI 服务仍可能必须立即下线？',
-  reading: '45-60 min：跟随 ChatGPT 2023 Redis 事故，把检测、止损、回退、回滚、验证、恢复、用户修复与复盘拆成不同责任。',
-  discussion: '20-30 min：设计一宗跨用户数据错配事故的响应，并判断可靠性常备投入在什么事故频率与严重度下成立。',
-  next: '2026-12-03：AI Observability & Production Detection — 发现显式错误与 Silent Wrong Success。',
+  date: '2026-12-03',
+  title: 'AI Observability & Production Detection（AI 可观测性与生产检测）',
+  question: '算法没崩、预测也大致正确，为什么完整任务仍可能长期静默失败？',
+  reading: '45-60 min：跟随 Obermeyer 医疗算法审计，把 Metrics、Logs、Traces、不变量、人工报告和迟到结果接回同一验收边界。',
+  discussion: '20-30 min：为陌生 AI 决策设计最小检测系统，并判断更早发现伤害何时足以支付遥测、审核与误报成本。',
+  next: '2026-12-04：AI Change Management & Safe Release — 比较版本、限制暴露并保留可验证回滚。',
 }
 
 export const monthlyTrack = [

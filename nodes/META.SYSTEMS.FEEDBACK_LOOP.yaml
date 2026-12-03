@@ -25,16 +25,17 @@ connections:
   - "BUS.SUBSCRIPTION.BUNDLE"
   - "BUS.MEDIA.CORD_CUTTING.SYSTEM_EFFECT"
   - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
 questions:
   - "Which variables, delays, and interventions determine whether a feedback loop stabilizes or runs away?"
 cases:
   - "Silicon Valley Bank 2023 bank run"
 
 first_seen: "2026-09-10"
-last_reviewed: "2026-12-02"
-next_review: "2026-09-18"
+last_reviewed: "2026-12-03"
+next_review: "2026-12-10"
 sources:
   - "https://www.federalreserve.gov/publications/2023-April-SVB-Executive-Summary.htm"
   - "https://www.federalreserve.gov/publications/2023-April-SVB-Evolution-of-Silicon-Valley-Bank.htm"
   - "https://www.fdic.gov/news/press-releases/2026/fdic-releases-staff-study-deposit-flows-three-failed-banks-spring-2023"
-notes: "Primary One Idea for Systems Thinking Day 3. Banking concepts are exposure only. Transferred on 2026-12-02 by turning incident evidence into controls, owners and tests that alter future detection and containment; no automatic mastery upgrade. Mastery remains candidate until user Teach-back."
+notes: "Primary One Idea for Systems Thinking Day 3. Banking concepts are exposure only. Transferred on 2026-12-02 by turning incident evidence into controls, and on 2026-12-03 by linking decisions to reports and delayed outcomes that update tests and monitoring. No automatic mastery upgrade. Mastery remains candidate until user Teach-back."

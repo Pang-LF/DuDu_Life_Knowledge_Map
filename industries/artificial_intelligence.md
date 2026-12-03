@@ -6,6 +6,24 @@ This apprenticeship follows how data, training, foundation models, inference, ap
 
 ## Progress
 
+### 2026-12-03 — Observe the Accepted Task, Not Merely the Running Service
+
+- Continuity: continued directly from the completed 2026-12-02 Incident Response lesson; the latest seven actual logs are 11/26 through 12/02, with no new gap and the historical 2026-11-20 gap retained.
+- Question: who pays to make silent wrong success visible, who controls the join between technical telemetry and real outcomes, and which failure boundaries remain unobservable?
+- Core object: `FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION` correlates task-level Metrics, Structured Logs, Traces, Invariants, User / Expert Reports and Delayed Outcomes against the acceptance boundary.
+- Main distinction: Monitoring checks known conditions; Observability preserves enough correlated context to investigate hidden or novel failure paths; Production Detection turns evidence into an owned action.
+- Case: Obermeyer et al. audited a commercial population-health algorithm that excluded race and predicted future cost, a convenient proxy that could remain cost-calibrated while misrepresenting health need.
+- Sample boundary: 6,079 self-identified Black and 43,539 self-identified White patients in the main academic-hospital sample; other identities and intersectional comparisons were not established by the principal analysis.
+- Clinical signal: at the 97th-percentile auto-identification threshold, Black patients averaged 4.8 active chronic illnesses versus 3.8 for White patients, 26.3% more illness at the same score.
+- Proxy mechanism: at the same number of chronic illnesses, Black patients generated $1,801 less annual spending on average, so accurate cost prediction could remain systematically misaligned with health need.
+- Counterfactual boundary: 17.7% to 46.5% is the simulated Black share at the 97th-percentile threshold under equal health need at the margin, not observed enrollment after deployment.
+- Repair evidence: alternative labels produced 14.1% versus 26.7% Black representation in highest-risk holdout groups; the manufacturer replication reduced one excess-condition bias measure from 48,772 to 7,758, but a complete rollout and health outcome improvement were not established.
+- Economic object: instrumentation, telemetry storage, label production, domain review, user reporting, outcome linkage, audits, alert response and false positives are recurring costs; raw log volume is not the value denominator.
+- Transparent economics: 100,000 decisions × 0.2% silent harm × 50 loss units = 10,000 expected daily loss; 60% pre-action capture avoids 6,000 against 4,000 telemetry and review cost, but the same control fails the modeled test at a 0.02% baseline. All figures are teaching assumptions.
+- Power: model providers, cloud platforms, deployers, domain owners and affected users each hold partial evidence; the scarce capability is permission to correlate it and authority to act.
+- Status: `FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION` and `BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS` at L1 candidate; prior AI and Thinking Toolkit nodes are review / transfer only.
+- Next: AI Change Management & Safe Release — compare versions, constrain exposure and preserve a verified rollback path.
+
 ### 2026-12-02 — Restore a Verified Safe Service, Not Merely a Running Component
 
 - Continuity: continued directly from the completed 2026-12-01 Workflow Evaluation lesson; the latest seven actual logs are 11/25 through 12/01, with no new gap and the historical 2026-11-20 gap retained.

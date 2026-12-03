@@ -1,0 +1,45 @@
+id: "BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS"
+name_en: "AI Observability and Monitoring Economics"
+name_zh: "AI 可观测性与监控经济学"
+domain: "BUSINESS"
+module: "Industry Atlas — Artificial Intelligence"
+importance: "Applied"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "AI observability economics assigns the recurring costs, access rights and residual losses of instrumentation, telemetry storage, labels, domain review, user reporting, outcome linkage, audits, alert response and false positives to the actors that build, deploy and depend on an accepted AI task."
+why: "Cheap infrastructure monitoring can prove that requests ran while leaving task quality, subgroup harm and delayed outcomes invisible; broader observation creates value only when it shortens harmful exposure or improves decisions enough to exceed collection, privacy, review, interruption and response costs."
+mechanism: "For a named workflow, price signal generation, retention, correlation, labeling, expert review and response; estimate the frequency, duration and severity of detectable failures; subtract false-alert investigation and privacy or latency costs; identify which provider or deployer owns the evidence and action rights; then compare controls using cost per accepted task and expected residual loss rather than dashboard count."
+example: "A transparent teaching model with 100,000 daily decisions, a 0.2% silent-harm rate and 50 loss units per harmful decision produces 10,000 expected loss units. A control that catches 60% before action avoids 6,000; if telemetry and review cost 4,000, the modeled net benefit is 2,000, but at a 0.02% baseline rate the same control would not pay for itself on this benefit alone."
+my_take: "The scarce asset is not raw logs but the right to connect a production decision to model and application versions, affected populations, human corrections and eventual outcomes, then fund someone who can act on that evidence."
+
+prerequisites:
+  - "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+connections:
+  - "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+  - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "META.PROBABILITY.EXPECTED_VALUE"
+  - "META.CAUSAL.SELECTION_BIAS"
+  - "META.SYSTEMS.DELAY"
+  - "CASE.OBERMEYER.HEALTH_COST_PROXY_BIAS.2019"
+questions:
+  - "Who pays to observe each AI task, who controls the join between technical telemetry and real outcomes, what privacy or false-positive costs are created, and when does earlier detection justify recurring monitoring spend?"
+cases:
+  - "Obermeyer et al. audit of health-cost proxy bias, 2013–2019"
+
+first_seen: "2026-12-03"
+last_reviewed: "2026-12-03"
+next_review: "2026-12-10"
+sources:
+  - "https://doi.org/10.1126/science.aax2342"
+  - "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-4.pdf"
+  - "https://opentelemetry.io/docs/concepts/signals/"
+  - "https://airc.nist.gov/airmf-resources/playbook/measure/"
+notes: "Industry-application L1 candidate pending a Teach-back that follows instrumentation, storage, label, domain-review, user-report, outcome-linkage, audit, response and false-positive costs; identifies provider, deployer, domain owner and affected-user evidence rights; keeps hypothetical economics separate from observed facts; and states which private traffic, contract, labor, privacy and harm data remain unavailable."

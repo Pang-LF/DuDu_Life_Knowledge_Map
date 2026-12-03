@@ -1,0 +1,47 @@
+id: "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
+name_en: "AI Observability and Production Detection Foundation"
+name_zh: "AI 可观测性与生产检测基础"
+domain: "FRONTIER"
+module: "Artificial Intelligence（人工智能）"
+importance: "Core"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "AI production observability is the designed ability to infer whether a complete deployed workflow remains inside its declared acceptance boundary by correlating task-level metrics, structured events, traces, invariants, user and domain-expert reports, and delayed real-world outcomes."
+why: "An AI workflow can return a valid response, preserve low latency and accurately predict its chosen proxy while still delivering the wrong task outcome or systematically excluding a subgroup, so infrastructure health and model scores alone cannot detect silent wrong success."
+mechanism: "Start from the acceptance boundary and enumerate observable failure modes; attach stable task, version, population and decision context to each production unit; instrument aggregate metrics, structured logs and end-to-end traces; evaluate hard invariants and risk slices; connect appeals, overrides and domain review to the same task record; later join realized outcomes back to the original decision; alert only when a signal has an owner and action, while sampling and audits search for unknown failure modes."
+example: "Obermeyer and colleagues audited a widely used health-risk algorithm that predicted future spending. Cost predictions were roughly calibrated across Black and White patients, yet at the same 97th-percentile score Black patients had 4.8 active chronic conditions versus 3.8 for White patients; replacing cost with health-oriented labels materially changed who received high-risk attention."
+my_take: "I should treat observability as an evidence design problem rather than a dashboard purchase: every signal must name the boundary it can reveal, the population and time window it covers, the action it triggers, and the important failures it still cannot see."
+
+prerequisites:
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+connections:
+  - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
+  - "BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+  - "META.CAUSAL.SELECTION_BIAS"
+  - "META.SYSTEMS.DELAY"
+  - "META.SYSTEMS.FEEDBACK_LOOP"
+  - "META.SOURCE_EVALUATION.FOUNDATION"
+  - "CASE.OBERMEYER.HEALTH_COST_PROXY_BIAS.2019"
+questions:
+  - "For a deployed AI decision, which fast technical signals, task invariants, population slices, human reports and delayed outcomes can reveal silent wrong success, and which acceptance-boundary failures remain unobservable?"
+cases:
+  - "Obermeyer et al. audit of health-cost proxy bias, 2013–2019"
+
+first_seen: "2026-12-03"
+last_reviewed: "2026-12-03"
+next_review: "2026-12-10"
+sources:
+  - "https://doi.org/10.1126/science.aax2342"
+  - "https://escholarship.org/uc/item/6h92v832"
+  - "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-4.pdf"
+  - "https://opentelemetry.io/docs/concepts/observability-primer/"
+  - "https://airc.nist.gov/airmf-resources/playbook/measure/"
+notes: "L1 candidate pending a Teach-back that begins with an unfamiliar workflow's acceptance boundary, distinguishes explicit errors from silent wrong success, assigns metrics, logs, traces, invariants, reports and delayed outcomes to specific blind spots, preserves population and version context, and connects every detection signal to an owned response without claiming that more telemetry guarantees truth."

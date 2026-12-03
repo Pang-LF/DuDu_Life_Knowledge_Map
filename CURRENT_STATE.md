@@ -1,6 +1,6 @@
 # CURRENT_STATE.md
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 ## Current Phase（当前阶段）
 
@@ -85,7 +85,7 @@ Last updated: 2026-12-02
 
 ## Next Immediate Focus（下一步）
 
-2026-12-03：进入 AI Observability & Production Detection Foundation（AI 可观测性与生产检测基础），从 Silent Wrong Success（静默错误成功）开始，拆开 Metrics、Logs、Traces、Invariants、User Reports 与 Delayed Outcomes 怎样共同发现越界；只建立第一轮信号与检测骨架，不把 Drift、Change Management、Multi-agent 或长期自主性提前作为平行主课。
+2026-12-04：进入 AI Change Management & Safe Release Foundation（AI 变更管理与安全发布基础），从一个版本改变如何产生可归因、可限制、可逆的生产风险开始，拆开 Baseline、Shadow、Canary、Staged Rollout、Rollback 与版本证据；只建立第一轮变更控制骨架，不把 Drift、Multi-agent 或长期自主性提前作为平行主课。
 
 ## Operating Model（运行模型）
 
@@ -96,6 +96,8 @@ Last updated: 2026-12-02
 Gmail test passed（Gmail 测试通过）：2026-09-08，发送到 `me` 可进入用户 Gmail 收件箱。
 
 ## Latest Daily Brief（最新每日简报）
+
+2026-12-03：从 12 月 2 日 AI Reliability & Incident Response 的真实进度直接进入 AI Observability & Production Detection Foundation；最近 7 个实际日志为 11 月 26–12 月 2 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程把 Silent Wrong Success 定义为技术执行与被测代理均成功、完整任务却越过验收边界的状态，再把 Observability 定义为从验收边界倒推证据，将同一任务的 Metrics、Structured Logs、Traces、Invariants、User / Expert Reports 与 Delayed Outcomes 关联起来，从外部推断隐藏生产状态；Monitoring 检查已知条件，Observability 还要支持未知失败调查，任何单一信号都不能代表真相。主课跟随 Obermeyer 等人 2019 年对高风险照护算法的审计：主样本为 6,079 名自报黑人患者与 43,539 名自报白人患者；算法排除 Race 字段并预测未来医疗费用，费用在相同分数上跨组大致校准，但 97 百分位自动识别门槛上黑人患者平均 4.8 个活跃慢性病、白人患者 3.8 个，相差 26.3%。相同疾病负担下黑人患者年支出平均低 1,801 美元；研究者的反事实模拟使 97 百分位人群中黑人比例从 17.7% 升至 46.5%，这是模拟而非部署后结果。替代标签实验中最高风险组黑人比例从成本标签的 14.1% 变为慢性病标签的 26.7%；未具名厂商在 3,695,943 名商业保险患者上复现后，用混合健康与成本标签把一种偏差度量从 48,772 降到 7,758，减少 84%，但论文未证明完整全国部署或长期健康结果。透明切片模型用 100,000 项决定展示总体 1% 可隐藏 5% 人群中的 8%；行业只回答谁为观察完整任务付款，用每天 100,000 项决定、0.2% 静默伤害率、每项 50 损失单位、60% 捕获率与 4,000 监控 / 误报成本得到 2,000 净收益，并说明基线率降至 0.02% 时同一控制不成立。`FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION` 与 `BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS` 为 L1 candidate；Workflow Evaluation、Incident Response、Application、Selection Bias、Delay、Feedback Loop、Source Evaluation 与 Expected Value 只记录 review / transfer。下一课进入 AI Change Management & Safe Release Foundation。
 
 2026-12-02：从 12 月 1 日 AI Workflow & Evaluation Integration 的真实进度直接进入 AI Reliability & Incident Response Foundation；最近 7 个实际日志为 11 月 25–12 月 1 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程先把 AI Service Reliability 定义为完整生产服务在故障与变更下仍守住任务、身份、隐私、权限、质量和可用性边界的能力，再把 Incident Response 定义为从已检测越界，经 Declare / Scope、Contain、Fallback / Rollback / Fix Forward、Validate、Recover 到 Repair / Learn 的受控状态迁移；组件修复、服务恢复、用户损害修复和防止复发是四项不同义务。主课跟随 OpenAI 2023 年 3 月 ChatGPT `redis-py` 事故：3 月 20 日 1:00 Pacific Time 的服务器变更使 Redis 请求取消激增，Asyncio Cluster 客户端可能让带未读响应的连接进入共享池，并把旧数据交给无关请求；多数错配报错，类型相符的错误数据却可能静默显示。OpenAI 下线 ChatGPT、修补底层库、恢复服务并稍后恢复历史功能，但缺少数小时历史；加入缓存数据归属冗余检查、程序化日志审计、跨数据源识别与用户通知、改进日志和 Redis 稳健性。特定九小时窗口内活跃 Plus 订户中的 1.2% 可能出现部分支付信息可见，完整卡号未暴露；该比例不是全体订户比例或确认被查看人数，公开复盘也没有给出实际计数、精确检测 / 停服 / 恢复时间或完整事故成本。透明教学模型用 1,000 请求 / 分钟、0.2% 不安全率说明检测从 30 分钟降至 5 分钟可把潜在不安全结果从 60 降至 10；行业只回答谁为随时能安全停下和恢复付款，用每年两次事故、每小时 10,000 损失单位、恢复从 4 小时降至 1.5 小时得到 50,000 避免损失，并说明事故仅五年一次时同一控制可能不成立。`FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION` 与 `BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS` 为 L1 candidate；Workflow Evaluation、Application、Agent、Cloud Reliability / DR、Feedback Loop、Delay、Source Evaluation 与 Expected Value 只记录 review / transfer。下一课进入 AI Observability & Production Detection Foundation。
 
