@@ -18,6 +18,7 @@ prerequisites:
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
   - "SYSTEM.COMPUTE.CLOUD_RELIABILITY_REGIONS_FAILURE_DOMAINS"
 connections:
+  - "FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION"
   - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
   - "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
@@ -37,8 +38,8 @@ cases:
   - "OpenAI ChatGPT redis-py privacy and availability incident, March 2023"
 
 first_seen: "2026-12-02"
-last_reviewed: "2026-12-03"
-next_review: "2026-12-10"
+last_reviewed: "2026-12-04"
+next_review: "2026-12-11"
 sources:
   - "https://openai.com/index/march-20-chatgpt-outage/"
   - "https://csrc.nist.gov/pubs/sp/800/61/r3/final"

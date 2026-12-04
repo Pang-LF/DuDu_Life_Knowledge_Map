@@ -18,6 +18,7 @@ prerequisites:
   - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
   - "META.SOURCE_EVALUATION.FOUNDATION"
 connections:
+  - "FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION"
   - "FRONTIER.AI.INFERENCE_FOUNDATION_FORWARD_DECODING"
   - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
   - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
@@ -37,8 +38,8 @@ cases:
   - "Meta / UCL Retrieval-Augmented Generation over Wikipedia, 2020"
 
 first_seen: "2026-11-29"
-last_reviewed: "2026-12-03"
-next_review: "2026-12-10"
+last_reviewed: "2026-12-04"
+next_review: "2026-12-11"
 sources:
   - "https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html"
   - "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf"

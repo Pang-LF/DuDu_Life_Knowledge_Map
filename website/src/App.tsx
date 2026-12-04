@@ -100,6 +100,9 @@ const nodePoints: NodePoint[] = [
   { id: 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', x: 915, y: 860, labelSide: 'left', mapLabel: 'Observability & Detection（可观测性与检测）', mapId: 'FRONTIER.AI.OBSERVABILITY' },
   { id: 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', x: 145, y: 845, labelSide: 'right', mapLabel: 'Observability Economics（可观测性经济学）', mapId: 'BUS.AI.OBSERVABILITY.ECON' },
   { id: 'CASE.OBERMEYER.HEALTH_COST_PROXY_BIAS.2019', x: 1040, y: 855, labelSide: 'right', mapLabel: 'Health-cost Proxy Audit（医疗代理审计）', mapId: 'CASE.OBERMEYER.PROXY' },
+  { id: 'FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', x: 970, y: 895, labelSide: 'left', mapLabel: 'Change & Safe Release（变更与安全发布）', mapId: 'FRONTIER.AI.SAFE.RELEASE' },
+  { id: 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS', x: 100, y: 885, labelSide: 'right', mapLabel: 'Release Risk Economics（发布风险经济学）', mapId: 'BUS.AI.RELEASE.RISK' },
+  { id: 'CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012', x: 1100, y: 895, labelSide: 'right', mapLabel: 'Knight SMARS 2012（骑士资本）', mapId: 'CASE.KNIGHT.SMARS' },
   { id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER', x: 1000, y: 535, labelSide: 'left', mapLabel: 'Silicon & Wafer（硅与晶圆）', mapId: 'SYSTEM.SEMICONDUCTOR.WAFER' },
   { id: 'BUS.SEMICONDUCTOR.WAFER_SUPPLY_ECONOMICS', x: 250, y: 650, labelSide: 'right', mapLabel: 'Wafer Economics（晶圆经济学）', mapId: 'BUS.SEMICONDUCTOR.WAFER_ECON' },
   { id: 'SYSTEM.SEMICONDUCTOR.CHIP_FABRICATION_FOUNDATION', x: 955, y: 485, labelSide: 'left', mapLabel: 'Fabrication（芯片制造）', mapId: 'SYSTEM.SEMICONDUCTOR.FABRICATION' },
@@ -175,7 +178,7 @@ const makeIslandPolygon = (point: DomainPoint, scale = 1) =>
     .join(' ')
 
 function App() {
-  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION')
+  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION')
   const [selectedDomainId, setSelectedDomainId] = useState('FRONTIER')
 
   const selectedNode = useMemo(

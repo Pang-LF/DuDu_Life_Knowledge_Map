@@ -18,6 +18,7 @@ prerequisites:
   - "FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP"
   - "META.SOURCE_EVALUATION.FOUNDATION"
 connections:
+  - "FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION"
   - "FRONTIER.AI.QUALIFIED_TRAINING_DATA_FOUNDATION"
   - "FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE"
   - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
@@ -40,8 +41,8 @@ cases:
   - "Moffatt v. Air Canada chatbot bereavement-fare dispute, 2022–2024"
 
 first_seen: "2026-12-01"
-last_reviewed: "2026-12-03"
-next_review: "2026-12-10"
+last_reviewed: "2026-12-04"
+next_review: "2026-12-11"
 sources:
   - "https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html"
   - "https://storage.googleapis.com/gweb-research2023-media/pubtools/4156.pdf"

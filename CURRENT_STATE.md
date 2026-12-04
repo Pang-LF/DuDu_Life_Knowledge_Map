@@ -1,6 +1,6 @@
 # CURRENT_STATE.md
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Current Phase（当前阶段）
 
@@ -85,7 +85,7 @@ Last updated: 2026-12-03
 
 ## Next Immediate Focus（下一步）
 
-2026-12-04：进入 AI Change Management & Safe Release Foundation（AI 变更管理与安全发布基础），从一个版本改变如何产生可归因、可限制、可逆的生产风险开始，拆开 Baseline、Shadow、Canary、Staged Rollout、Rollback 与版本证据；只建立第一轮变更控制骨架，不把 Drift、Multi-agent 或长期自主性提前作为平行主课。
+2026-12-05：进入 AI Human Oversight & Decision Rights Foundation（AI 人工监督与决定权基础），从不完整证据与冲突激励下谁能批准、暂停、Override、接受申诉和承担剩余风险开始；先定义 Decision Rights、Escalation、Override、Appeal 与 Accountability，不把 Drift、Multi-agent 或长期自主性提前作为平行主课。
 
 ## Operating Model（运行模型）
 
@@ -96,6 +96,8 @@ Last updated: 2026-12-03
 Gmail test passed（Gmail 测试通过）：2026-09-08，发送到 `me` 可进入用户 Gmail 收件箱。
 
 ## Latest Daily Brief（最新每日简报）
+
+2026-12-04：从 12 月 3 日 AI Observability & Production Detection 的真实进度直接进入 AI Change Management & Safe Release Foundation；最近 7 个实际日志为 11 月 27–12 月 3 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程把 Safe Release 定义为受控生产实验：完整 Change Set 先用不可变 Manifest 固定 Model、Prompt、Retrieval Corpus / Index、Embedding、Data / Feature Schema、Policy、Tool、Application、Configuration 与关键 Dependency，再从可比较 Baseline 获得有限真实 Exposure；只有通过预先声明的 Promotion / Stop Gates 才能扩大，并保留经过测试的 Rollback、Fallback 或 Kill Switch。Shadow 看真实输入但不产生预期副作用，Canary 承担有限真实责任，Staged Rollout 每一阶段重新获得资格；Rollback 只能停止未来候选行为，不能撤销已完成交易、已发通知或外部写入。主课跟随 Knight Capital 2012 事故：八台 SMARS 服务器中一台漏装新 Retail Liquidity Program 代码，同一 Flag 在七台上触发新逻辑、在一台上激活 2003 年停用且未随 2005 状态迁移重测的 Power Peg；开盘前 97 封邮件未成为告警，212 个母订单进入缺陷路径。约 45 分钟内产生约 400 万次成交、超过 3.97 亿股和 154 只股票；约 35 亿美元多头与 31.5 亿美元空头是 Gross Position，不是损失，SEC 口径损失约 4.6 亿美元，后期年报的 4.681 亿美元含相关法律和专业费用。卸载七台正确服务器上的新代码反而暴露旧路径，说明旧 Binary 不等于已知安全状态。透明行业模型用 100,000 项决定、2% 有害率和每项 20 损失单位得到全量 40,000 损失；5% Canary 在 5,000 项后停止产生 2,000 损失，减去 3,000 控制成本后净避免 35,000；数字完全是假设，低基线率或不可检测尾部风险会翻转结论。`FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION` 与 `BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS` 为 L1 candidate；Workflow Evaluation、Observability、Incident Response、Application、Selection Bias、Expected Value、Feedback Loop、Delay 与 Source Evaluation 只记录 review / transfer。下一课进入 AI Human Oversight & Decision Rights Foundation。
 
 2026-12-03：从 12 月 2 日 AI Reliability & Incident Response 的真实进度直接进入 AI Observability & Production Detection Foundation；最近 7 个实际日志为 11 月 26–12 月 2 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程把 Silent Wrong Success 定义为技术执行与被测代理均成功、完整任务却越过验收边界的状态，再把 Observability 定义为从验收边界倒推证据，将同一任务的 Metrics、Structured Logs、Traces、Invariants、User / Expert Reports 与 Delayed Outcomes 关联起来，从外部推断隐藏生产状态；Monitoring 检查已知条件，Observability 还要支持未知失败调查，任何单一信号都不能代表真相。主课跟随 Obermeyer 等人 2019 年对高风险照护算法的审计：主样本为 6,079 名自报黑人患者与 43,539 名自报白人患者；算法排除 Race 字段并预测未来医疗费用，费用在相同分数上跨组大致校准，但 97 百分位自动识别门槛上黑人患者平均 4.8 个活跃慢性病、白人患者 3.8 个，相差 26.3%。相同疾病负担下黑人患者年支出平均低 1,801 美元；研究者的反事实模拟使 97 百分位人群中黑人比例从 17.7% 升至 46.5%，这是模拟而非部署后结果。替代标签实验中最高风险组黑人比例从成本标签的 14.1% 变为慢性病标签的 26.7%；未具名厂商在 3,695,943 名商业保险患者上复现后，用混合健康与成本标签把一种偏差度量从 48,772 降到 7,758，减少 84%，但论文未证明完整全国部署或长期健康结果。透明切片模型用 100,000 项决定展示总体 1% 可隐藏 5% 人群中的 8%；行业只回答谁为观察完整任务付款，用每天 100,000 项决定、0.2% 静默伤害率、每项 50 损失单位、60% 捕获率与 4,000 监控 / 误报成本得到 2,000 净收益，并说明基线率降至 0.02% 时同一控制不成立。`FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION` 与 `BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS` 为 L1 candidate；Workflow Evaluation、Incident Response、Application、Selection Bias、Delay、Feedback Loop、Source Evaluation 与 Expected Value 只记录 review / transfer。下一课进入 AI Change Management & Safe Release Foundation。
 

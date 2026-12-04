@@ -6,6 +6,23 @@ This apprenticeship follows how data, training, foundation models, inference, ap
 
 ## Progress
 
+### 2026-12-04 — A Change Earns Wider Exposure; It Does Not Inherit It
+
+- Continuity: continued directly from the completed 2026-12-03 Observability lesson; the latest seven actual logs are 11/27 through 12/03, with no new gap and the historical 2026-11-20 gap retained.
+- Question: who pays for the standing ability to identify, compare, limit, stop and reverse a production AI change, and who holds approval and stop authority at each stage?
+- Core object: `FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION` defines safe release as a controlled production experiment in which one complete Change Set earns wider exposure only through a comparable baseline, limited blast radius, predeclared stop gates and a tested rollback or fallback path.
+- Change boundary: model snapshot, prompt, retrieval corpus and index, embedding, feature or data schema, policy rule, tool schema, application build, configuration and critical dependency can jointly change one accepted task; a model name alone is not a release manifest.
+- Release modes: Offline Test uses selected samples; Shadow sees real inputs without intended side effects; Canary accepts limited real responsibility; Staged Rollout expands only after fresh evidence; Rollback stops future candidate behavior but cannot erase external side effects.
+- Case: Knight Capital deployed new Retail Liquidity Program code across eight SMARS servers, but one kept obsolete Power Peg code; the same flag therefore meant two different things in production.
+- Detection boundary: 97 pre-open Power Peg emails were not designed as actionable alerts; 212 parent orders entered the defective path and produced millions of child orders before the system was stopped.
+- Impact: in about 45 minutes Knight generated about four million executions, more than 397 million shares in 154 stocks and a reported USD 460 million trading loss; USD 3.5B long and USD 3.15B short were gross positions, not losses.
+- Response boundary: removing new code from the seven correct servers exposed old Power Peg there too, showing that an older binary is not automatically a known-safe rollback state.
+- Economic object: release engineering, duplicate capacity, version-aware telemetry, domain review, on-call response, rollback compatibility and user repair are recurring option costs that buy the ability to stop before full-population loss.
+- Transparent economics: a 2% harmful-result rate across 100,000 tasks at 20 loss units each gives 40,000 full-release loss; a 5% canary stopped after 5,000 tasks gives 2,000 loss, and after 3,000 control cost avoids a modeled net 35,000. All figures are teaching assumptions.
+- Power: model providers control snapshots and deprecations; platforms control routing and base kill switches; deployers control task gates and customer repair; domain and human operations define acceptable risk and escalation.
+- Status: `FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION` and `BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS` at L1 candidate; prior AI and Thinking Toolkit nodes are review / transfer only.
+- Next: AI Human Oversight & Decision Rights Foundation — identify who may approve, pause, override, appeal and accept residual production risk.
+
 ### 2026-12-03 — Observe the Accepted Task, Not Merely the Running Service
 
 - Continuity: continued directly from the completed 2026-12-02 Incident Response lesson; the latest seven actual logs are 11/26 through 12/02, with no new gap and the historical 2026-11-20 gap retained.

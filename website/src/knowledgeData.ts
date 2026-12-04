@@ -1247,6 +1247,22 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.DELAY', 'CASE.OBERMEYER.HEALTH_COST_PROXY_BIAS.2019'],
   },
   {
+    id: 'FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION',
+    label: 'AI Change Management & Safe Release（AI 变更管理与安全发布）',
+    domain: 'FRONTIER',
+    mastery: 'L1 candidate',
+    summary: 'A production change earns wider exposure only when one identifiable model, prompt, retrieval, data, rule, tool, application and dependency change set passes a comparable baseline, limited real exposure, predeclared stop gates and a tested rollback or fallback path.',
+    connections: ['FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS', 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012'],
+  },
+  {
+    id: 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS',
+    label: 'AI Change & Release Risk Economics（AI 变更与发布风险经济学）',
+    domain: 'BUSINESS',
+    mastery: 'L1 candidate',
+    summary: 'Release economics prices version manifests, duplicate capacity, evaluation, staged exposure, rollback compatibility, on-call response, user repair and residual loss as the recurring cost of preserving an option to stop before full-population harm.',
+    connections: ['FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.DELAY', 'CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012'],
+  },
+  {
     id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER',
     label: 'Silicon, Crystal & Qualified Wafer（硅、晶体与合格晶圆）',
     domain: 'SYSTEM',
@@ -1647,6 +1663,14 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.DELAY', 'META.SOURCE_EVALUATION.FOUNDATION', 'META.PROBABILITY.EXPECTED_VALUE'],
   },
   {
+    id: 'CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012',
+    label: 'Knight Capital SMARS 2012（骑士资本部署事故）',
+    domain: 'FRONTIER',
+    mastery: 'Case studied',
+    summary: 'One of eight SMARS servers kept obsolete Power Peg code, so a reused flag activated two different production behaviors; weak deployment verification, non-actionable signals, missing point-of-action limits and an unsafe rollback amplified the inconsistency into about four million executions and a reported USD 460M loss.',
+    connections: ['FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY', 'META.SOURCE_EVALUATION.FOUNDATION'],
+  },
+  {
     id: 'CASE.AWS.S3.STRONG_CONSISTENCY_TRANSITION.2006_2020',
     label: 'Amazon S3 Strong-consistency Transition 2006–20（S3 强一致性转变）',
     domain: 'SYSTEM',
@@ -1921,12 +1945,12 @@ export const nodes: GraphNode[] = [
 ]
 
 export const todayBrief = {
-  date: '2026-12-03',
-  title: 'AI Observability & Production Detection（AI 可观测性与生产检测）',
-  question: '算法没崩、预测也大致正确，为什么完整任务仍可能长期静默失败？',
-  reading: '45-60 min：跟随 Obermeyer 医疗算法审计，把 Metrics、Logs、Traces、不变量、人工报告和迟到结果接回同一验收边界。',
-  discussion: '20-30 min：为陌生 AI 决策设计最小检测系统，并判断更早发现伤害何时足以支付遥测、审核与误报成本。',
-  next: '2026-12-04：AI Change Management & Safe Release — 比较版本、限制暴露并保留可验证回滚。',
+  date: '2026-12-04',
+  title: 'AI Change Management & Safe Release（AI 变更管理与安全发布）',
+  question: '八台服务器只错一台，为什么会产生约 4.6 亿美元损失；AI 变更怎样在扩大前获得资格？',
+  reading: '45-60 min：跟随 Knight Capital 部署事故，从完整 Change Set 重建 Baseline、Shadow、Canary、Staged Rollout、Stop Gates 与 Rollback。',
+  discussion: '20-30 min：为一项跨模型、Prompt、检索和工具的真实 AI 变更设计发布契约，并判断较小故障半径何时值得付费。',
+  next: '2026-12-05：AI Human Oversight & Decision Rights — 谁能批准、暂停、Override、申诉与接受剩余风险。',
 }
 
 export const monthlyTrack = [

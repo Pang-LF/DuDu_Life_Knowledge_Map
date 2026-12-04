@@ -1,0 +1,46 @@
+id: "BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS"
+name_en: "AI Change and Release Risk Economics"
+name_zh: "AI 变更与发布风险经济学"
+domain: "BUSINESS"
+module: "Industry Atlas — Artificial Intelligence"
+importance: "Applied"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "AI change and release economics assigns the cost, authority and residual risk of version manifests, reproducible builds, test environments, shadow capacity, canary exposure, staged evidence, rollback compatibility, incident response and customer repair to the actors that change or depend on a production workflow."
+why: "Full release makes learning cheap before failure but can make the failure radius enormous; very cautious release consumes duplicate capacity and expert time, while weak attribution can make the organization pay for controls without knowing which change helped or harmed accepted tasks."
+mechanism: "Estimate candidate benefit per accepted task; enumerate fixed release-control costs and exposure-dependent loss; set stages using task volume, severity, detection delay and statistical power; price shadow compute, duplicate storage, reviewer and on-call time; assign who can approve, pause, roll back or fix forward; include irreversible external actions and user repair; compare expected avoided loss and option value against recurring control cost while preserving the same acceptance boundary."
+example: "In a transparent teaching model, a candidate serves 100,000 daily decisions and causes a 2% harmful-result rate at 20 loss units each. A full release creates 40,000 loss units, whereas a 5% canary stopped after 5,000 decisions creates 2,000. If versioning, duplicate evaluation and rollback readiness cost 3,000, the modeled net avoided loss is 35,000; at a 0.05% harmful-result rate the same control does not pay for itself on this loss channel alone."
+my_take: "Safe-release spending buys a real option to stop learning before the whole user population pays for it; its value depends on detection and rollback actually working, not on the number of stages or dashboards."
+
+prerequisites:
+  - "FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION"
+  - "BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+connections:
+  - "FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION"
+  - "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+  - "BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "META.PROBABILITY.EXPECTED_VALUE"
+  - "META.CAUSAL.SELECTION_BIAS"
+  - "META.SYSTEMS.DELAY"
+  - "CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012"
+questions:
+  - "Who pays for duplicate release capacity and rollback readiness, who can approve or stop each stage, how much loss can accumulate before detection, and when does smaller exposure justify its recurring cost?"
+cases:
+  - "Knight Capital SMARS deployment failure, 2012"
+
+first_seen: "2026-12-04"
+last_reviewed: "2026-12-04"
+next_review: "2026-12-11"
+sources:
+  - "https://www.sec.gov/litigation/admin/2013/34-70694.pdf"
+  - "https://www.sec.gov/Archives/edgar/data/1569391/000144530514000824/kcg2013123110-k.htm"
+  - "https://sre.google/workbook/canarying-releases/"
+  - "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+notes: "Industry-application L1 candidate pending a Teach-back that follows release engineering, duplicate capacity, evaluation, on-call, rollback and user-repair costs; computes exposure-dependent expected loss under explicit assumptions; identifies approval and stop authority; and preserves rare-event, tail-risk, compatibility and irreversible-side-effect boundaries."

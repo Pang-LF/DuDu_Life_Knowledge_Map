@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## 2026-12-04
+
+- Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a240c458a0f7e6f`, with `UNREAD`, `SENT` and `INBOX` labels confirmed.
+- 从 2026-12-03 Observability 的真实进度进入 AI Change Management & Safe Release Foundation；最近 7 个实际日志为 11 月 27–12 月 3 日，没有新断点，保留 11 月 20 日历史空缺
+- 新增 `FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION`，把安全发布定义为完整 Change Set 通过可比较 Baseline、有限 Exposure、预设 Stop Gates 与经验证 Rollback / Fallback 逐步获得扩大资格的生产实验
+- 区分 Offline Test、Shadow、Canary、Staged Rollout 与 Rollback；说明比例相似不等于受控 Canary，旧 Binary 也不自动是已知安全状态
+- 新增 `CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012`，按七段叙事记录八台服务器中一台漏部署、同一 Flag 激活两种逻辑、未行动的 97 封邮件与错误回退
+- 保留数字边界：212 个母订单、约 400 万次成交、超过 3.97 亿股、154 只股票和约 45 分钟；35 亿美元多头与 31.5 亿美元空头是 Gross Position，SEC 口径损失约 4.6 亿美元
+- 区分 SEC 的 4.6 亿美元交易损失与后期年报含相关法律和专业费用的 4.681 亿美元，不把统计边界互换
+- 新增 `BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS`，追踪发布工程、双版本容量、评价、值班、回退、用户修复的钱、停止权和剩余风险
+- 用 100,000 项决定、2% 有害率、每项 20 损失单位、5% Canary 和 3,000 控制成本的透明模型得到 35,000 净避免损失；所有数字均为假设并保留低基线率反例
+- 更新既有 AI 节点、Artificial Intelligence Industry Apprenticeship、Question Bank、CURRENT_STATE 与网站数据；旧节点只记录 review / transfer
+- 下一课锁定 AI Human Oversight & Decision Rights Foundation
+
 ## 2026-12-03
 
 - Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a23df4b14e15260`.
