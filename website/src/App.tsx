@@ -103,6 +103,9 @@ const nodePoints: NodePoint[] = [
   { id: 'FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', x: 970, y: 895, labelSide: 'left', mapLabel: 'Change & Safe Release（变更与安全发布）', mapId: 'FRONTIER.AI.SAFE.RELEASE' },
   { id: 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS', x: 100, y: 885, labelSide: 'right', mapLabel: 'Release Risk Economics（发布风险经济学）', mapId: 'BUS.AI.RELEASE.RISK' },
   { id: 'CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012', x: 1100, y: 895, labelSide: 'right', mapLabel: 'Knight SMARS 2012（骑士资本）', mapId: 'CASE.KNIGHT.SMARS' },
+  { id: 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', x: 1025, y: 935, labelSide: 'left', mapLabel: 'Human Oversight（人工监督）', mapId: 'FRONTIER.AI.OVERSIGHT' },
+  { id: 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS', x: 70, y: 925, labelSide: 'right', mapLabel: 'Oversight Economics（监督经济学）', mapId: 'BUS.AI.OVERSIGHT.ECON' },
+  { id: 'CASE.UBER.ATG.TEMPE.AUTOMATED_DRIVING.FATAL_CRASH.2018_2019', x: 1135, y: 955, labelSide: 'right', mapLabel: 'Uber ATG Tempe 2018（自动驾驶事故）', mapId: 'CASE.UBER.ATG.TEMPE' },
   { id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER', x: 1000, y: 535, labelSide: 'left', mapLabel: 'Silicon & Wafer（硅与晶圆）', mapId: 'SYSTEM.SEMICONDUCTOR.WAFER' },
   { id: 'BUS.SEMICONDUCTOR.WAFER_SUPPLY_ECONOMICS', x: 250, y: 650, labelSide: 'right', mapLabel: 'Wafer Economics（晶圆经济学）', mapId: 'BUS.SEMICONDUCTOR.WAFER_ECON' },
   { id: 'SYSTEM.SEMICONDUCTOR.CHIP_FABRICATION_FOUNDATION', x: 955, y: 485, labelSide: 'left', mapLabel: 'Fabrication（芯片制造）', mapId: 'SYSTEM.SEMICONDUCTOR.FABRICATION' },
@@ -178,7 +181,7 @@ const makeIslandPolygon = (point: DomainPoint, scale = 1) =>
     .join(' ')
 
 function App() {
-  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION')
+  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION')
   const [selectedDomainId, setSelectedDomainId] = useState('FRONTIER')
 
   const selectedNode = useMemo(
@@ -231,7 +234,7 @@ function App() {
           </div>
           <ol className="route-list">
             {monthlyTrack.map((item, index) => (
-              <li className={index === 3 ? 'current' : ''} key={item}>
+              <li className={index === 4 ? 'current' : ''} key={item}>
                 <span>{index + 1}</span>
                 {item}
               </li>
@@ -258,7 +261,7 @@ function App() {
           </div>
         </div>
 
-        <svg className="atlas-map" viewBox="0 0 1200 890" role="img" aria-label="Personal knowledge atlas">
+        <svg className="atlas-map" viewBox="0 0 1200 1020" role="img" aria-label="Personal knowledge atlas">
           <defs>
             <filter id="soft-glow" x="-40%" y="-40%" width="180%" height="180%">
               <feGaussianBlur stdDeviation="5" result="blur" />

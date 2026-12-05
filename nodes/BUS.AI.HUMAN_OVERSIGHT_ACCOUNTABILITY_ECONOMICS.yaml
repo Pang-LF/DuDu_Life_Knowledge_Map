@@ -1,0 +1,44 @@
+id: "BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS"
+name_en: "AI Human Oversight and Accountability Economics"
+name_zh: "AI 人工监督与问责经济学"
+domain: "BUSINESS"
+module: "Industry Atlas — Artificial Intelligence"
+importance: "Applied"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "Human-oversight economics assigns the staffing, training, interface, evidence, queue, escalation, independent-review, appeal, repair and residual-loss costs of consequential AI decisions to the actors that design, deploy, operate, benefit from and are affected by the workflow."
+why: "Human review can reduce expected loss only when risky cases reach a capable reviewer before action and that reviewer can change the outcome; reviewing everything can cost more than the harm it avoids, while weak triage, overloaded queues or powerless reviewers create the appearance of governance without its protection."
+mechanism: "Fix the accepted-task and harm boundary; segment decisions by consequence, reversibility and uncertainty; estimate how many harmful cases each review path can reach in time; price reviewer labor, training, independent escalation, tooling, delay, false intervention, appeal and repair; assign approval and stop authority to the actor able to control the risk; compare avoided loss and option value with recurring control cost; retain the deploying organization’s accountability for system-level choices even when vendors or contractors perform partial reviews."
+example: "In a transparent teaching model, 100,000 daily decisions contain 200 harmful outcomes worth 100 loss units each. Reviewing all decisions at 0.30 unit each costs 30,000 and catches 160 harms worth 16,000, so it fails this narrow test. If a risk gate sends 10,000 decisions containing 150 harms to the same 80%-effective review, cost falls to 3,000 and avoided loss becomes 12,000, leaving 9,000 modeled net benefit; the result reverses when triage misses the harmful cases or review cannot intervene in time."
+my_take: "The right denominator is not reviewer headcount or review rate but consequential decisions whose outcome a reviewer can actually change; accountability remains with the actor that chooses the task, automation boundary, evidence, authority and repair promise."
+
+prerequisites:
+  - "FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+connections:
+  - "FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION"
+  - "FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION"
+  - "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+  - "BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "META.PROBABILITY.EXPECTED_VALUE"
+  - "META.SYSTEMS.DELAY"
+  - "CASE.UBER.ATG.TEMPE.AUTOMATED_DRIVING.FATAL_CRASH.2018_2019"
+questions:
+  - "Who pays for evidence, reviewer capacity, independent escalation, appeal and repair, which harmful decisions can review reach before action, and who retains accountability and residual loss when vendors or contractors perform only part of the oversight?"
+cases:
+  - "Uber ATG developmental automated-driving fatal crash, Tempe, 2018"
+
+first_seen: "2026-12-05"
+last_reviewed: "2026-12-05"
+next_review: "2026-12-12"
+sources:
+  - "https://www.ntsb.gov/investigations/accidentreports/reports/har1903.pdf"
+  - "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+  - "https://airc.nist.gov/airmf-resources/playbook/govern/"
+notes: "Industry-application L1 candidate pending a Teach-back that fixes a consequential-decision denominator, estimates review coverage and intervention effectiveness under explicit assumptions, prices delay, false intervention, escalation, appeal and repair, and assigns control and residual responsibility across model provider, application builder, deployer, operator, domain owner and affected user."

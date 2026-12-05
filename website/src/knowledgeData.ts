@@ -1252,7 +1252,7 @@ export const nodes: GraphNode[] = [
     domain: 'FRONTIER',
     mastery: 'L1 candidate',
     summary: 'A production change earns wider exposure only when one identifiable model, prompt, retrieval, data, rule, tool, application and dependency change set passes a comparable baseline, limited real exposure, predeclared stop gates and a tested rollback or fallback path.',
-    connections: ['FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS', 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012'],
+    connections: ['FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION', 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS', 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012'],
   },
   {
     id: 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS',
@@ -1260,7 +1260,31 @@ export const nodes: GraphNode[] = [
     domain: 'BUSINESS',
     mastery: 'L1 candidate',
     summary: 'Release economics prices version manifests, duplicate capacity, evaluation, staged exposure, rollback compatibility, on-call response, user repair and residual loss as the recurring cost of preserving an option to stop before full-population harm.',
-    connections: ['FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.DELAY', 'CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012'],
+    connections: ['FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS', 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.APPLICATION_VALUE_CHAIN_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.PROBABILITY.EXPECTED_VALUE', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.DELAY', 'CASE.KNIGHT_CAPITAL.SMARS.DEPLOYMENT_FAILURE.2012'],
+  },
+  {
+    id: 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION',
+    label: 'AI Human Oversight & Decision Rights（AI 人工监督与决定权）',
+    domain: 'FRONTIER',
+    mastery: 'L1 candidate',
+    summary: 'Effective oversight assigns approval, pause, override, escalation, appeal, repair and residual-risk acceptance to named roles that receive timely interpretable evidence and have realistic workload, competence, independent authority and tested actions that change the external outcome.',
+    connections: ['FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.AGENT_FOUNDATION_STATE_ACTION_OBSERVATION_STOP', 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'META.SYSTEMS.DELAY', 'META.SYSTEMS.INTERDEPENDENCE', 'META.PROBABILITY.EXPECTED_VALUE', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.UBER.ATG.TEMPE.AUTOMATED_DRIVING.FATAL_CRASH.2018_2019'],
+  },
+  {
+    id: 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS',
+    label: 'AI Oversight & Accountability Economics（AI 监督与问责经济学）',
+    domain: 'BUSINESS',
+    mastery: 'L1 candidate',
+    summary: 'Oversight economics prices reviewer capacity, training, evidence interfaces, queues, independent escalation, false intervention, appeal, repair and residual loss against consequential decisions whose external outcome a person can actually change.',
+    connections: ['FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.PROBABILITY.EXPECTED_VALUE', 'META.SYSTEMS.DELAY', 'CASE.UBER.ATG.TEMPE.AUTOMATED_DRIVING.FATAL_CRASH.2018_2019'],
+  },
+  {
+    id: 'CASE.UBER.ATG.TEMPE.AUTOMATED_DRIVING.FATAL_CRASH.2018_2019',
+    label: 'Uber ATG Tempe Crash 2018（Uber ATG Tempe 事故）',
+    domain: 'FRONTIER',
+    mastery: 'Case studied',
+    summary: 'A developmental ADS detected an object 5.6 seconds before impact but recognized an emergency only 1.2 seconds before impact and suppressed braking for one second; NTSB separated operator distraction as probable cause from organizational, pedestrian and state contributing factors.',
+    connections: ['FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'META.SYSTEMS.DELAY', 'META.SYSTEMS.INTERDEPENDENCE'],
   },
   {
     id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER',
@@ -1945,12 +1969,12 @@ export const nodes: GraphNode[] = [
 ]
 
 export const todayBrief = {
-  date: '2026-12-04',
-  title: 'AI Change Management & Safe Release（AI 变更管理与安全发布）',
-  question: '八台服务器只错一台，为什么会产生约 4.6 亿美元损失；AI 变更怎样在扩大前获得资格？',
-  reading: '45-60 min：跟随 Knight Capital 部署事故，从完整 Change Set 重建 Baseline、Shadow、Canary、Staged Rollout、Stop Gates 与 Rollback。',
-  discussion: '20-30 min：为一项跨模型、Prompt、检索和工具的真实 AI 变更设计发布契约，并判断较小故障半径何时值得付费。',
-  next: '2026-12-05：AI Human Oversight & Decision Rights — 谁能批准、暂停、Override、申诉与接受剩余风险。',
+  date: '2026-12-05',
+  title: 'AI Human Oversight & Decision Rights（AI 人工监督与决定权）',
+  question: '车里明明坐着安全员，为什么系统仍没有被及时停下；人的存在何时才成为有效控制？',
+  reading: '45-60 min：跟随 Uber ATG Tempe 事故，从 Evidence、Time、Capability、Authority 与 Actionability 重建人工监督。',
+  discussion: '20-30 min：为一项高后果 AI 决定写 Control Contract，并计算风险分流后的人工复核经济学。',
+  next: '2026-12-06：AI Accountability, Appeal & User Repair — 错误已经改变权利、金钱或访问后，谁必须解释、逆转、修复并付款。',
 }
 
 export const monthlyTrack = [

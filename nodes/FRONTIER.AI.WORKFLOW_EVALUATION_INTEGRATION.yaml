@@ -19,6 +19,7 @@ prerequisites:
   - "META.SOURCE_EVALUATION.FOUNDATION"
 connections:
   - "FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION"
+  - "FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION"
   - "FRONTIER.AI.QUALIFIED_TRAINING_DATA_FOUNDATION"
   - "FRONTIER.AI.TRAINING_FOUNDATION_PARAMETER_UPDATE"
   - "FRONTIER.AI.FOUNDATION_MODEL_PRETRAINING_TRANSFER_ADAPTATION"
@@ -41,11 +42,11 @@ cases:
   - "Moffatt v. Air Canada chatbot bereavement-fare dispute, 2022–2024"
 
 first_seen: "2026-12-01"
-last_reviewed: "2026-12-04"
+last_reviewed: "2026-12-05"
 next_review: "2026-12-11"
 sources:
   - "https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html"
   - "https://storage.googleapis.com/gweb-research2023-media/pubtools/4156.pdf"
   - "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
   - "https://airc.nist.gov/airmf-resources/playbook/measure/"
-notes: "L1 candidate pending a Teach-back that defines an acceptance contract for an unfamiliar workflow, separates end-to-end acceptance from component diagnosis, identifies representative and high-risk slices, specifies trace evidence, release and production feedback, and connects failure signals to escalation or rollback. Reviewed on 2026-12-02 through incident declaration and recovery, and on 2026-12-03 by deriving production signals from the acceptance boundary; no automatic mastery upgrade."
+notes: "L1 candidate pending a Teach-back that defines an acceptance contract for an unfamiliar workflow, separates end-to-end acceptance from component diagnosis, identifies representative and high-risk slices, specifies trace evidence, release and production feedback, and connects failure signals to escalation or rollback. Reviewed on 2026-12-02 through incident declaration and recovery, on 2026-12-03 by deriving production signals from the acceptance boundary, and on 2026-12-05 by assigning override, escalation and appeal rights to acceptance failures; no automatic mastery upgrade."

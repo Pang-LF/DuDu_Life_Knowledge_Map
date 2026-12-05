@@ -6,6 +6,22 @@ This apprenticeship follows how data, training, foundation models, inference, ap
 
 ## Progress
 
+### 2026-12-05 — Human Presence Is Not Effective Oversight
+
+- Continuity: continued directly from the completed 2026-12-04 Safe Release lesson; the latest seven actual logs are 11/28 through 12/04, with no new gap and the historical 2026-11-20 gap retained.
+- Question: who pays for timely evidence, capable reviewer capacity, independent stop and escalation authority, appeal and repair, and who retains residual responsibility when vendors or contractors perform only part of the oversight?
+- Core object: `FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION` defines oversight as an executable allocation of approval, pause, override, escalation, appeal, repair and residual-risk acceptance rights.
+- Control test: human presence becomes control only when Evidence, Time, Capability, Authority and Actionability remain jointly credible under peak workload and conflicting incentives.
+- Case: Uber ATG's developmental ADS detected Elaine Herzberg 5.6 seconds before impact but never correctly classified or predicted her path; it recognized an emergency only 1.2 seconds before impact and then suppressed braking for 1 second without alerting the operator at suppression onset.
+- Human boundary: the operator looked down for about the final 5 seconds and began steering 0.02 second before impact; NTSB identified cell-phone distraction and failure to monitor as the probable cause.
+- Organizational boundary: NTSB identified inadequate ATG risk assessment, ineffective operator oversight, insufficient automation-complacency countermeasures and inadequate safety culture as contributing factors, alongside pedestrian behavior and insufficient Arizona oversight.
+- Comparison: postcrash ATG restored two operators, real-time attentiveness monitoring and additional collision-avoidance redundancy, eliminated action suppression and began a formal safety-management system; simultaneous changes do not identify each control's separate causal effect.
+- Economic object: reviewer labor, domain training, evidence interfaces, risk triage, queue delay, independent escalation, false intervention, appeal, external-state repair and residual loss are the cost boundary; review rate is not the value denominator.
+- Transparent economics: 100,000 decisions with 200 harms worth 100 units each create 20,000 modeled loss; full review costs 30,000 and avoids 16,000, while a 10% queue containing 150 harms costs 3,000 and avoids 12,000. All figures are teaching assumptions, and triage creates its own selection blind spots.
+- Power: model providers, application builders, deployers, domain owners and human operations each control partial objects; the deploying firm retains system-level accountability for the task, automation boundary, customer promise and repair path.
+- Status: `FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION` and `BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS` at L1 candidate; prior AI and Thinking Toolkit nodes are review / transfer only.
+- Next: AI Accountability, Appeal & User Repair Foundation — determine who must explain, reverse, repair and pay after an automated decision changes a person's rights, money or access.
+
 ### 2026-12-04 — A Change Earns Wider Exposure; It Does Not Inherit It
 
 - Continuity: continued directly from the completed 2026-12-03 Observability lesson; the latest seven actual logs are 11/27 through 12/03, with no new gap and the historical 2026-11-20 gap retained.

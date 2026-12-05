@@ -1,6 +1,6 @@
 # CURRENT_STATE.md
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 ## Current Phase（当前阶段）
 
@@ -85,7 +85,7 @@ Last updated: 2026-12-04
 
 ## Next Immediate Focus（下一步）
 
-2026-12-05：进入 AI Human Oversight & Decision Rights Foundation（AI 人工监督与决定权基础），从不完整证据与冲突激励下谁能批准、暂停、Override、接受申诉和承担剩余风险开始；先定义 Decision Rights、Escalation、Override、Appeal 与 Accountability，不把 Drift、Multi-agent 或长期自主性提前作为平行主课。
+2026-12-06：进入 AI Accountability, Appeal & User Repair Foundation（AI 问责、申诉与用户修复基础），从自动决定已经改变人的权利、金钱或访问以后，谁必须解释、重新评价、纠正数据、恢复权益、补偿损害并支付修复成本开始；先区分 Explanation、Appeal、Reversal、Repair 与 Liability，不把 Drift、Multi-agent 或长期自主性提前作为平行主课。
 
 ## Operating Model（运行模型）
 
@@ -96,6 +96,8 @@ Last updated: 2026-12-04
 Gmail test passed（Gmail 测试通过）：2026-09-08，发送到 `me` 可进入用户 Gmail 收件箱。
 
 ## Latest Daily Brief（最新每日简报）
+
+2026-12-05：从 12 月 4 日 AI Change Management & Safe Release 的真实进度直接进入 AI Human Oversight & Decision Rights Foundation；最近 7 个实际日志为 11 月 28–12 月 4 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程把 Effective Human Oversight 定义为可执行的决定权配置：明确角色必须及时获得可解释证据，拥有足够响应时间、领域与系统能力、峰值工作量余量、独立权限和经过测试的动作路径，才能批准、暂停、Override、Escalate、受理 Appeal、Repair 或接受 Residual Risk；人的存在、签名或按钮本身不是控制证据。主课跟随 Uber ATG 2018 Tempe 自动驾驶致死事故：开发中 ADS 在撞击前 5.6 秒检测目标却不断在 Vehicle、Other 与 Bicycle 间改变分类，没有保留连续位置历史或预测非路口横穿；1.2 秒前才认定紧急情况，随后执行一秒且起始无警报的 Action Suppression，操作员约最后 5 秒低头，0.02 秒前才开始转向，车辆以 39 mph 撞击。NTSB 把操作员手机分心与未监视列为 probable cause，同时把 ATG 不充分风险评估、无效操作员监督、自动化松懈对策不足与安全文化，以及行人行为和 Arizona 监督不足列为 contributing factors。事故后两名操作员、实时注意力监控、恢复碰撞避免冗余、取消制动抑制和 Safety Management System 同时变化，只能说明被认为重要的缺口，不能识别各控制独立效果。透明行业模型用 100,000 项决定、200 项伤害、每项 100 损失单位、每项复核 0.30 和 80% 识别率说明全量复核成本 30,000 而只避免 16,000；若 10% 风险队列包含 150 项伤害，则 3,000 成本避免 12,000，窄口径净收益 9,000；所有数字是假设，分流遗漏、尾部风险、法律义务和不可货币化伤害会改变结论。`FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION` 与 `BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS` 为 L1 candidate；Safe Release、Observability、Incident Response、Workflow Evaluation、Agent、Interdependence、Delay、Expected Value 与 Source Evaluation 只记录 review / transfer。下一课进入 AI Accountability, Appeal & User Repair Foundation。
 
 2026-12-04：从 12 月 3 日 AI Observability & Production Detection 的真实进度直接进入 AI Change Management & Safe Release Foundation；最近 7 个实际日志为 11 月 27–12 月 3 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程把 Safe Release 定义为受控生产实验：完整 Change Set 先用不可变 Manifest 固定 Model、Prompt、Retrieval Corpus / Index、Embedding、Data / Feature Schema、Policy、Tool、Application、Configuration 与关键 Dependency，再从可比较 Baseline 获得有限真实 Exposure；只有通过预先声明的 Promotion / Stop Gates 才能扩大，并保留经过测试的 Rollback、Fallback 或 Kill Switch。Shadow 看真实输入但不产生预期副作用，Canary 承担有限真实责任，Staged Rollout 每一阶段重新获得资格；Rollback 只能停止未来候选行为，不能撤销已完成交易、已发通知或外部写入。主课跟随 Knight Capital 2012 事故：八台 SMARS 服务器中一台漏装新 Retail Liquidity Program 代码，同一 Flag 在七台上触发新逻辑、在一台上激活 2003 年停用且未随 2005 状态迁移重测的 Power Peg；开盘前 97 封邮件未成为告警，212 个母订单进入缺陷路径。约 45 分钟内产生约 400 万次成交、超过 3.97 亿股和 154 只股票；约 35 亿美元多头与 31.5 亿美元空头是 Gross Position，不是损失，SEC 口径损失约 4.6 亿美元，后期年报的 4.681 亿美元含相关法律和专业费用。卸载七台正确服务器上的新代码反而暴露旧路径，说明旧 Binary 不等于已知安全状态。透明行业模型用 100,000 项决定、2% 有害率和每项 20 损失单位得到全量 40,000 损失；5% Canary 在 5,000 项后停止产生 2,000 损失，减去 3,000 控制成本后净避免 35,000；数字完全是假设，低基线率或不可检测尾部风险会翻转结论。`FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION` 与 `BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS` 为 L1 candidate；Workflow Evaluation、Observability、Incident Response、Application、Selection Bias、Expected Value、Feedback Loop、Delay 与 Source Evaluation 只记录 review / transfer。下一课进入 AI Human Oversight & Decision Rights Foundation。
 

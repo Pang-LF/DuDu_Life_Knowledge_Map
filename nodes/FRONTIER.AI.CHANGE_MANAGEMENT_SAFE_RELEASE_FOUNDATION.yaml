@@ -22,6 +22,7 @@ connections:
   - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
   - "FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION"
   - "FRONTIER.AI.APPLICATION_ARCHITECTURE_FOUNDATION"
+  - "FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION"
   - "BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS"
   - "BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS"
   - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
@@ -38,7 +39,7 @@ cases:
   - "Knight Capital SMARS deployment failure, 2012"
 
 first_seen: "2026-12-04"
-last_reviewed: "2026-12-04"
+last_reviewed: "2026-12-05"
 next_review: "2026-12-11"
 sources:
   - "https://www.sec.gov/litigation/admin/2013/34-70694.pdf"
@@ -46,4 +47,4 @@ sources:
   - "https://sre.google/workbook/canarying-releases/"
   - "https://sre.google/sre-book/reliable-product-launches/"
   - "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
-notes: "L1 candidate pending a Teach-back that defines a complete AI change set, distinguishes shadow from canary and staged rollout, fixes version-aware denominators and stop gates, explains how selection and time confound comparisons, identifies state or side effects that rollback cannot undo, and designs an evidence-backed release for an unfamiliar workflow without treating gradual exposure as automatically safe."
+notes: "L1 candidate pending a Teach-back that defines a complete AI change set, distinguishes shadow from canary and staged rollout, fixes version-aware denominators and stop gates, explains how selection and time confound comparisons, identifies state or side effects that rollback cannot undo, and designs an evidence-backed release for an unfamiliar workflow without treating gradual exposure as automatically safe. Reviewed on 2026-12-05 by assigning promotion, pause, override and residual-risk acceptance to executable human decision rights; no automatic mastery upgrade."

@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## 2026-12-05
+
+- Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a245e76d0123364`, with `UNREAD`, `SENT` and `INBOX` labels confirmed.
+- 从 2026-12-04 Safe Release 的真实进度进入 AI Human Oversight & Decision Rights Foundation；最近 7 个实际日志为 11 月 28–12 月 4 日，没有新断点，保留 11 月 20 日历史空缺
+- 新增 `FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION`，把监督定义为由 Evidence、Time、Capability、Authority 与 Actionability 共同支撑的批准、暂停、Override、Escalation、Appeal、Repair 与剩余风险接受权
+- 区分 Human Presence、Human-in-the-loop、Human-on-the-loop 与有效控制，不把人员数量、签名或复核率当作监督效果
+- 新增 `CASE.UBER.ATG.TEMPE.AUTOMATED_DRIVING.FATAL_CRASH.2018_2019`，按七段叙事记录 5.6 秒检测、1.2 秒紧急识别、一秒 Action Suppression、0.02 秒前转向和 39 mph 撞击
+- 保留 NTSB 因果层次：操作员手机分心和未监视为 probable cause；ATG 风险评估、操作员监督、自动化松懈对策与安全文化，以及行人与 Arizona 监督因素为 contributing factors
+- 对照 ATG 事故后两人配置、实时注意力监控、碰撞避免冗余、取消动作抑制和安全管理系统，同时明确多项同时变化不能识别各自独立效果
+- 新增 `BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS`，追踪复核劳动、领域训练、证据界面、队列、升级、误拦、申诉、修复的钱、权力和剩余责任
+- 用 100,000 项决定、200 项伤害、每项 100 损失单位、0.30 复核成本和 80% 识别率比较全量复核与风险分流；所有数字均为假设并保留分流选择盲区
+- 更新既有 AI 节点、Artificial Intelligence Industry Apprenticeship、Question Bank、CURRENT_STATE 与网站数据；旧节点只记录 review / transfer
+- 下一课锁定 AI Accountability, Appeal & User Repair Foundation
+
 ## 2026-12-04
 
 - Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a240c458a0f7e6f`, with `UNREAD`, `SENT` and `INBOX` labels confirmed.
