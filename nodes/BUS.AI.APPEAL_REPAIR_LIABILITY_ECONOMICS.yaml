@@ -1,0 +1,45 @@
+id: "BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS"
+name_en: "AI Appeal, Repair and Liability Economics"
+name_zh: "AI 申诉、修复与责任经济学"
+domain: "BUSINESS"
+module: "Industry Atlas — Artificial Intelligence"
+importance: "Applied"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "Appeal-and-repair economics assigns the cost and authority for preserving decision evidence, notifying affected people, pausing enforcement, independent review, reversal, downstream correction, refunds, compensation, cohort remediation and recurrence prevention across model providers, application builders, deployers, operators, insurers and affected users."
+why: "A cheap automated decision can create expensive downstream states, while friction prevents many harmed users from appealing; optimizing cost per appeal or appeal closure time can therefore reward an organization for externalizing error and missing the affected population."
+mechanism: "Define the consequential-decision and harm denominator; estimate error prevalence and appeal access rather than counting only submitted cases; measure upheld and reversed decisions by cohort; map every downstream correction and consequential-loss channel; price review labor, evidence retrieval, suspension, restoration, notification, refund, compensation and legal administration; use repeated reversals or shared root causes to trigger proactive cohort repair; provision reserves and contract support without allowing indemnities to erase the deployer's control obligations; evaluate fully repaired harmed decisions and time-to-restoration rather than appeal volume alone."
+example: "In a transparent teaching model, 100,000 decisions contain 1,000 errors. If only 20% of harmed users appeal and 80% of those appeals reverse the decision, an apparently strong 80% reversal rate repairs only 160 of the 1,000 errors, or 16%. At 10 units per appeal and 100 units of unresolved consequential harm, the path costs 86,000 units; raising accessible appeal to 70% reduces modeled total cost to 51,000 even though review spending rises."
+my_take: "The economic denominator should be harmed decisions fully repaired, including people who never managed to appeal; an appeal center is not a cost center to minimize but one detection and repair path whose signals should trigger population-level remediation."
+
+prerequisites:
+  - "FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION"
+  - "FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION"
+  - "BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS"
+connections:
+  - "FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION"
+  - "FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION"
+  - "FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION"
+  - "FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION"
+  - "BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "META.CAUSAL.SELECTION_BIAS"
+  - "META.SYSTEMS.INTERDEPENDENCE"
+  - "META.SYSTEMS.DELAY"
+  - "CASE.AUSTRALIA.ROBODEBT.INCOME_COMPLIANCE.2015_2026"
+questions:
+  - "Who pays for accessible appeal, independent review, downstream correction, refund, compensation and cohort remediation, and which denominator prevents unappealed harm from disappearing from the economics?"
+cases:
+  - "Australia Robodebt income compliance scheme, 2015–2026"
+
+first_seen: "2026-12-06"
+last_reviewed: "2026-12-06"
+next_review: "2026-12-13"
+sources:
+  - "https://robodebt.royalcommission.gov.au/publications/report"
+  - "https://www.servicesaustralia.gov.au/sites/default/files/2025-10/annual-report-2024-25.pdf"
+  - "https://www.servicesaustralia.gov.au/new-robodebt-class-action-settlement?context=60271"
+notes: "Industry-application L1 candidate pending a Teach-back that uses the harmed-decision denominator, models appeal access and reversal separately, inventories downstream repair and consequential harm, prices individual and cohort remediation, and assigns reserves, contracts, payment and final accountability across providers and deployers without treating low appeal volume as low harm."

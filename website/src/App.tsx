@@ -106,6 +106,9 @@ const nodePoints: NodePoint[] = [
   { id: 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', x: 1025, y: 935, labelSide: 'left', mapLabel: 'Human Oversight（人工监督）', mapId: 'FRONTIER.AI.OVERSIGHT' },
   { id: 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS', x: 70, y: 925, labelSide: 'right', mapLabel: 'Oversight Economics（监督经济学）', mapId: 'BUS.AI.OVERSIGHT.ECON' },
   { id: 'CASE.UBER.ATG.TEMPE.AUTOMATED_DRIVING.FATAL_CRASH.2018_2019', x: 1135, y: 955, labelSide: 'right', mapLabel: 'Uber ATG Tempe 2018（自动驾驶事故）', mapId: 'CASE.UBER.ATG.TEMPE' },
+  { id: 'FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION', x: 1070, y: 995, labelSide: 'left', mapLabel: 'Appeal & User Repair（申诉与用户修复）', mapId: 'FRONTIER.AI.REPAIR' },
+  { id: 'BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS', x: 45, y: 970, labelSide: 'right', mapLabel: 'Repair Economics（修复经济学）', mapId: 'BUS.AI.REPAIR.ECON' },
+  { id: 'CASE.AUSTRALIA.ROBODEBT.INCOME_COMPLIANCE.2015_2026', x: 1130, y: 1030, labelSide: 'right', mapLabel: 'Australia Robodebt（机器人债务）', mapId: 'CASE.AU.ROBODEBT' },
   { id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER', x: 1000, y: 535, labelSide: 'left', mapLabel: 'Silicon & Wafer（硅与晶圆）', mapId: 'SYSTEM.SEMICONDUCTOR.WAFER' },
   { id: 'BUS.SEMICONDUCTOR.WAFER_SUPPLY_ECONOMICS', x: 250, y: 650, labelSide: 'right', mapLabel: 'Wafer Economics（晶圆经济学）', mapId: 'BUS.SEMICONDUCTOR.WAFER_ECON' },
   { id: 'SYSTEM.SEMICONDUCTOR.CHIP_FABRICATION_FOUNDATION', x: 955, y: 485, labelSide: 'left', mapLabel: 'Fabrication（芯片制造）', mapId: 'SYSTEM.SEMICONDUCTOR.FABRICATION' },
@@ -181,7 +184,7 @@ const makeIslandPolygon = (point: DomainPoint, scale = 1) =>
     .join(' ')
 
 function App() {
-  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION')
+  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION')
   const [selectedDomainId, setSelectedDomainId] = useState('FRONTIER')
 
   const selectedNode = useMemo(
@@ -261,7 +264,7 @@ function App() {
           </div>
         </div>
 
-        <svg className="atlas-map" viewBox="0 0 1200 1020" role="img" aria-label="Personal knowledge atlas">
+        <svg className="atlas-map" viewBox="0 0 1200 1100" role="img" aria-label="Personal knowledge atlas">
           <defs>
             <filter id="soft-glow" x="-40%" y="-40%" width="180%" height="180%">
               <feGaussianBlur stdDeviation="5" result="blur" />

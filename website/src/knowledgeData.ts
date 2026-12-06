@@ -1279,12 +1279,36 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.PROBABILITY.EXPECTED_VALUE', 'META.SYSTEMS.DELAY', 'CASE.UBER.ATG.TEMPE.AUTOMATED_DRIVING.FATAL_CRASH.2018_2019'],
   },
   {
+    id: 'FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION',
+    label: 'AI Accountability, Appeal & User Repair（AI 问责、申诉与用户修复）',
+    domain: 'FRONTIER',
+    mastery: 'L1 candidate',
+    summary: 'Accountability is a closed repair loop: preserve and explain the decision, make it contestable, suspend continued harm when appropriate, independently reassess and reverse error, correct every propagated state, compensate consequential harm, and assign a named owner to pay, learn and change the system.',
+    connections: ['FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS', 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'META.SYSTEMS.INTERDEPENDENCE', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY', 'META.CAUSAL.SELECTION_BIAS', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.AUSTRALIA.ROBODEBT.INCOME_COMPLIANCE.2015_2026'],
+  },
+  {
+    id: 'BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS',
+    label: 'AI Appeal, Repair & Liability Economics（AI 申诉、修复与责任经济学）',
+    domain: 'BUSINESS',
+    mastery: 'L1 candidate',
+    summary: 'Appeal-and-repair economics prices evidence preservation, notification, suspension, independent review, reversal, downstream correction, refunds, compensation, cohort remediation and recurrence prevention against all harmed decisions, including people who never complete an appeal.',
+    connections: ['FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION', 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.INTERDEPENDENCE', 'META.SYSTEMS.DELAY', 'CASE.AUSTRALIA.ROBODEBT.INCOME_COMPLIANCE.2015_2026'],
+  },
+  {
     id: 'CASE.UBER.ATG.TEMPE.AUTOMATED_DRIVING.FATAL_CRASH.2018_2019',
     label: 'Uber ATG Tempe Crash 2018（Uber ATG Tempe 事故）',
     domain: 'FRONTIER',
     mastery: 'Case studied',
     summary: 'A developmental ADS detected an object 5.6 seconds before impact but recognized an emergency only 1.2 seconds before impact and suppressed braking for one second; NTSB separated operator distraction as probable cause from organizational, pedestrian and state contributing factors.',
     connections: ['FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'META.SYSTEMS.DELAY', 'META.SYSTEMS.INTERDEPENDENCE'],
+  },
+  {
+    id: 'CASE.AUSTRALIA.ROBODEBT.INCOME_COMPLIANCE.2015_2026',
+    label: 'Australia Robodebt 2015–26（澳大利亚机器人债务）',
+    domain: 'FRONTIER',
+    mastery: 'Case studied',
+    summary: 'Averaged annual tax income was used to infer period-specific welfare debts. Ending the method in 2019 did not repair prior effects: debts were zeroed, over AUD 750.4 million was refunded by mid-2025, and separate settlements addressed additional harm while institutional reforms followed.',
+    connections: ['FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION', 'BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS', 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'META.SYSTEMS.INTERDEPENDENCE', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY', 'META.CAUSAL.SELECTION_BIAS', 'META.SOURCE_EVALUATION.FOUNDATION'],
   },
   {
     id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER',
@@ -1969,12 +1993,12 @@ export const nodes: GraphNode[] = [
 ]
 
 export const todayBrief = {
-  date: '2026-12-05',
-  title: 'AI Human Oversight & Decision Rights（AI 人工监督与决定权）',
-  question: '车里明明坐着安全员，为什么系统仍没有被及时停下；人的存在何时才成为有效控制？',
-  reading: '45-60 min：跟随 Uber ATG Tempe 事故，从 Evidence、Time、Capability、Authority 与 Actionability 重建人工监督。',
-  discussion: '20-30 min：为一项高后果 AI 决定写 Control Contract，并计算风险分流后的人工复核经济学。',
-  next: '2026-12-06：AI Accountability, Appeal & User Repair — 错误已经改变权利、金钱或访问后，谁必须解释、逆转、修复并付款。',
+  date: '2026-12-06',
+  title: 'AI Accountability, Appeal & User Repair（AI 问责、申诉与用户修复）',
+  question: '停止一个错误自动决定以后，为什么还必须逆转、退款、修复下游状态、补偿伤害并改变系统？',
+  reading: '45-60 min：跟随澳大利亚 Robodebt，从一个年度收入平均数走到完整问责与修复闭环。',
+  discussion: '20-30 min：为错误账户冻结设计 Repair Ledger，并计算申诉到达率、逆转率与完整修复覆盖率。',
+  next: '2026-12-07：AI Production Governance Integration — 把评价、发现、响应、发布、决定权与用户修复接成一套运行模型。',
 }
 
 export const monthlyTrack = [

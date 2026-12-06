@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## 2026-12-06
+
+- Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a24b087e9bbc043`, with `UNREAD`, `SENT` and `INBOX` labels confirmed.
+- 从 2026-12-05 Human Oversight 的真实进度进入 AI Accountability, Appeal & User Repair Foundation；最近 7 个实际日志为 11 月 29 日至 12 月 5 日，没有新断点，保留 11 月 20 日历史空缺
+- 新增 `FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION`，把问责定义为 Preserve、Explain、Contest、Suspend、Reassess、Reverse、Repair、Compensate 与 Learn 的闭合回路
+- 严格区分 Explanation、Appeal、Suspension、Reversal、Refund、Repair、Compensation、Liability 与 Accountability，不把停止未来错误误写成历史伤害已修复
+- 新增 `CASE.AUSTRALIA.ROBODEBT.INCOME_COMPLIANCE.2015_2026`，按七段叙事记录年度收入平均化如何从筛查信号升级成期间债务，以及停止、归零、退款、和解、赔偿与制度改革的不同阶段
+- 保留数字边界：超过 400,000 笔债务是债务数量；7.504 亿澳元为截至 2025 年中的退款；约 1.12 亿澳元与额外 4.75 亿澳元为不同阶段的和解或赔偿，不能共享人口或救济口径
+- 记录 431 项第一层级 Tribunal 决定作为系统学习断点证据，不把它当作全部错误债务或全部受害人数
+- 新增 `BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS`，追踪证据保存、通知、暂停、独立复核、下游纠正、退款、补偿、群体修复与准备金的钱、权力和剩余责任
+- 用 100,000 项决定、1,000 项错误、20% / 70% 申诉到达率、80% 逆转率、10 复核成本和 100 未修复损失的透明模型说明高逆转率仍可隐藏低修复覆盖；所有数字均为假设
+- 更新既有监督节点、Artificial Intelligence Industry Apprenticeship、Question Bank、CURRENT_STATE 与网站数据；旧节点只记录 review / transfer
+- 下一课锁定 AI Production Governance Integration
+
 ## 2026-12-05
 
 - Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a245e76d0123364`, with `UNREAD`, `SENT` and `INBOX` labels confirmed.

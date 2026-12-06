@@ -1,6 +1,6 @@
 # CURRENT_STATE.md
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 ## Current Phase（当前阶段）
 
@@ -85,7 +85,7 @@ Last updated: 2026-12-05
 
 ## Next Immediate Focus（下一步）
 
-2026-12-06：进入 AI Accountability, Appeal & User Repair Foundation（AI 问责、申诉与用户修复基础），从自动决定已经改变人的权利、金钱或访问以后，谁必须解释、重新评价、纠正数据、恢复权益、补偿损害并支付修复成本开始；先区分 Explanation、Appeal、Reversal、Repair 与 Liability，不把 Drift、Multi-agent 或长期自主性提前作为平行主课。
+2026-12-07：进入 AI Production Governance Integration（AI 生产治理整合），把 Workflow Evaluation、Observability、Incident Response、Safe Release、Human Oversight、Accountability 与 User Repair 接成一套运行模型；从一项 Accepted Production Task 的证据、控制、决定权、恢复与修复责任怎样贯通开始，不把 Drift、Multi-agent 或长期自主性提前作为平行主课。
 
 ## Operating Model（运行模型）
 
@@ -96,6 +96,8 @@ Last updated: 2026-12-05
 Gmail test passed（Gmail 测试通过）：2026-09-08，发送到 `me` 可进入用户 Gmail 收件箱。
 
 ## Latest Daily Brief（最新每日简报）
+
+2026-12-06：从 12 月 5 日 Human Oversight & Decision Rights 的真实进度直接进入 AI Accountability, Appeal & User Repair Foundation；最近 7 个实际日志为 11 月 29 日至 12 月 5 日，没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程把 Accountability 定义为闭合修复回路：保存原始决定包，让受影响者理解并可访问地挑战决定，在继续执行会扩大伤害时提供临时暂停，由足够独立且有权的角色重审规则与证据，逆转错误决定，沿传播路径纠正每个下游状态，返还本金、恢复权益并按义务补偿附带损害，再由明确所有者承担成本、识别同类 Cohort 并改变系统。主课跟随澳大利亚 2015–2019 年 Robodebt：年度 ATO 收入可以提示不匹配，却不能单独证明具体报告期收入；平均化把调查线索升级成债务，并把寻找旧工资单和反证成本压给个人。2019 年停止仅靠平均收入建立新债务只是遏制；超过 400,000 笔债务随后需要归零或偿还，到 2025 年 6 月底退款超过 7.504 亿澳元，约 340 万仍待付给 2,477 名前客户；2022 年原和解分发约 1.12 亿澳元，2026 年法院批准额外 4.75 亿澳元赔偿，后者仍按后续计划付款。退款本金、和解、赔偿、法律与行政成本属于不同阶段和口径，不能混称退款。431 项第一层级 Tribunal 决定说明个案逆转可长期存在而系统学习仍然断开，但它不是全部错误数。透明模型用 100,000 项决定、1,000 项错误、20% 申诉到达率与 80% 逆转率说明表面 80% 逆转只修复 16% 的错误；申诉成本 2,000 加 84,000 未修复损失为 86,000，把到达率提高到 70% 后总成本降至 51,000，数字完全是假设且遗漏法律义务、退款本金、误暂停、欺诈与不可货币化伤害。`FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION` 与 `BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS` 为 L1 candidate；Human Oversight、Incident Response、Observability、Safe Release、Workflow Evaluation 与 Thinking Toolkit 只记录 review / transfer。下一课进入 AI Production Governance Integration。
 
 2026-12-05：从 12 月 4 日 AI Change Management & Safe Release 的真实进度直接进入 AI Human Oversight & Decision Rights Foundation；最近 7 个实际日志为 11 月 28–12 月 4 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程把 Effective Human Oversight 定义为可执行的决定权配置：明确角色必须及时获得可解释证据，拥有足够响应时间、领域与系统能力、峰值工作量余量、独立权限和经过测试的动作路径，才能批准、暂停、Override、Escalate、受理 Appeal、Repair 或接受 Residual Risk；人的存在、签名或按钮本身不是控制证据。主课跟随 Uber ATG 2018 Tempe 自动驾驶致死事故：开发中 ADS 在撞击前 5.6 秒检测目标却不断在 Vehicle、Other 与 Bicycle 间改变分类，没有保留连续位置历史或预测非路口横穿；1.2 秒前才认定紧急情况，随后执行一秒且起始无警报的 Action Suppression，操作员约最后 5 秒低头，0.02 秒前才开始转向，车辆以 39 mph 撞击。NTSB 把操作员手机分心与未监视列为 probable cause，同时把 ATG 不充分风险评估、无效操作员监督、自动化松懈对策不足与安全文化，以及行人行为和 Arizona 监督不足列为 contributing factors。事故后两名操作员、实时注意力监控、恢复碰撞避免冗余、取消制动抑制和 Safety Management System 同时变化，只能说明被认为重要的缺口，不能识别各控制独立效果。透明行业模型用 100,000 项决定、200 项伤害、每项 100 损失单位、每项复核 0.30 和 80% 识别率说明全量复核成本 30,000 而只避免 16,000；若 10% 风险队列包含 150 项伤害，则 3,000 成本避免 12,000，窄口径净收益 9,000；所有数字是假设，分流遗漏、尾部风险、法律义务和不可货币化伤害会改变结论。`FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION` 与 `BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS` 为 L1 candidate；Safe Release、Observability、Incident Response、Workflow Evaluation、Agent、Interdependence、Delay、Expected Value 与 Source Evaluation 只记录 review / transfer。下一课进入 AI Accountability, Appeal & User Repair Foundation。
 

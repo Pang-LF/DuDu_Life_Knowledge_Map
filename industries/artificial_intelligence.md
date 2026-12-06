@@ -6,6 +6,23 @@ This apprenticeship follows how data, training, foundation models, inference, ap
 
 ## Progress
 
+### 2026-12-06 — A Stopped Error Is Not a Repaired Person
+
+- Continuity: continued directly from the completed 2026-12-05 Human Oversight lesson; the latest seven actual logs are 11/29 through 12/05, with no new gap and the historical 2026-11-20 gap retained.
+- Question: who pays for accessible appeal, independent review, downstream correction, refund, compensation and cohort remediation, and which denominator includes people who never successfully appeal?
+- Core object: `FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION` defines accountability as a closed loop of preserved evidence, explanation, contestability, appropriate suspension, independent reassessment, reversal, propagation-aware repair, compensation and institutional learning.
+- Distinctions: Explanation, Appeal, Suspension, Reversal, Refund, Repair, Compensation, Liability and Accountability change different states and cannot substitute for one another.
+- Case: Australia's 2015–2019 Robodebt scheme used averaged annual ATO income to infer period-specific welfare debts; an annual mismatch could justify investigation but did not establish the timing required for a debt.
+- Containment boundary: stopping sole reliance on averaging in November 2019 prevented new decisions through that path but did not zero historical debts, return repayments or compensate consequential harm.
+- Repair layers: more than 400,000 debts were to be zeroed or repaid; over AUD 750.4 million had been refunded by 30 June 2025, with about AUD 3.4 million remaining for 2,477 former customers.
+- Compensation boundary: about AUD 112 million from the original settlement was distributed in 2022; the Federal Court approved an additional AUD 475 million compensation settlement on 23 June 2026, with payment schedules continuing after approval.
+- Systemic-learning signal: 431 first-tier tribunal decisions between 2016 and 2022 found averaging insufficient for recovery, showing that repeated individual correction need not automatically stop a shared root cause.
+- Economic object: preserve decisions, notify and assist users, pause enforcement, staff independent review, correct downstream systems, refund, compensate, administer cohort remediation and provision repair reserves; closed appeals are not the value denominator.
+- Transparent economics: 1,000 errors with 20% appeal access and 80% reversal repair only 160, or 16%; modeled review plus unresolved-harm cost falls from 86,000 to 51,000 when appeal access rises to 70%. All figures are teaching assumptions.
+- Power: vendors and contractors may bear contractual support or indemnity, but the deployer that selects the task and controls the customer promise retains end-to-end repair duties that outsourcing cannot erase.
+- Status: `FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION` and `BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS` at L1 candidate; prior AI and Thinking Toolkit nodes are review / transfer only.
+- Next: AI Production Governance Integration — connect evaluation, detection, incident response, release control, human decision rights and repair into one operating model.
+
 ### 2026-12-05 — Human Presence Is Not Effective Oversight
 
 - Continuity: continued directly from the completed 2026-12-04 Safe Release lesson; the latest seven actual logs are 11/28 through 12/04, with no new gap and the historical 2026-11-20 gap retained.
