@@ -3,6 +3,7 @@
 ## 2026-12-06
 
 - Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a24b087e9bbc043`, with `UNREAD`, `SENT` and `INBOX` labels confirmed.
+- Built the website, pushed main commit `24c5c72`, deployed gh-pages commit `521c5a0`, and publicly verified HTTP 200 plus asset `index-B4wOm1if.js` containing `2026-12-06`, the accountability node and the Robodebt case.
 - 从 2026-12-05 Human Oversight 的真实进度进入 AI Accountability, Appeal & User Repair Foundation；最近 7 个实际日志为 11 月 29 日至 12 月 5 日，没有新断点，保留 11 月 20 日历史空缺
 - 新增 `FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION`，把问责定义为 Preserve、Explain、Contest、Suspend、Reassess、Reverse、Repair、Compensate 与 Learn 的闭合回路
 - 严格区分 Explanation、Appeal、Suspension、Reversal、Refund、Repair、Compensation、Liability 与 Accountability，不把停止未来错误误写成历史伤害已修复
