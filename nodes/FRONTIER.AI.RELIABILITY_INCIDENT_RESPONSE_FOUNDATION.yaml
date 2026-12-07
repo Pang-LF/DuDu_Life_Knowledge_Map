@@ -39,8 +39,8 @@ cases:
   - "OpenAI ChatGPT redis-py privacy and availability incident, March 2023"
 
 first_seen: "2026-12-02"
-last_reviewed: "2026-12-05"
-next_review: "2026-12-11"
+last_reviewed: "2026-12-07"
+next_review: "2026-12-14"
 sources:
   - "https://openai.com/index/march-20-chatgpt-outage/"
   - "https://csrc.nist.gov/pubs/sp/800/61/r3/final"

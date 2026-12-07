@@ -1,6 +1,6 @@
 # CURRENT_STATE.md
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 ## Current Phase（当前阶段）
 
@@ -85,7 +85,7 @@ Last updated: 2026-12-06
 
 ## Next Immediate Focus（下一步）
 
-2026-12-07：进入 AI Production Governance Integration（AI 生产治理整合），把 Workflow Evaluation、Observability、Incident Response、Safe Release、Human Oversight、Accountability 与 User Repair 接成一套运行模型；从一项 Accepted Production Task 的证据、控制、决定权、恢复与修复责任怎样贯通开始，不把 Drift、Multi-agent 或长期自主性提前作为平行主课。
+2026-12-08：进入 AI Drift & Continuous Re-qualification Foundation（AI 漂移与持续重新资格基础），从“昨天的证据何时不再支持今天的生产责任”开始，区分 Input、Population、Concept、Outcome、Tool / Policy 与 System Drift，并说明证据过期后何时应降级、再评价、缩小暴露或重新取得资格；不把 Multi-agent 或长期自主性提前作为平行主课。
 
 ## Operating Model（运行模型）
 
@@ -96,6 +96,8 @@ Last updated: 2026-12-06
 Gmail test passed（Gmail 测试通过）：2026-09-08，发送到 `me` 可进入用户 Gmail 收件箱。
 
 ## Latest Daily Brief（最新每日简报）
+
+2026-12-07：从 12 月 6 日 Accountability, Appeal & User Repair 的真实进度直接进入 AI Production Governance Integration；最近 7 个实际日志为 11 月 30 日至 12 月 6 日，今天与上一堂之间没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程把 Production Governance 定义为围绕同一 Accepted Production Task 的闭合责任系统：Promise / Acceptance 产生 Qualification / Exposure，生产证据触发 Detection / Declaration，有权角色执行 Containment，Recovery 用原始边界验证，外部 Repair 单独完成，事故与申诉再改变下一轮测试、监控、权限和 Re-qualification。透明串联模型用 1,000 项真实越界、80% 检测、75% 及时授权行动和 90% 完整修复说明端到端闭环只有 54%，而不是局部分数平均的 81.7%；所有数字是假设且阶段可能相关。主课跟随 Cruise 2023 年 10 月 2 日旧金山事故：人类车辆先把行人撞入无人车路径，Cruise AV 强力制动仍接触，随后碰撞检测子系统误判并执行靠边，拖行约 20 英尺；公司委托报告给出最高约 7.7 mph，但该报告未访问监管者且不评价更广 AV 安全流程。加州 DMV 于 10 月 24 日暂停无人测试与部署许可，Cruise 于 10 月 26 日暂停全美无人运营；NHTSA 23E-086 召回涉及 950 个 ADS 软件单元，950 是潜在受影响总体而非事故数。NHTSA 2024 同意令称一日报告和十日报告遗漏初停后的移动与拖行，包含 150 万美元报告合规罚款和纠正义务；罚款不是受伤者赔偿或事故总成本，公开资料也不能证明完整用户修复。`FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION` 与 `BUS.AI.GOVERNANCE_OPERATING_MODEL_ECONOMICS` 为 L1 candidate；前六个生产控制节点与 Thinking Toolkit 只记录 review / transfer。下一课进入 AI Drift & Continuous Re-qualification Foundation。
 
 2026-12-06：从 12 月 5 日 Human Oversight & Decision Rights 的真实进度直接进入 AI Accountability, Appeal & User Repair Foundation；最近 7 个实际日志为 11 月 29 日至 12 月 5 日，没有新断点，历史 11 月 20 日空缺继续保留且没有补造。课程把 Accountability 定义为闭合修复回路：保存原始决定包，让受影响者理解并可访问地挑战决定，在继续执行会扩大伤害时提供临时暂停，由足够独立且有权的角色重审规则与证据，逆转错误决定，沿传播路径纠正每个下游状态，返还本金、恢复权益并按义务补偿附带损害，再由明确所有者承担成本、识别同类 Cohort 并改变系统。主课跟随澳大利亚 2015–2019 年 Robodebt：年度 ATO 收入可以提示不匹配，却不能单独证明具体报告期收入；平均化把调查线索升级成债务，并把寻找旧工资单和反证成本压给个人。2019 年停止仅靠平均收入建立新债务只是遏制；超过 400,000 笔债务随后需要归零或偿还，到 2025 年 6 月底退款超过 7.504 亿澳元，约 340 万仍待付给 2,477 名前客户；2022 年原和解分发约 1.12 亿澳元，2026 年法院批准额外 4.75 亿澳元赔偿，后者仍按后续计划付款。退款本金、和解、赔偿、法律与行政成本属于不同阶段和口径，不能混称退款。431 项第一层级 Tribunal 决定说明个案逆转可长期存在而系统学习仍然断开，但它不是全部错误数。透明模型用 100,000 项决定、1,000 项错误、20% 申诉到达率与 80% 逆转率说明表面 80% 逆转只修复 16% 的错误；申诉成本 2,000 加 84,000 未修复损失为 86,000，把到达率提高到 70% 后总成本降至 51,000，数字完全是假设且遗漏法律义务、退款本金、误暂停、欺诈与不可货币化伤害。`FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION` 与 `BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS` 为 L1 candidate；Human Oversight、Incident Response、Observability、Safe Release、Workflow Evaluation 与 Thinking Toolkit 只记录 review / transfer。下一课进入 AI Production Governance Integration。
 

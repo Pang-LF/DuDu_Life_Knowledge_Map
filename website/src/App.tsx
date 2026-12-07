@@ -109,6 +109,9 @@ const nodePoints: NodePoint[] = [
   { id: 'FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION', x: 1070, y: 995, labelSide: 'left', mapLabel: 'Appeal & User Repair（申诉与用户修复）', mapId: 'FRONTIER.AI.REPAIR' },
   { id: 'BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS', x: 45, y: 970, labelSide: 'right', mapLabel: 'Repair Economics（修复经济学）', mapId: 'BUS.AI.REPAIR.ECON' },
   { id: 'CASE.AUSTRALIA.ROBODEBT.INCOME_COMPLIANCE.2015_2026', x: 1130, y: 1030, labelSide: 'right', mapLabel: 'Australia Robodebt（机器人债务）', mapId: 'CASE.AU.ROBODEBT' },
+  { id: 'FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION', x: 1110, y: 1070, labelSide: 'left', mapLabel: 'Production Governance（生产治理整合）', mapId: 'FRONTIER.AI.GOVERNANCE' },
+  { id: 'BUS.AI.GOVERNANCE_OPERATING_MODEL_ECONOMICS', x: 30, y: 1015, labelSide: 'right', mapLabel: 'Governance Economics（治理经济学）', mapId: 'BUS.AI.GOVERNANCE.ECON' },
+  { id: 'CASE.CRUISE.SF.PEDESTRIAN.DRAG.GOVERNANCE.2023_2024', x: 1180, y: 1080, labelSide: 'right', mapLabel: 'Cruise SF 2023（Cruise 事故）', mapId: 'CASE.CRUISE.SF.2023' },
   { id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER', x: 1000, y: 535, labelSide: 'left', mapLabel: 'Silicon & Wafer（硅与晶圆）', mapId: 'SYSTEM.SEMICONDUCTOR.WAFER' },
   { id: 'BUS.SEMICONDUCTOR.WAFER_SUPPLY_ECONOMICS', x: 250, y: 650, labelSide: 'right', mapLabel: 'Wafer Economics（晶圆经济学）', mapId: 'BUS.SEMICONDUCTOR.WAFER_ECON' },
   { id: 'SYSTEM.SEMICONDUCTOR.CHIP_FABRICATION_FOUNDATION', x: 955, y: 485, labelSide: 'left', mapLabel: 'Fabrication（芯片制造）', mapId: 'SYSTEM.SEMICONDUCTOR.FABRICATION' },
@@ -184,7 +187,7 @@ const makeIslandPolygon = (point: DomainPoint, scale = 1) =>
     .join(' ')
 
 function App() {
-  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION')
+  const [selectedNodeId, setSelectedNodeId] = useState('FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION')
   const [selectedDomainId, setSelectedDomainId] = useState('FRONTIER')
 
   const selectedNode = useMemo(

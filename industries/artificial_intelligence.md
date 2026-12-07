@@ -6,6 +6,22 @@ This apprenticeship follows how data, training, foundation models, inference, ap
 
 ## Progress
 
+### 2026-12-07 — Governance Is the Handoff, Not the Inventory of Controls
+
+- Continuity: continued directly from the completed 2026-12-06 Accountability lesson; the latest seven actual logs are 11/30 through 12/06, with no new gap and the historical 2026-11-20 gap retained.
+- Question: who pays for the complete governance loop, who holds stop and restart authority, and which denominator reveals whether cheaper automation externalizes detection, interruption, repair and residual-loss costs?
+- Core object: `FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION` makes one Accepted Production Task the shared object across promise, qualification, production evidence, incident declaration, authority, recovery, external repair and re-qualification.
+- Serial-control test: detection of 80%, timely authorized action of 75% and complete repair of 90% produce 54% end-to-end closure, not the 81.7% average of local scores. Figures are transparent teaching assumptions.
+- Case: on 2 October 2023 a human-driven vehicle propelled a pedestrian into a Cruise AV's path; the AV braked but then executed a post-collision pullover while the pedestrian remained underneath, moving about 20 feet.
+- Technical boundary: NHTSA Recall 23E-086 covered 950 ADS software units and addressed a collision-detection subsystem that could command a pullover when remaining stationary was the desired response; 950 is the affected software population, not an incident count.
+- Evidence handoff: Cruise's commissioned investigation says more than 100 employees had been informed of the secondary movement before government briefings, yet the organization relied on playing full video and did not explicitly foreground the dragging while connectivity problems affected playback.
+- Authority: California DMV suspended driverless testing and deployment permits on 24 October; Cruise paused driverless operations nationwide on 26 October. External permit authority is part of the production control map.
+- Reporting accountability: NHTSA's 2024 consent order says the one-day and ten-day reports omitted the post-crash dragging details; the USD 1.5 million penalty concerned reporting compliance, not victim compensation or total incident cost.
+- Economic object: evaluation, staged exposure, task-level telemetry, on-call capacity, independent stop and restart authority, recovery, repair and re-qualification are recurring production inputs divided by accepted governable tasks, not model calls.
+- Evidence boundary: Quinn Emanuel was commissioned by Cruise and GM, did not interview regulators and excluded broader AV safety processes; the public record does not establish the injured person's complete recovery, compensation or private legal outcomes.
+- Status: `FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION` and `BUS.AI.GOVERNANCE_OPERATING_MODEL_ECONOMICS` at L1 candidate; the prior six production-control nodes and Thinking Toolkit remain review / transfer only.
+- Next: AI Drift & Continuous Re-qualification — determine when yesterday's evidence no longer supports today's responsibility and what must be re-qualified before exposure continues or expands.
+
 ### 2026-12-06 — A Stopped Error Is Not a Repaired Person
 
 - Continuity: continued directly from the completed 2026-12-05 Human Oversight lesson; the latest seven actual logs are 11/29 through 12/05, with no new gap and the historical 2026-11-20 gap retained.

@@ -1,0 +1,43 @@
+id: "BUS.AI.GOVERNANCE_OPERATING_MODEL_ECONOMICS"
+name_en: "AI Governance Operating Model Economics"
+name_zh: "AI 治理运行模型经济学"
+domain: "BUSINESS"
+module: "Industry Atlas — Artificial Intelligence"
+importance: "Applied"
+mastery_current: "L0"
+mastery_candidate: "L1"
+
+what: "Governance operating-model economics treats evaluation, telemetry, staged exposure, on-call capacity, stop and restart authority, recovery, user repair and re-qualification as recurring production inputs whose denominator is the accepted and governable task rather than the model call."
+why: "Separate teams can each optimize their local metric while the handoff between them remains unfunded or powerless; this hides residual harm, makes apparent unit cost artificially cheap and allows vendors or deployers to externalize the cost of detection, interruption and repair."
+mechanism: "Map each accepted task to its control evidence and named owner; calculate the joint completion rate of serial control stages rather than average control scores; price evaluation, shadow or canary capacity, telemetry and outcome labels, human review and on-call staffing, rollback or fallback capacity, legal reporting, customer repair and residual loss; allocate stop and restart rights to the party able to observe and change the outcome; use contracts for evidence and support without erasing the deployer's end-to-end duty; compare lifecycle cost per accepted governable task under explicit incident-frequency and loss assumptions."
+example: "A transparent teaching model begins with 1,000 boundary-breaching tasks. If detection reaches 80%, timely authorized action succeeds for 75% of detected cases, and complete repair reaches 90% of contained cases, only 540 cases, or 54%, complete the loop. Averaging the stage rates would report 81.7% and materially overstate control."
+my_take: "Governance capacity is productive capacity: a firm cannot safely sell more automated responsibility than its evaluation, evidence, decision and repair system can govern, even if raw model throughput is abundant."
+
+prerequisites:
+  - "FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION"
+  - "BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN"
+connections:
+  - "FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION"
+  - "BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS"
+  - "BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS"
+  - "BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS"
+  - "BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS"
+  - "BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS"
+  - "SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION"
+  - "META.SYSTEMS.INTERDEPENDENCE"
+  - "META.SYSTEMS.BOTTLENECK"
+  - "META.PROBABILITY.EXPECTED_VALUE"
+  - "CASE.CRUISE.SF.PEDESTRIAN.DRAG.GOVERNANCE.2023_2024"
+questions:
+  - "Who pays for the complete governance loop, who holds stop and restart authority, and which denominator reveals whether cheaper automation merely externalizes detection, interruption, repair and residual-loss costs?"
+cases:
+  - "Cruise San Francisco pedestrian dragging incident and governance response, 2023–2024"
+
+first_seen: "2026-12-07"
+last_reviewed: "2026-12-07"
+next_review: "2026-12-14"
+sources:
+  - "https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc-suspension/"
+  - "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23E086-7725.PDF"
+  - "https://www.nhtsa.gov/press-releases/consent-order-cruise-crash-reporting"
+notes: "Industry-application L1 candidate pending a Teach-back that multiplies serial control coverage, prices the full governance lifecycle per accepted task, identifies the binding control capacity, separates deployer and supplier duties, and assigns stop, restart, repair and residual-risk authority without treating a high local control score as end-to-end governance."

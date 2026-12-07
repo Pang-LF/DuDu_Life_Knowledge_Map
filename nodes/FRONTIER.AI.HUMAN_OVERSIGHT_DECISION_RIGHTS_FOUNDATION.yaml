@@ -40,8 +40,8 @@ cases:
   - "Uber ATG developmental automated-driving fatal crash, Tempe, 2018"
 
 first_seen: "2026-12-05"
-last_reviewed: "2026-12-05"
-next_review: "2026-12-12"
+last_reviewed: "2026-12-07"
+next_review: "2026-12-14"
 sources:
   - "https://www.ntsb.gov/investigations/accidentreports/reports/har1903.pdf"
   - "https://www.ntsb.gov/investigations/Pages/HWY18MH010.aspx/"

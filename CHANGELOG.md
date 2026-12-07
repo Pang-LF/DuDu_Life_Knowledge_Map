@@ -1,5 +1,18 @@
 # CHANGELOG
 
+## 2026-12-07
+
+- Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a2503ef9ffa8283`, with `UNREAD`, `SENT` and `INBOX` labels confirmed.
+- 从 2026-12-06 Accountability 的真实进度进入 AI Production Governance Integration；最近 7 个实际日志为 11 月 30 日至 12 月 6 日，没有新断点，保留 11 月 20 日历史空缺
+- 新增 `FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION`，把同一 Accepted Production Task 贯穿 Promise、Qualification、Evidence、Declaration、Authority、Recovery / Repair 与 Re-qualification
+- 用 1,000 项越界、80% 检测、75% 及时授权行动与 90% 完整修复的透明模型得到 54% 闭环，区分串联系统乘积与 81.7% 局部分数平均；所有数字均为假设
+- 新增 `CASE.CRUISE.SF.PEDESTRIAN.DRAG.GOVERNANCE.2023_2024`，按七段叙事记录初次制动、约 20 英尺第二次移动、内部证据交接、许可暂停、950 单元软件召回与报告合规响应
+- 保留来源层次：约 7.7 mph、100+ 员工和会议时间来自 Cruise / GM 委托的 Quinn Emanuel 报告；该报告未采访监管者且排除更广 AV 安全流程，不当作独立监管结论
+- 严格区分 950 个潜在受影响 ADS 软件单元、150 万美元报告合规罚款、受害者赔偿与事故总成本；公开资料不足以证明完整用户修复
+- 新增 `BUS.AI.GOVERNANCE_OPERATING_MODEL_ECONOMICS`，把评价、有限暴露、生产证据、值班、停止 / 重启权、恢复、修复与重新资格计入每项 Accepted Governable Task
+- 更新前六个 AI 生产控制节点、Artificial Intelligence Industry Apprenticeship、Question Bank、CURRENT_STATE 与网站数据；旧节点只记录 review / transfer
+- 下一课锁定 AI Drift & Continuous Re-qualification Foundation
+
 ## 2026-12-06
 
 - Delivered the complete HTML Daily Knowledge Lesson to the current Gmail account; Gmail message/thread ID: `1a24b087e9bbc043`, with `UNREAD`, `SENT` and `INBOX` labels confirmed.

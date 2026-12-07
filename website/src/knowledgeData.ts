@@ -1295,6 +1295,22 @@ export const nodes: GraphNode[] = [
     connections: ['FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION', 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.CAUSAL.SELECTION_BIAS', 'META.SYSTEMS.INTERDEPENDENCE', 'META.SYSTEMS.DELAY', 'CASE.AUSTRALIA.ROBODEBT.INCOME_COMPLIANCE.2015_2026'],
   },
   {
+    id: 'FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION',
+    label: 'AI Production Governance Integration（AI 生产治理整合）',
+    domain: 'FRONTIER',
+    mastery: 'L1 candidate',
+    summary: 'Production governance makes one accepted task the shared responsibility object: its promise generates qualification, evidence and decision rights; containment, recovery and external repair complete the consequence side; incident evidence changes the next qualification before exposure expands.',
+    connections: ['FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION', 'BUS.AI.GOVERNANCE_OPERATING_MODEL_ECONOMICS', 'BUS.AI.PRODUCTION_WORKFLOW_VALUE_CHAIN', 'META.SYSTEMS.INTERDEPENDENCE', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY', 'META.SYSTEMS.BOTTLENECK', 'META.PROBABILITY.EXPECTED_VALUE', 'META.SOURCE_EVALUATION.FOUNDATION', 'CASE.CRUISE.SF.PEDESTRIAN.DRAG.GOVERNANCE.2023_2024'],
+  },
+  {
+    id: 'BUS.AI.GOVERNANCE_OPERATING_MODEL_ECONOMICS',
+    label: 'AI Governance Operating Model Economics（AI 治理运行模型经济学）',
+    domain: 'BUSINESS',
+    mastery: 'L1 candidate',
+    summary: 'Governance economics prices evaluation, telemetry, staged exposure, on-call capacity, stop and restart authority, recovery, repair and re-qualification per accepted governable task, while serial completion—not average control scores—determines end-to-end coverage.',
+    connections: ['FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION', 'BUS.AI.RELIABILITY_OPERATIONS_ECONOMICS', 'BUS.AI.OBSERVABILITY_MONITORING_ECONOMICS', 'BUS.AI.CHANGE_RELEASE_RISK_ECONOMICS', 'BUS.AI.HUMAN_OVERSIGHT_ACCOUNTABILITY_ECONOMICS', 'BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS', 'SYSTEM.COMPUTE.CLOUD_ECONOMICS_SHARED_RESPONSIBILITY_INTEGRATION', 'META.SYSTEMS.INTERDEPENDENCE', 'META.SYSTEMS.BOTTLENECK', 'META.PROBABILITY.EXPECTED_VALUE', 'CASE.CRUISE.SF.PEDESTRIAN.DRAG.GOVERNANCE.2023_2024'],
+  },
+  {
     id: 'CASE.UBER.ATG.TEMPE.AUTOMATED_DRIVING.FATAL_CRASH.2018_2019',
     label: 'Uber ATG Tempe Crash 2018（Uber ATG Tempe 事故）',
     domain: 'FRONTIER',
@@ -1309,6 +1325,14 @@ export const nodes: GraphNode[] = [
     mastery: 'Case studied',
     summary: 'Averaged annual tax income was used to infer period-specific welfare debts. Ending the method in 2019 did not repair prior effects: debts were zeroed, over AUD 750.4 million was refunded by mid-2025, and separate settlements addressed additional harm while institutional reforms followed.',
     connections: ['FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION', 'BUS.AI.APPEAL_REPAIR_LIABILITY_ECONOMICS', 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'META.SYSTEMS.INTERDEPENDENCE', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY', 'META.CAUSAL.SELECTION_BIAS', 'META.SOURCE_EVALUATION.FOUNDATION'],
+  },
+  {
+    id: 'CASE.CRUISE.SF.PEDESTRIAN.DRAG.GOVERNANCE.2023_2024',
+    label: 'Cruise SF Pedestrian Incident 2023（Cruise 旧金山事故）',
+    domain: 'FRONTIER',
+    mastery: 'Case studied',
+    summary: 'After braking for a pedestrian propelled into its path, a Cruise AV executed a post-collision pullover and dragged her about 20 feet. Permit suspension, a 950-unit ADS recall and a later reporting consent order exposed failures across technical behavior, evidence handoff, authority and repair.',
+    connections: ['FRONTIER.AI.PRODUCTION_GOVERNANCE_INTEGRATION', 'BUS.AI.GOVERNANCE_OPERATING_MODEL_ECONOMICS', 'FRONTIER.AI.WORKFLOW_EVALUATION_INTEGRATION', 'FRONTIER.AI.OBSERVABILITY_PRODUCTION_DETECTION_FOUNDATION', 'FRONTIER.AI.RELIABILITY_INCIDENT_RESPONSE_FOUNDATION', 'FRONTIER.AI.CHANGE_MANAGEMENT_SAFE_RELEASE_FOUNDATION', 'FRONTIER.AI.HUMAN_OVERSIGHT_DECISION_RIGHTS_FOUNDATION', 'FRONTIER.AI.ACCOUNTABILITY_APPEAL_USER_REPAIR_FOUNDATION', 'META.SYSTEMS.INTERDEPENDENCE', 'META.SYSTEMS.FEEDBACK_LOOP', 'META.SYSTEMS.DELAY'],
   },
   {
     id: 'SYSTEM.SEMICONDUCTOR.SILICON_CRYSTAL_WAFER',
@@ -1993,12 +2017,12 @@ export const nodes: GraphNode[] = [
 ]
 
 export const todayBrief = {
-  date: '2026-12-06',
-  title: 'AI Accountability, Appeal & User Repair（AI 问责、申诉与用户修复）',
-  question: '停止一个错误自动决定以后，为什么还必须逆转、退款、修复下游状态、补偿伤害并改变系统？',
-  reading: '45-60 min：跟随澳大利亚 Robodebt，从一个年度收入平均数走到完整问责与修复闭环。',
-  discussion: '20-30 min：为错误账户冻结设计 Repair Ledger，并计算申诉到达率、逆转率与完整修复覆盖率。',
-  next: '2026-12-07：AI Production Governance Integration — 把评价、发现、响应、发布、决定权与用户修复接成一套运行模型。',
+  date: '2026-12-07',
+  title: 'AI Production Governance Integration（AI 生产治理整合）',
+  question: '评价、发布、生产证据、事故响应、停止权、恢复与用户修复怎样围绕同一 Accepted Task 形成闭环？',
+  reading: '45-60 min：跟随 Cruise 2023 事故，从一次初始制动走到技术、组织、监管与修复责任的完整交接。',
+  discussion: '20-30 min：为招聘 Agent 或账户冻结服务画出七状态 Governance Loop，并计算串联控制的完整覆盖率。',
+  next: '2026-12-08：AI Drift & Continuous Re-qualification — 判断旧证据何时过期，以及责任继续或扩大前必须重新证明什么。',
 }
 
 export const monthlyTrack = [

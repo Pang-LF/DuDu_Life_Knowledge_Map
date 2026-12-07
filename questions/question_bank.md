@@ -2,6 +2,9 @@
 
 ## Active Questions（活跃问题）
 
+- 2026-12-07 — 对一项 Accepted Production Task，评价、发布门、生产证据、事故宣布、人工决定权、恢复、修复与重新资格怎样组成一个闭合责任回路，而不是互不相认的控制？
+- 2026-12-07 — 谁为完整 Governance Loop 付款、谁拥有停止与重启权，哪个分母能揭示更便宜的自动化是否只是把发现、停机、修复和剩余损失外部化？
+
 - 2026-12-06 — 自动决定改变人的金钱、权利或访问后，哪些 Explanation、Suspension、独立 Review、Reversal、下游纠正、Refund、Compensation 与制度改变才构成完整 Repair？
 - 2026-12-06 — 谁为申诉与修复付款，什么分母包含没有成功申诉的人，重复逆转达到什么证据门槛时必须触发主动 Cohort Remediation？
 
